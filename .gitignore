@@ -1,0 +1,15 @@
+# R session files
+.Rhistory
+.RData
+.RDataTmp
+.Ruserdata
+
+# RStudio files
+.Rproj.user/
+
+# Environment variables / credentials
+.Renviron
+
+# Operating system files
+.DS_Store
+Thumbs.db
