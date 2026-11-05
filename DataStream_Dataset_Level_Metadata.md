@@ -87,6 +87,8 @@ Options:
 
 ### Data Collection Information
 
+**Jada**
+
 Provide any additional information about how data were collected such as sampling methods, equipment, calibration, QA/QC samples collected.
 
 Example: A YSI probe (EXO2 Multiparameter Sonde) is used to collect data on physio-chemical parameters at all sampling locations. To assess additional chemical parameters, a 1-litre grab sample of water is collected from locations in each of two key wetland macro-habitats (open water, emergent vegetation).
