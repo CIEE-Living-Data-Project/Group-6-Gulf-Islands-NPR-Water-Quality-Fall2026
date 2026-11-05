@@ -50,6 +50,14 @@ grab_originals <- grab_originals %>%
     `Date (YYYY-MM-DD)` == as.Date("2000-01-01") ~ as.Date("2022-12-12"),
     TRUE ~ as.Date(`Date (YYYY-MM-DD)`)))
 
+#Greenburn station sample from 2015-06-09
+#makes more sense that this sample would be collected on the same day as the other sample on 2015-06-08, as shown in the report. Correcting to match report dates with mutate()
+grab_originals <- grab_originals %>% 
+  dplyr::mutate(`Date (YYYY-MM-DD)` = dplyr::case_when(
+    `Date (YYYY-MM-DD)` == as.Date("2015-06-09") ~ as.Date("2015-06-08"),
+    TRUE ~ as.Date(`Date (YYYY-MM-DD)`)))
+
+
 
 
 
