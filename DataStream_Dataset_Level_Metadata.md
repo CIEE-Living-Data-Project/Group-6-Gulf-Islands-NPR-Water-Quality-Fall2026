@@ -87,13 +87,17 @@ Options:
 
 ### Data Collection Information
 
-**Jada**
-
 Provide any additional information about how data were collected such as sampling methods, equipment, calibration, QA/QC samples collected.
 
-Example: A YSI probe (EXO2 Multiparameter Sonde) is used to collect data on physio-chemical parameters at all sampling locations. To assess additional chemical parameters, a 1-litre grab sample of water is collected from locations in each of two key wetland macro-habitats (open water, emergent vegetation).
+*Example: A YSI probe (EXO2 Multiparameter Sonde) is used to collect data on physio-chemical parameters at all sampling locations. To assess additional chemical parameters, a 1-litre grab sample of water is collected from locations in each of two key wetland macro-habitats (open water, emergent vegetation).*
 
-From 2015 to 2017 and 2022 they used a 600QS YSI sonde for sampling. From 2023 to 2025, they switched to a ProPlus Quatro 
+All sampling occurred around mid-day at the centre of the lakes.
+
+A calibrated YSI sonde was used to collect data on physio-chemical parameters — including  DO (mg/L), temperature (°C), and specific conductivity (mS/cm) — at all sampling locations. These measures were recorded every 0.5m along a vertical profile. From 2015 to 2017 and in 2022, a 600QS YSI sonde was used for sampling. In 2023, a ProPlus Quatro sonde was used, and in 2024 - 2025 a ProSolo YSI sonde was used.
+
+Additional **##-litre** grab samples were collected 0.5 meters from the surface of the lake (collected either by hand or using a Van Dorne grab sampler), and then again at 1m from the bottom of the lake (collected using a Van Dorne grab sampler, to a depth of 6m at the Greenburn Station, 8m at the Roe Station). 
+
+Secchi disc readings were taken on the shaded side of the boat using a calibrated cord. Depths were recorded once the disc disappeared from sight, and once it re-appeared.
 
 ### Data Processing
 
