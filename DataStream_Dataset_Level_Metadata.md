@@ -93,6 +93,7 @@ Provide any additional information about how data were collected such as samplin
 
 Example: A YSI probe (EXO2 Multiparameter Sonde) is used to collect data on physio-chemical parameters at all sampling locations. To assess additional chemical parameters, a 1-litre grab sample of water is collected from locations in each of two key wetland macro-habitats (open water, emergent vegetation).
 
+From 2015 to 2017 and 2022 they used a 600QS YSI sonde for sampling. From 2023 to 2025, they switched to a ProPlus Quatro 
 
 ### Data Processing
 
