@@ -1,5 +1,7 @@
 # Dataset Level Metadata: Information Sheet
 
+#Edited by Haley, Jada, and Jessica
+
 Datasets published on DataStream are accompanied by comprehensive metadata (information about the dataset).
 
 When you are ready to upload your dataset .csv file to DataStream, you will also enter the dataset-level metadata in an online form. This document can be used to prepare the information in advance, so you have the details on hand when you fill in the online form.
