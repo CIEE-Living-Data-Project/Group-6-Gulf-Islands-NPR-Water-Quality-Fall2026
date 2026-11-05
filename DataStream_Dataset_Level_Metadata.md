@@ -68,11 +68,16 @@ Any additional considerations regarding the use of your data. Note that ODC-By a
 
 
 ### Abstract (Required)
+### Abstract (Required) -- JESS
 
 A concise description of your dataset including the purpose, nature, and scope of your monitoring efforts. Limit of 2000 characters.
 
 Example: This dataset records water quality results gathered by [...], beginning in [...]. This ongoing monitoring program is designed to [...]. The dataset includes measures of [...]. Data collection is carried out seasonally by [...] using [...].
 
+This dataset records water quality results from Roe Lake and Greenburn Lake in the Gulf Island National Park Reserve (GINPR) in British Columbia. This monitoring program has been ongoing since 2005 and data collection has been performed by Parks Canada employees at the (GINPR). Roe Lake and Greenburn Lake are the largest freshwater bodies in GINPR. They are important wildlife habitat, including to the Northern Red-legged Frog (Rana aurora), a Species at Risk. Both lakes are used for recreation, with moderate to high swimming activity among island residents. Today, only Greenburn Lake is used for drinking water, but both lakes have been used for this in the past. 
+
+This program seeks to assess the freshwater ecosystem integrity of these lakes, as water quality is threatened by climate change and water extraction. To assess changes in trophic status as a measure of the effects of long-term threats from climate change and water extraction, a combined statistical and set value threshold for a eutrophication-related variable was suggested. 
+Total P levels indicate that the trophic classification of both lakes are in the eutrophic-hypertrophic range, which is likely the historical trophic state of these lakes. However, both lakes may have historically been more eutrophic given their lower volumes prior to modern dams.
 
 ### ISO Topic Category (Required)
 
