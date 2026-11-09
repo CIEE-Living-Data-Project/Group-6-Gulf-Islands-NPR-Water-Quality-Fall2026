@@ -91,13 +91,22 @@ Provide any additional information about how data were collected such as samplin
 
 *Example: A YSI probe (EXO2 Multiparameter Sonde) is used to collect data on physio-chemical parameters at all sampling locations. To assess additional chemical parameters, a 1-litre grab sample of water is collected from locations in each of two key wetland macro-habitats (open water, emergent vegetation).*
 
-All sampling occurred around mid-day at the center of the lakes.
+**Field Methods**
+
+All sampling occurred around mid-day, when possible, at the center of the lakes.
 
 A calibrated YSI sonde was used to collect data on physio-chemical parameters — including  DO (mg/L), temperature (°C), and specific conductivity (mS/cm) — at all sampling locations. These measures were recorded every 0.5m along a vertical profile. From 2015 to 2017 and in 2022, a 600QS YSI sonde was used for sampling. In 2023, a ProPlus Quatro sonde was used. In 2024 and 2025 a ProSolo YSI sonde was used.
 
 Additional 50mL (for P) and 250mL (for N) grab samples were collected 0.5m from the surface of the lake (collected either by hand or using a Van Dorne grab sampler), and then again at 1m from the bottom of the lake (collected using a Van Dorne grab sampler, to a depth of 6m at the Greenburn Station, 8m at the Roe Station). 
 
-Secchi disc readings were taken on the shaded side of the boat using a calibrated cord. Depths were recorded once the disc disappeared from sight, and again once it re-appeared.
+Secchi disc readings were taken on the shaded side of the boat using a calibrated cord. Depths were recorded once the disc disappeared from sight and again, after having been lowered further, once it re-appeared.
+
+**Lab Methods**
+
+From 2015 until 2024, the total P and total N of grab samples were measured by the Pacific and Yukon Laboratory for Environmental Testing (PYLET). Total N was measured using the V_TN&TDN method (ID: V0270D. Modified from "Std. Methods 4500-N A, B & C and QuikChem Method 10-107-04-4-A (nitrogen)"), and total P was measured using the V_TPTDP method (ID: V0271W. Modified from "Std. Methods 4500-P phosphorous B, F (autoAscorbicAcidReduc) & H (FlowInjectAnalysis)"). The accuracy of these measures was assessed through the analysis of quality control samples that were created in-house from stock standards or purchased from certified reference suppliers. The precision of these measures was assessed through the analysis of replicate samples. Blank samples were assessed to detect any possible contamination during the sample processing. 
+
+In 2025, the total P and total N of grab samples were measured by ALS Environmental using colourimetry. Total N was measured using the E366 method (from "Chinchilla Scientific Nitrate Method, 2011") and total P was measured using the E372-U method (modified from "APHA Standard Methods 4500-P E"). The accuracy of these measures was assessed through the analysis of quality control samples. The precision of these measures was assessed through the analysis of duplicate samples.
+
 
 ### Data Processing
 
