@@ -100,17 +100,30 @@ messy_secchi %>%
 #and average. To make things consistent, we will move these values to Sechii average
 #and remove this column. We will also leave a note in the comments sections (both 
 #currently NA for both) that only one depth was recorded. 
+
+messy_secchi <- messy_secchi %>%
+  dplyr::mutate(Comments = dplyr::if_else(!is.na(`Secchi depth (m)`),
+  "Only one depth measurement recorded", Comments))#add comments
+
 messy_secchi <- messy_secchi %>%
   dplyr::mutate(
-    `Average Secchi depth (m)` = dplyr::if_else(
-      !is.na(`Secchi depth (m)`),
-      `Secchi depth (m)`,
-      `Average Secchi depth (m)`
-    )
-  ) %>%
-  dplyr::select(-`Secchi depth (m)`)
+    `Average Secchi depth (m)` = dplyr::if_else(!is.na(`Secchi depth (m)`),
+      `Secchi depth (m)`, #if sechi depth not NA move to Average column
+      `Average Secchi depth (m)` ) ) 
+
+messy_secchi <- messy_secchi %>%
+  dplyr::select(-c(`Secchi depth (m)`, Average_Recalc)) #remove Secchi depth (m) and recalc column
+
+# we can also ensure all these depth values are between 0 and some unknown number 
+messy_secchi %>% 
+  assertr::assert(within_bounds(0, Inf), ends_with("(m)"))
+
+#We will now look at wind cover 
+#This is expressed as a percentage and all values should be between 0-100
 
 
+
+## Sechi Outliers 
 ggplot(data = messy_secchi, 
        mapping = aes(x = `Secchi Depth Disappeared (m)`, y = `Secchi Depth Reappeared (m)`)) +
   geom_point()
