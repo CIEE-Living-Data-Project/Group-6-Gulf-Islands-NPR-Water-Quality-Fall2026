@@ -181,6 +181,13 @@ messy_secchi <- messy_secchi %>%
     stringr::str_detect(stringr::str_to_lower(`Wind conditions`), "stronger") ~ "Moderate",
     TRUE ~ Wind_conditions_new))
 
+unique(messy_secchi$Wind_conditions_new) #now these are all uniform 
+
+messy_secchi <- messy_secchi %>%
+  dplyr::mutate( Wind_conditions_new = dplyr::case_when(
+    stringr::str_detect(stringr::str_to_lower(`Wind conditions`), "kts") ~ "Light",
+    stringr::str_detect(stringr::str_to_lower(`Wind conditions`), "stronger") ~ "Moderate",
+    TRUE ~ Wind_conditions_new))
 
 
 ## Sechi Outliers 
