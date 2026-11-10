@@ -100,5 +100,21 @@ grab_originals <- grab_originals %>%
     `Site` == "Roe C Top" & `Date (YYYY-MM-DD)` == as.Date("2025-12-04") ~ as.Date("2025-12-01"),
     TRUE ~ as.Date(`Date (YYYY-MM-DD)`)))
 
-  
+#Roe C samples on 2016-12-05, report says sampled on 2016-12-07. YSI sheet also has samples from 2016-12-07, so going with report dates.
+#correcting to match reports with mutate
+grab_originals <- grab_originals %>% 
+  dplyr::mutate(`Date (YYYY-MM-DD)` = dplyr::case_when(
+    `Site` == "Roe C Bottom" & `Date (YYYY-MM-DD)` == as.Date("2016-12-05") ~ as.Date("2016-12-07"),
+    `Site` == "Roe C Top" & `Date (YYYY-MM-DD)` == as.Date("2016-12-05") ~ as.Date("2016-12-07"),
+    TRUE ~ as.Date(`Date (YYYY-MM-DD)`)))
 
+#Roe Lake 2015-06-10 and 2015-06-11 samples
+#There's no report to reference for these dates, but I suspect this to be a data entry mistake because these dates and the two above go June 8,9,10,11 and the June 9th date was definitely incorrect. Other datasheets all have a Roe Lake sampling date on 2015-06-15, so I'm going to change these dates to match.
+#correcting to match other datasets with mutate
+grab_originals <- grab_originals %>% 
+  dplyr::mutate(`Date (YYYY-MM-DD)` = dplyr::case_when(
+    `Site` == "Roe Station" & `Date (YYYY-MM-DD)` == as.Date("2015-06-10") ~ as.Date("2015-06-15"),
+    `Site` == "Roe Station" & `Date (YYYY-MM-DD)` == as.Date("2015-06-11") ~ as.Date("2015-06-15"),
+    TRUE ~ as.Date(`Date (YYYY-MM-DD)`)))
+
+write_csv(grab_originals, file= "grab_tidy_dates.csv")
