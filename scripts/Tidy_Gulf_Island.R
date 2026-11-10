@@ -119,8 +119,75 @@ messy_secchi %>%
   assertr::assert(within_bounds(0, Inf), ends_with("(m)"))
 
 #We will now look at wind cover 
-#This is expressed as a percentage and all values should be between 0-100
+#This is expressed as a percentage and all values should be between 0-100messy_secchi %>% 
+messy_secchi %>% 
+assertr::assert(within_bounds(0, 100), `Cloud cover (%)`)
 
+#for our two written columns we can ensure there are no spaces on either side of entries 
+messy_secchi %>% 
+  dplyr::mutate(`Wind conditions` = stringr::str_trim(`Wind conditions`, side = "both")) %>%
+  dplyr::mutate(Comments = stringr::str_trim(`Comments`, side = "both")) 
+
+unique(messy_secchi$`Wind conditions`)
+# tels select wind conditions where the value is not NA to try and do a distance matrix 
+wind_conditions <- messy_secchi %>%
+  dplyr::filter(!is.na(`Wind conditions`)) %>% #no NAs 
+  dplyr::pull(`Wind conditions`) # use wind contions only 
+
+dist.matrix_wind <- stringdist::stringdistmatrix(wind_conditions, 
+                                                 wind_conditions, 
+                                            method = 'jw', p = 0.1)
+#We can see a few issues where Greenburn vs. Greenburn Station is written out
+row.names(dist.matrix_wind) <- wind_conditions
+names(dist.matrix_wind) <- wind_conditions
+dist.matrix_wind <- as.dist(dist.matrix_wind)
+clusters_wind <- hclust(dist.matrix_wind, method = "ward.D2")
+plot(clusters_wind) 
+
+
+#There is a large variety of values and recording for wind conditions 
+#lets first extract wind direction before grouping it into wind categories 
+messy_secchi <- messy_secchi %>%
+  dplyr::mutate(`Wind direction` = stringr::str_extract(
+      stringr::str_to_upper(`Wind conditions`), "\\b(SE|NE|W|SW|S)\\b" ), #pull direction
+    `Wind direction` = dplyr::case_when(
+      `Wind direction` == "SE" ~ "Southeast", # give direction full name so its clear to understand (not an abbreviation)
+      `Wind direction` == "NE" ~ "Northeast",
+      `Wind direction` == "W"  ~ "West",
+      `Wind direction` == "SW" ~ "Southwest",
+      `Wind direction` == "S"  ~ "South",
+      TRUE ~ NA_character_ ))
+
+#To make wind conditions uniform we will group them into No wind, Light and Moderate 
+messy_secchi <- messy_secchi %>%
+  dplyr::mutate( Wind_conditions_new = dplyr::case_when(
+      stringr::str_detect(stringr::str_to_lower(`Wind conditions`), "calm|no wind") ~ "No wind",
+      stringr::str_detect(stringr::str_to_lower(`Wind conditions`), "light") ~ "Light",
+      stringr::str_detect(stringr::str_to_lower(`Wind conditions`), "moderate") ~ "Moderate",
+      TRUE ~ `Wind conditions`))
+
+unique(messy_secchi$Wind_conditions_new)
+
+# where we see what is left is conditions which are recorded in kts. this stands for knots. 
+#upon looking online, There is a beaufort wind scale where 1-3 = Light air, 4-6 = light breeze,
+#and 7-10 gentle breeze. 
+#Since all these values are between 1-5 i think all these values would be considered light. 
+#has for the value of "Wind switched to W and was stronger at about noon" there 
+#is not real indication, but "stronger" winds may suggest
+#moderate so I will classify it as that 
+messy_secchi <- messy_secchi %>%
+  dplyr::mutate( Wind_conditions_new = dplyr::case_when(
+    stringr::str_detect(stringr::str_to_lower(`Wind conditions`), "kts") ~ "Light",
+    stringr::str_detect(stringr::str_to_lower(`Wind conditions`), "stronger") ~ "Moderate",
+    TRUE ~ Wind_conditions_new))
+
+unique(messy_secchi$Wind_conditions_new) #now these are all uniform 
+
+messy_secchi <- messy_secchi %>%
+  dplyr::mutate( Wind_conditions_new = dplyr::case_when(
+    stringr::str_detect(stringr::str_to_lower(`Wind conditions`), "kts") ~ "Light",
+    stringr::str_detect(stringr::str_to_lower(`Wind conditions`), "stronger") ~ "Moderate",
+    TRUE ~ Wind_conditions_new))
 
 
 ## Sechi Outliers 
