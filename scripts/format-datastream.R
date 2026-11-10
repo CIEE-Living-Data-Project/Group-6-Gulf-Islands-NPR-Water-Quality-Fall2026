@@ -19,11 +19,32 @@
 # We also keep editable site, dataset, and observation-specific settings in
 # outputs/datastream-config/. The export is a draft for
 # review; final schema validation still happens through DataStream.
-#
-# Packages used here: dplyr, readr, stringr, tibble, and readxl for Excel input.
+
+
+
+# 0. Check that the packages required by this script are available----
+# Packages / dependencies are managed through the project's renv.lock file.
+# Run renv::restore() if the project library has not yet been restored
+required_packages <- c(
+  "dplyr", "readr", "stringr", "tibble",
+  "readxl", "jsonlite"
+)
+
+missing_packages <- required_packages[
+  !vapply(required_packages, requireNamespace, logical(1),
+          quietly = TRUE)
+]
+
+if (length(missing_packages)) {
+  stop(
+    "Missing project packages: ",
+    paste(missing_packages, collapse = ", "),
+    ". Run renv::restore() from the project root."
+  )
+}
 
 # 1. Set input and output paths ----
-input_path <- "data/gulf-islands-water-quality.csv"
+input_path <- "data/gulf-islands-water-quality-cleaned.csv" # change to cleaned file
 input_sheet <- 1  # if input_path points to a single-sheet consolidated .xlsx
 # We can usually identify the table layout from its columns. If the cleaned
 # data combine both formats, it may be simpler to select "long" or "wide" here.

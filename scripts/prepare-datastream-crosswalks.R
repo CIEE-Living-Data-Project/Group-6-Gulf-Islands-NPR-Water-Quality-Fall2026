@@ -20,11 +20,31 @@
 #   their sources, and values that still need review.
 #
 # The DataStream vocabulary files are kept in outputs/datastream-config/
-# along with the crosswalks for this project. Packages used here: dplyr,
-# readr, stringr, tibble, and optionally readxl and jsonlite.
+# along with the crosswalks for this project. 
+
+# 0. Check that the packages required by this script are available----
+# Packages / dependencies are managed through the project's renv.lock file.
+# Run renv::restore() if the project library has not yet been restored
+required_packages <- c(
+  "dplyr", "readr", "stringr", "tibble",
+  "readxl", "jsonlite"
+)
+
+missing_packages <- required_packages[
+  !vapply(required_packages, requireNamespace, logical(1),
+          quietly = TRUE)
+]
+
+if (length(missing_packages)) {
+  stop(
+    "Missing project packages: ",
+    paste(missing_packages, collapse = ", "),
+    ". Run renv::restore() from the project root."
+  )
+}
 
 # 1. Set input and output paths ----
-input_path <- "data/gulf-islands-water-quality.csv"
+input_path <- "data/gulf-islands-water-quality-cleaned.csv" # change to cleaned file
 # input_path points to the consolidated and cleaned table, rather than the original
 # multi-tab workbook
 input_sheet <- 1
@@ -251,14 +271,32 @@ if (!file.exists(allowed_path)) {
   enum_rows <- list()
   walk <- function(node) {
     if (!is.list(node)) return(invisible(NULL))
-    if (!is.null(node$properties)) {
+    
+    # Only examine properties represented as lists.
+    if (is.list(node$properties)) {
       for (field in names(node$properties)) {
-        vals <- node$properties[[field]]$enum
-        if (!is.null(vals)) enum_rows[[length(enum_rows) + 1L]] <<-
-            tibble::tibble(field = field, allowed_value = as.character(unlist(vals)))
+        property <- node$properties[[field]]
+        
+        # Not every schema property contains an enum.
+        if (!is.list(property) || is.null(property$enum)) next
+        
+        vals <- unlist(property$enum, use.names = FALSE)
+        
+        if (length(vals)) {
+          enum_rows[[length(enum_rows) + 1L]] <<-
+            tibble::tibble(
+              field = field,
+              allowed_value = as.character(vals)
+            )
+        }
       }
     }
-    for (child in node) if (is.list(child)) walk(child)
+    
+    # Continue searching nested schema definitions.
+    for (child in node) {
+      if (is.list(child)) walk(child)
+    }
+    
     invisible(NULL)
   }
   walk(schema_temp)
@@ -380,15 +418,17 @@ manual_mappings <- function(x) {
   x |>
     dplyr::mutate(
       CharacteristicName = dplyr::case_when(
-        # variable_id == "some_new_variable" ~ "Approved DataStream name",
+        variable_id == "total_n" ~ "Total Nitrogen, mixed forms",
+        variable_id == "total_p" ~ "Total Phosphorus, mixed forms",
         TRUE ~ NA_character_
       ),
       ResultSampleFraction = dplyr::case_when(
-        # variable_id == "total_n" ~ "Unfiltered",
+        variable_id %in% c("total_n", "total_p") ~ "Unfiltered",
         TRUE ~ NA_character_
       ),
       MethodSpeciation = dplyr::case_when(
-        # variable_id == "total_p" ~ "as P",
+        variable_id == "total_n" ~ "as N",
+        variable_id == "total_p" ~ "as P",
         TRUE ~ NA_character_
       ),
       ResultUnit = dplyr::case_when(
