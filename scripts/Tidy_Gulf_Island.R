@@ -13,7 +13,7 @@ library(hms)
 #Use this to restore the renv lockfile
 renv::restore() 
 
-##Cleaning Secchi Data
+## Cleaning Secchi Data ##
 
 #import data
 messy_secchi <- readxl::read_excel(
@@ -24,7 +24,7 @@ messy_secchi <- readxl::read_excel(
 str(messy_secchi)
 dim(messy_secchi) #rows and columns 
 
-#We can ensure date is in YYYY-MM-DD formatt and not missing
+#We can ensure date is in YYYY-MM-DD format and not missing
 messy_secchi %>%
   assertr::verify(!is.na(lubridate::ymd(`Date (YYYY-MM-DD)`)))
 
@@ -52,7 +52,7 @@ station_correct_rename <- tibble::tibble(station_original = messy_secchi$Site,
                                  station_repaired = station_correct[i])
 #We can look at how adist assigned changes to the corrected names 
 
-unique(station_correct_rename) # from this table it is clear
+unique(station_correct_rename) 
 #Here we can see that it assigned "Roe Station" and "Greenburg Station" to A stations
 #these are from 2015 and we know that at the time they only had 1 station which is A
 #so they are being renamed correctly. 
@@ -73,20 +73,18 @@ messy_secchi %>%
 
 colnames(messy_secchi)
 
-# Average Secchi depth should be the average of Disappeared and reappeared columns
+# Average Secchi depth should be the average of disappeared and reappeared columns
 # We can recalculated the average and ensure this is true 
 messy_secchi <- messy_secchi %>%
   dplyr::mutate(Average_Recalc = rowMeans(cbind(`Secchi Depth Disappeared (m)`, 
                           `Secchi Depth Reappeared (m)`),na.rm = FALSE ))
 messy_secchi %>%
-  assertr::verify(!is.na(Average_Recalc) == !is.na(`Average Secchi depth (m)`) )
+  assertr::verify(!is.na(Average_Recalc) == !is.na(`Average Secchi depth (m)`) ) #match recalced
 
 messy_secchi %>%
-  assertr::verify(
-    is.na(Average_Recalc) | # recalc is NA or 
+  assertr::verify(is.na(Average_Recalc) | # recalc is NA or 
       is.na(`Average Secchi depth (m)`) | #average is NA or
-      Average_Recalc == `Average Secchi depth (m)`# both numeric values match
-  )
+      Average_Recalc == `Average Secchi depth (m)`)# both numeric values match)
 
 #Let's look at where there are NAs in the depth columns 
 summary(messy_secchi$`Secchi depth (m)`)
@@ -114,12 +112,12 @@ messy_secchi <- messy_secchi %>%
 messy_secchi <- messy_secchi %>%
   dplyr::select(-c(`Secchi depth (m)`, Average_Recalc)) #remove Secchi depth (m) and recalc column
 
-# we can also ensure all these depth values are between 0 and some unknown number 
+# we can also ensure all these depth values are between 0 and some unknown positive number 
 messy_secchi %>% 
   assertr::assert(within_bounds(0, Inf), ends_with("(m)"))
 
 #We will now look at wind cover 
-#This is expressed as a percentage and all values should be between 0-100messy_secchi %>% 
+#This is expressed as a percentage and all values should be between 0-100
 messy_secchi %>% 
 assertr::assert(within_bounds(0, 100), `Cloud cover (%)`)
 
@@ -129,15 +127,14 @@ messy_secchi %>%
   dplyr::mutate(Comments = stringr::str_trim(`Comments`, side = "both")) 
 
 unique(messy_secchi$`Wind conditions`)
-# tels select wind conditions where the value is not NA to try and do a distance matrix 
+# lets select wind conditions where the value is not NA to try and do a distance matrix 
 wind_conditions <- messy_secchi %>%
   dplyr::filter(!is.na(`Wind conditions`)) %>% #no NAs 
-  dplyr::pull(`Wind conditions`) # use wind contions only 
+  dplyr::pull(`Wind conditions`) # use wind conditions only 
 
 dist.matrix_wind <- stringdist::stringdistmatrix(wind_conditions, 
                                                  wind_conditions, 
                                             method = 'jw', p = 0.1)
-#We can see a few issues where Greenburn vs. Greenburn Station is written out
 row.names(dist.matrix_wind) <- wind_conditions
 names(dist.matrix_wind) <- wind_conditions
 dist.matrix_wind <- as.dist(dist.matrix_wind)
@@ -146,7 +143,7 @@ plot(clusters_wind)
 
 
 #There is a large variety of values and recording for wind conditions 
-#lets first extract wind direction before grouping it into wind categories 
+#lets first extract wind direction before grouping wind categories 
 messy_secchi <- messy_secchi %>%
   dplyr::mutate(`Wind direction` = stringr::str_extract(
       stringr::str_to_upper(`Wind conditions`), "\\b(SE|NE|W|SW|S)\\b" ), #pull direction
@@ -183,18 +180,83 @@ messy_secchi <- messy_secchi %>%
 
 unique(messy_secchi$Wind_conditions_new) #now these are all uniform 
 
+# we will make this new wind column to offical wind conditions column 
 messy_secchi <- messy_secchi %>%
-  dplyr::mutate( Wind_conditions_new = dplyr::case_when(
-    stringr::str_detect(stringr::str_to_lower(`Wind conditions`), "kts") ~ "Light",
-    stringr::str_detect(stringr::str_to_lower(`Wind conditions`), "stronger") ~ "Moderate",
-    TRUE ~ Wind_conditions_new))
+  dplyr::mutate( `Wind conditions` = Wind_conditions_new) %>%
+    dplyr::select(-c(Wind_conditions_new))
+
+# finally we can look at comments 
+unique(messy_secchi$Comments)
+
+#lets look at the ones that include arrival times
+messy_secchi %>%
+  dplyr::filter(stringr::str_detect(Comments, regex("arrived", ignore_case = TRUE))) %>%
+  dplyr::select(Time, Comments)
+#These times line up with recorded times, where recording starts 5 minutes after arrival
+#for this reason these comments are redundant and i think can be removed
+
+messy_secchi <- messy_secchi %>%
+  dplyr::mutate(Comments = dplyr::if_else(
+      stringr::str_detect(Comments, regex("arrived", ignore_case = TRUE)),
+      NA_character_,
+      Comments ))
+
+#for the comment "brighter then yesterday" I think it would be neater to not make comments 
+#dependent on other columns. we can change this to something like "slightly bright"
+messy_secchi <- messy_secchi %>%
+  dplyr::mutate( Comments = dplyr::if_else(stringr::str_detect(Comments, 
+  regex("brighter than yeserday", ignore_case = TRUE)),"slightly bright", Comments))
+
+#For the comment "Only gathered Secchi depth at Roe Station A!" 
+#we can change this to row station B and C to instead say "Depth not recorded"
+messy_secchi <- messy_secchi %>%
+  dplyr::mutate(Comments = dplyr::if_else(Site %in% c("Roe Station B", "Roe Station C") &
+    is.na(`Average Secchi depth (m)`),"Depth not recorded",Comments))
+#We can then remove the comment "Only gathered Secchi depth at Roe Station A!" 
+messy_secchi <- messy_secchi %>%
+  dplyr::mutate(
+    Comments = dplyr::na_if(Comments, "Only gathered Secchi depth at Roe Station A!")
+  )
+#We can also remove unnecessary symbols in comments such as "!"
+messy_secchi <- messy_secchi %>%
+  dplyr::mutate(Comments = stringr::str_remove_all(Comments, "!"))
+
+unique(messy_secchi$Comments)
+
+#While it is technically tidy to have only one piece of information per cell, for the Datastream 
+#Schema Cloud cover, wind conditions and wind directions will need to be combined into one 
+#comment section, so we will make one comment section called "All_comments" 
+messy_secchi <- messy_secchi %>%
+  dplyr::mutate(
+    All_comments = paste("Cloud cover (%):", `Cloud cover (%)`,"; Wind conditions:", 
+    `Wind conditions`, "; Wind direction:", `Wind direction`, "; Comments:", Comments ))
 
 
-## Sechi Outliers 
+## Sechi Outliers## 
+
+# We will look for outliers for any obvious issues 
+#However datastream doesn't require any formal outlier filtering as that is up to the users discretion 
+
+#we can see distribution of all depth values 
+messy_secchi %>%
+  dplyr::select(ends_with("(m)")) %>%
+  pivot_longer(cols = everything(), names_to = "variable",values_to = "value"
+  ) %>%
+  ggplot(aes(x = value, y = variable)) + geom_violin() +
+  geom_jitter(height = 0.1, alpha = 0.5) +
+  facet_wrap(~ variable, scales = "free") 
+
+#We can also look for multivariate outliers among the two depth values that were averaged
 ggplot(data = messy_secchi, 
        mapping = aes(x = `Secchi Depth Disappeared (m)`, y = `Secchi Depth Reappeared (m)`)) +
   geom_point()
 
+#there are no blatantly obvious outliers so I wont touch the data
+
+
+## Cleaning Fieldwork Log ##
+
+# We will now look at tidying the field work 
 
 messy_fieldwork <- readxl::read_excel(
   here::here('data', 'water-quality', 'GINPR Water Quality Data 2015-2025_CURRENT.xlsx'),
@@ -202,9 +264,74 @@ messy_fieldwork <- readxl::read_excel(
 
 str(messy_fieldwork)
 
+# We will ensure the dates are in YYYY-MM-DD format
+messy_fieldwork %>%
+  dplyr::filter(is.na(`Date (YYYY-MM-DD)`)) #NAs in data
+# We can see that this whole row is empty , let's remove it. 
+
+#remove NA row
+messy_fieldwork <- messy_fieldwork %>% dplyr::filter(!is.na(`Date (YYYY-MM-DD)`)) 
+
+#assert proper format
 messy_fieldwork %>%
   verify(!is.na(ymd(`Date (YYYY-MM-DD)`)))
 
-
 #lets take a quick look at the Stations names in Secchi data:
 unique(messy_fieldwork$Site) 
+
+# To make things consistent woth how data is presented in the other tables, we need to separate out
+#Station A, B, C and each of these site names. So for example if "Station row" is just
+#recorded we will copy the rows and make 3 for Station A, B and C with the identical data. 
+
+#We know that for the first two dates in 2015, there was only one Station, station A
+#for Roe and Greenburn (this is dates 2015-06-08 and 2015-06-15)
+messy_fieldwork <- messy_fieldwork %>%
+  dplyr::mutate(Site = dplyr::if_else(
+      lubridate::ymd(`Date (YYYY-MM-DD)`) %in% lubridate::ymd(c("2015-06-08", "2015-06-15")),
+      paste0(Site, " A"),Site))
+
+head(messy_fieldwork) 
+
+#For Site "Green Station B and C" we want to duplicate and make a separate row for B and C 
+#With identical information
+messy_fieldwork <- messy_fieldwork %>%
+  dplyr::mutate(Site = stringr::str_replace(Site, " B and C", " B,Greenburn Station C")) %>%
+  tidyr::separate_rows(Site, sep = ",")
+
+unique(messy_fieldwork$Site) # Now all thats left is to make three rows A, B and C for each remaining 
+#stations
+messy_fieldwork <- messy_fieldwork %>%
+  dplyr::mutate(
+  Site = stringr::str_replace(
+  Site, "^(Greenburn Station|Roe Station)$","\\1 A,\\1 B,\\1 C")) %>% #take any "Roe Station" or "Greenburn Station"
+  tidyr::separate_rows(Site, sep = ",")
+
+messy_fieldwork %>%
+  assertr::verify(
+    Site %in% c( "Greenburn Station A", "Greenburn Station B", "Greenburn Station C",
+      "Roe Station A", "Roe Station B", "Roe Station C"))
+# We can now move on
+
+# We can now look at observes
+unique(messy_fieldwork$Observers)
+#This observer information may not be used Datastream but
+#One way we could make this more tidy is to separate each observer out into their own columns 
+messy_fieldwork <- messy_fieldwork %>%
+  tidyr::separate_rows(Observers, sep = ",\\s*") %>% dplyr::mutate(Present = TRUE) %>%
+  tidyr::pivot_wider(names_from = Observers,values_from = Present,values_fill = FALSE) 
+
+head(messy_fieldwork)
+#These abbreviated names would make it hard for someone to understand the table without a readme file
+#for now i will leave both the observers columns and the initials column as i dont know which one will be more 
+#useful down the road. 
+
+unique(messy_fieldwork$Notes) #for now I am not sure if there is any good way tidy the comments and i will leave 
+#them as is for now
+
+
+## Export cleaned data 
+
+write.csv(messy_secchi, here::here("outputs", "cleaned_secchi.csv"), row.names = FALSE)
+write.csv(messy_fieldwork, here::here("outputs", "cleaned_fieldwork.csv"), row.names = FALSE)
+
+#renv::snapshot()
