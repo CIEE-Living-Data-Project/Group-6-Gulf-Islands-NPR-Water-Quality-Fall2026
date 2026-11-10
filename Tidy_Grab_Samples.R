@@ -3,7 +3,7 @@
 ## Quality Data 2015-2025_CURRENT.xlsx and       ##
 ## reconciling dataset and report conflicts.      ##
 ## Script by Teagan MacLachlan                   ##
-## Last update: Nov 5, 2026                       ##
+## Last update: Nov 9, 2026                       ##
 ####################################################
 
 #restoring the renv lockfile
@@ -57,7 +57,48 @@ grab_originals <- grab_originals %>%
     `Date (YYYY-MM-DD)` == as.Date("2015-06-09") ~ as.Date("2015-06-08"),
     TRUE ~ as.Date(`Date (YYYY-MM-DD)`)))
 
+#2016-11-21_Greenburn B Bottom, 	2016-11-21_Greenburn B Top, 	2016-11-21_Greenburn C Bottom, 2016-11-21_Greenburn C Top
+#report specifies that Greenburn A samples were sampled on 2016-11-21 and the rest on 2016-11-23, but in grab_originals these are all sampled on the same day, I’m thinking the latter could easily be a data entry mistake.
+#correcting to match report with mutate()
+grab_originals <- grab_originals %>% 
+  dplyr::mutate(`Date (YYYY-MM-DD)` = dplyr::case_when(
+    `Site` == "Greenburn B Bottom" & `Date (YYYY-MM-DD)` == as.Date("2016-11-21") ~ as.Date("2016-11-23"),
+    `Site` == "Greenburn B Top" & `Date (YYYY-MM-DD)` == as.Date("2016-11-21") ~ as.Date("2016-11-23"),
+    `Site` == "Greenburn C Bottom" & `Date (YYYY-MM-DD)` == as.Date("2016-11-21") ~ as.Date("2016-11-23"),
+    `Site` == "Greenburn C Top" & `Date (YYYY-MM-DD)` == as.Date("2016-11-21") ~ as.Date("2016-11-23"),
+    TRUE ~ as.Date(`Date (YYYY-MM-DD)`)))
 
+#Roe Lake samples from 2024-02-01
+#Lab report says these were sampled 2024-01-29 and received 2024-02-01. Despite site and lab proximity, I still think going from sampling to reception at the lab in one day is probably rare, given there’s only one instance where both reports and spreadsheet agree on a 0 day turnaround time (rows 91 and 92, both 2024-02-01, all the more reason I suspect 93-98 to be misentered in the spreadsheet)
+#correcting to match report with mutate
+grab_originals <- grab_originals %>% 
+  dplyr::mutate(`Date (YYYY-MM-DD)` = dplyr::case_when(
+    `Site` == "Roe A Bottom" & `Date (YYYY-MM-DD)` == as.Date("2024-02-01") ~ as.Date("2024-01-29"),
+    `Site` == "Roe A Top" & `Date (YYYY-MM-DD)` == as.Date("2024-02-01") ~ as.Date("2024-01-29"),
+    `Site` == "Roe B Bottom" & `Date (YYYY-MM-DD)` == as.Date("2024-02-01") ~ as.Date("2024-01-29"),
+    `Site` == "Roe B Top" & `Date (YYYY-MM-DD)` == as.Date("2024-02-01") ~ as.Date("2024-01-29"),
+    `Site` == "Roe C Bottom" & `Date (YYYY-MM-DD)` == as.Date("2024-02-01") ~ as.Date("2024-01-29"),
+    `Site` == "Roe C Top" & `Date (YYYY-MM-DD)` == as.Date("2024-02-01") ~ as.Date("2024-01-29"),
+    TRUE ~ as.Date(`Date (YYYY-MM-DD)`)))
 
+#Greenburn and Roe Lake samples from 2025-12-04, grab_reports say Greenburn samples on 2025-12-02, and Roe Samples on 2025-12-01
+#reports are definitely right here, because 2025-12-04 makes ∆Dates (Recieved - Sampled) a negative value!!
+#correcting to match reports with mutate
+grab_originals <- grab_originals %>% 
+  dplyr::mutate(`Date (YYYY-MM-DD)` = dplyr::case_when(
+    `Site` == "Greenburn A Bottom" & `Date (YYYY-MM-DD)` == as.Date("2025-12-04") ~ as.Date("2025-12-02"),
+    `Site` == "Greenburn A Top" & `Date (YYYY-MM-DD)` == as.Date("2025-12-04") ~ as.Date("2025-12-02"),
+    `Site` == "Greenburn B Bottom" & `Date (YYYY-MM-DD)` == as.Date("2025-12-04") ~ as.Date("2025-12-02"),
+    `Site` == "Greenburn B Top" & `Date (YYYY-MM-DD)` == as.Date("2025-12-04") ~ as.Date("2025-12-02"),
+    `Site` == "Greenburn C Bottom" & `Date (YYYY-MM-DD)` == as.Date("2025-12-04") ~ as.Date("2025-12-02"),
+    `Site` == "Greenburn C Top" & `Date (YYYY-MM-DD)` == as.Date("2025-12-04") ~ as.Date("2025-12-02"),
+    `Site` == "Roe A Bottom" & `Date (YYYY-MM-DD)` == as.Date("2025-12-04") ~ as.Date("2025-12-01"),
+    `Site` == "Roe A Top" & `Date (YYYY-MM-DD)` == as.Date("2025-12-04") ~ as.Date("2025-12-01"),
+    `Site` == "Roe B Bottom" & `Date (YYYY-MM-DD)` == as.Date("2025-12-04") ~ as.Date("2025-12-01"),
+    `Site` == "Roe B Top" & `Date (YYYY-MM-DD)` == as.Date("2025-12-04") ~ as.Date("2025-12-01"),
+    `Site` == "Roe C Bottom" & `Date (YYYY-MM-DD)` == as.Date("2025-12-04") ~ as.Date("2025-12-01"),
+    `Site` == "Roe C Top" & `Date (YYYY-MM-DD)` == as.Date("2025-12-04") ~ as.Date("2025-12-01"),
+    TRUE ~ as.Date(`Date (YYYY-MM-DD)`)))
 
+  
 
