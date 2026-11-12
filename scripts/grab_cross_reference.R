@@ -62,18 +62,18 @@ grab_reports <- grab_reports %>% filter(!(date_site == "2015-06-10_Roe Station" 
 
 #comparing date_site values
 grab_originals %>%
-  assertr::assertr::verify(date_site == grab_reports$date_site)
+  assertr::verify(date_site == grab_reports$date_site)
 #6 failures, rows 45-50 (Roe site samples from December 2018. Original dates are 2018-12-10 and report dates are 2018-12-11.
 #row order preserved regardless of date conflict, so leaving spreadsheets uncorrected for now.
 
 #comparing site values
 grab_originals %>%
-  assertr::assertr::verify(`Site` == grab_reports$`Site`)
+  assertr::verify(`Site` == grab_reports$`Site`)
 #all good
 
 #comparing values of Depth (m)
 grab_originals %>%
-  assertr::assertr::verify(`Depth (m)` == grab_reports$`Depth (M)`)
+  assertr::verify(`Depth (m)` == grab_reports$`Depth (M)`)
 #only failures are NA values. Most reports don't explicitly state depth.
 
 #comparing values of Total N
@@ -146,6 +146,19 @@ grab_originals[111, 'Date (YYYY-MM-DD)'] #2025-12-04
 grab_reports[111,'Date Sampled (if different than Report)'] #12/2/2025 wrong format!
 #grab_originals 2025-12-04 from 111-122, grab_reports 12/2/2025 from 111-116, then 12/1/2025 from 117-122
 
-
+#checking that none of the date recieved values are earlier than the date sampled values
+grab_reports <- grab_reports%>%
+  mutate(days_diff = as.numeric(`Date Received` - `Date Sampled (YYYY-MM-DD)`))
+summary(grab_reports) #holy moly why is the lowest days_diff values -729?? That's not right
+unique(grab_reports$days_diff) #-729 and -1 are both impossible, the 0 and 1 also seem suspicious, but let's see what happens when I get rid of the negatives first
+#the -729 value comes from the recieved date year being entered as 2019 instead of 2021 (went back to the original lab report just to confirm!)
+#I'll correct the recieved date first
+grab_reports <- grab_reports %>% 
+  dplyr::mutate(`Date Received` = dplyr::case_when(
+    `Date Received` == as.Date("2019-12-16") ~ as.Date("2021-12-16"),
+    TRUE ~ as.Date(`Date Received`)))
+grab_reports <- grab_reports %>% 
+  dplyr::mutate(days_diff = dplyr::case_when(days_diff == -729 ~ 2,
+    TRUE ~ as.numeric(days_diff)))
 
 
