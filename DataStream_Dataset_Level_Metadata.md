@@ -67,7 +67,6 @@ Choose one of the following options:
 Any additional considerations regarding the use of your data. Note that ODC-By and PDDL licenses include general disclaimers. (For full text see ODC-By Section 5 and PDDL Section 7 via license links). Limit of 3000 characters.
 
 
-### Abstract (Required)
 ### Abstract (Required) -- JESS
 
 A concise description of your dataset including the purpose, nature, and scope of your monitoring efforts. Limit of 2000 characters.
@@ -75,9 +74,6 @@ A concise description of your dataset including the purpose, nature, and scope o
 Example: This dataset records water quality results gathered by [...], beginning in [...]. This ongoing monitoring program is designed to [...]. The dataset includes measures of [...]. Data collection is carried out seasonally by [...] using [...].
 
 This dataset records water quality results from Roe Lake and Greenburn Lake in the Gulf Island National Park Reserve (GINPR) in British Columbia. This monitoring program has been ongoing since 2005 and seeks to assess the freshwater ecosystem integrity of these lakes, where water quality is threatened by climate change and water extraction. Roe Lake and Greenburn Lake are the largest freshwater bodies in GINPR. They are important wildlife habitat, including for the Northern Red-legged Frog (Rana aurora), a Species at Risk. Both lakes are used for recreation, with moderate to high swimming activity among island residents. Today, only Greenburn Lake is used for drinking water, but both lakes have been used for this in the past.
-
-To assess changes in trophic status as a measure of the effects of long-term threats from climate change and water extraction, a combined statistical and set value threshold for a eutrophication-related variable is used. 
-Total P levels indicate that the trophic classification of both lakes are in the eutrophic-hypertrophic range, which is likely the historical trophic state of these lakes. However, both lakes may have historically been more eutrophic given their lower volumes prior to modern dams.
 
 The main water quality parameter used to monitor for eutrophication is the total nitrogen to total phosphorus ratio (N:P). Secondary variables, such as dissolved oxygen, temperature, conductivity, and secchi depth, are measured as well. These parameters are consistent with other Parks Canada monitoring protocols and is believed to be sufficient to observe long-term trends in eutrophication in the Pender Island Lakes.
 
