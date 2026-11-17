@@ -1,6 +1,5 @@
 # Dataset Level Metadata: Information Sheet
 
-#Edited by Haley, Jada, and Jessica
 
 Datasets published on DataStream are accompanied by comprehensive metadata (information about the dataset).
 
@@ -13,7 +12,7 @@ When you are ready to upload your dataset .csv file to DataStream, you will also
 
 A short descriptive title for your dataset. When using acronyms, spell out the full term first, followed by the acronym in brackets. If monitoring is ongoing, choose a stable name that avoids date ranges. This name should match the DatasetName field value in your upload csv file.
 
-
+Gulf Islands National Park Water Quality Dataset
 
 ### Contact Email (Required)
 
@@ -83,7 +82,7 @@ Comes from the ISO 19115 standard for Geographic Information Metadata from the I
 Options:
 
 - [ ] ClimatologyMeteorologyAtmosphere
-- [ ] InlandWaters
+- [x] InlandWaters
 - [ ] Oceans
 
 
@@ -130,7 +129,7 @@ Example: Water Monitoring Association (2018). Green River Watershed Community-Ba
 ### Is this data already available online?
 
 - [ ] Yes
-- [ ] No
+- [x] No
 
 If “Yes” and the dataset is being cross-posted, provide the link to the original source of the data.
 
@@ -153,6 +152,7 @@ Example: Government Environmental Fund
 
 Example: Water quality, phosphorus, isotopes, Blue River
 
+Water quality, phosphorus, nitrogen, Roe Lake, Greenburn Lake
 
 ### Maintenance Frequency (Required)
 
