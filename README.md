@@ -10,11 +10,11 @@ This is a shared repository for Group 6 of the Living Data Project’s Fall 2026
 ├── data/
 │   ├── spatial/
 │   └── water-quality/
-├── metadata/
-    ├── protocol-summaries/
 ├── docs/
 │   ├── lab-reports/
 │   └── monitoring-protocols/
+├── metadata/
+    ├── protocol-summaries/
 ├── scripts/
 ├── outputs/
 ├── renv/
