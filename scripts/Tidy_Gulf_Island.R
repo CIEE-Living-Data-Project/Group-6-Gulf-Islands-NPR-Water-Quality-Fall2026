@@ -1,17 +1,11 @@
-#Required packages 
-library(renv)
-library(dplyr)
-library(assertr)
-library(stringdist) 
-library(tidyverse)
-library(GGally)
-library(lubridate)
-library(here)
-library(readxl)
-library(hms)
+########################################################
+## Cleaning Sechii Data ##
+## Author: Grace Gardner ##
+########################################################
 
-#Use this to restore the renv lockfile
-renv::restore() 
+library(dplyr) # for %>% FUNCTION 
+#Use this to restore the renv lockfile:
+#renv::restore() 
 
 ## Cleaning Secchi Data ##
 
@@ -40,29 +34,28 @@ dist.matrix <- as.dist(dist.matrix)
 clusters <- hclust(dist.matrix, method = "ward.D2")
 plot(clusters)
 
-#We can use adist function to resolve some of these typos
-station_correct <- c("Roe Station A", "Roe Station B", 
-                     "Roe Station C", "Greenburn Station A", "Greenburn Station B", 
-                     "Greenburn Station C")
-i <- adist(messy_secchi$Site, station_correct) %>% 
-  apply(1, which.min)
+# Define corrections for inconsistent station names`
+station_lookup <- tibble::tribble(
+  ~Site,                ~Site_corrected,
+  "Greenburn Station",  "Greenburn Station A",
+  "Roe Station",        "Roe Station A",
+  "Greenburn A",        "Greenburn Station A",
+  "Greenburn B",        "Greenburn Station B",
+  "Greenburn C",        "Greenburn Station C"
+)
 
-#Save table to compare changes to column
-station_correct_rename <- tibble::tibble(station_original = messy_secchi$Site, 
-                                 station_repaired = station_correct[i])
-#We can look at how adist assigned changes to the corrected names 
-
-unique(station_correct_rename) 
-#Here we can see that it assigned "Roe Station" and "Greenburg Station" to A stations
-#these are from 2015 and we know that at the time they only had 1 station which is A
-#so they are being renamed correctly. 
+# Apply corrections, keeping names that are already standardized and replace with correct name
 messy_secchi <- messy_secchi %>%
-  dplyr::mutate(Site = station_correct_rename$station_repaired)# we will take
-#the repaired column and make it the new station_name column in the dataset
+  dplyr::left_join(station_lookup, by = "Site") %>%
+  dplyr::mutate(Site = dplyr::coalesce(Site_corrected, Site)) %>%
+  dplyr::select(-Site_corrected)
+
+# Check the resulting station names
+unique(messy_secchi$Site)
 
 summary(messy_secchi$Time) # we can see these time points are in HMS but the times here 
-# are invalid as they are all the year 1899. This is likely due to the YMD being 
-#auto-populated in excel. We will remove the YMD and keep only HMS. 
+# are invalid as they are all the year 1899. This is due to the YMD being 
+#auto-assigned. We will remove the YMD and keep only HMS. 
 
 #We can fix this using the parse_date_time function from the lubridate package
 messy_secchi <- messy_secchi %>%
@@ -82,9 +75,9 @@ messy_secchi %>%
   assertr::verify(!is.na(Average_Recalc) == !is.na(`Average Secchi depth (m)`) ) #match recalced
 
 messy_secchi %>%
-  assertr::verify(is.na(Average_Recalc) | # recalc is NA or 
-      is.na(`Average Secchi depth (m)`) | #average is NA or
-      Average_Recalc == `Average Secchi depth (m)`)# both numeric values match)
+  assertr::verify(
+    (is.na(Average_Recalc) & is.na(`Average Secchi depth (m)`)) | # recalc is NA or average is NA or
+      near(Average_Recalc, `Average Secchi depth (m)`) ) # both values same or near (account for rounding)
 
 #Let's look at where there are NAs in the depth columns 
 summary(messy_secchi$`Secchi depth (m)`)
@@ -114,12 +107,12 @@ messy_secchi <- messy_secchi %>%
 
 # we can also ensure all these depth values are between 0 and some unknown positive number 
 messy_secchi %>% 
-  assertr::assert(within_bounds(0, Inf), ends_with("(m)"))
+  assertr::assert(assertr::within_bounds(0, Inf), ends_with("(m)"))
 
 #We will now look at wind cover 
 #This is expressed as a percentage and all values should be between 0-100
 messy_secchi %>% 
-assertr::assert(within_bounds(0, 100), `Cloud cover (%)`)
+assertr::assert(assertr::within_bounds(0, 100), `Cloud cover (%)`)
 
 #for our two written columns we can ensure there are no spaces on either side of entries 
 messy_secchi %>% 
@@ -157,79 +150,88 @@ messy_secchi <- messy_secchi %>%
 
 #To make wind conditions uniform we will group them into No wind, Light and Moderate 
 messy_secchi <- messy_secchi %>%
-  dplyr::mutate( Wind_conditions_new = dplyr::case_when(
+  dplyr::mutate( Wind_conditions_standard = dplyr::case_when(
       stringr::str_detect(stringr::str_to_lower(`Wind conditions`), "calm|no wind") ~ "No wind",
       stringr::str_detect(stringr::str_to_lower(`Wind conditions`), "light") ~ "Light",
       stringr::str_detect(stringr::str_to_lower(`Wind conditions`), "moderate") ~ "Moderate",
       TRUE ~ `Wind conditions`))
 
-unique(messy_secchi$Wind_conditions_new)
+unique(messy_secchi$Wind_conditions_standard)
 
 # where we see what is left is conditions which are recorded in kts. this stands for knots. 
 #upon looking online, There is a beaufort wind scale where 1-3 = Light air, 4-6 = light breeze,
-#and 7-10 gentle breeze. 
+#and 7-10 gentle breeze: 
+#Canada, E. and C. C. (2011, February 11). Beaufort wind scale table [Datasets]. 
+#https://www.canada.ca/en/environment-climate-change/services/general-marine-weather-information/understanding-forecasts/beaufort-wind-scale-table.html
+
+
 #Since all these values are between 1-5 i think all these values would be considered light. 
 #has for the value of "Wind switched to W and was stronger at about noon" there 
 #is not real indication, but "stronger" winds may suggest
 #moderate so I will classify it as that 
 messy_secchi <- messy_secchi %>%
-  dplyr::mutate( Wind_conditions_new = dplyr::case_when(
+  dplyr::mutate( Wind_conditions_standard = dplyr::case_when(
     stringr::str_detect(stringr::str_to_lower(`Wind conditions`), "kts") ~ "Light",
     stringr::str_detect(stringr::str_to_lower(`Wind conditions`), "stronger") ~ "Moderate",
-    TRUE ~ Wind_conditions_new))
+    TRUE ~ Wind_conditions_standard))
 
-unique(messy_secchi$Wind_conditions_new) #now these are all uniform 
+unique(messy_secchi$Wind_conditions_standard) #now these are all uniform 
 
-# we will make this new wind column to offical wind conditions column 
-messy_secchi <- messy_secchi %>%
-  dplyr::mutate( `Wind conditions` = Wind_conditions_new) %>%
-    dplyr::select(-c(Wind_conditions_new))
+# we will retain both new and old wind conditions columns for now 
 
 # finally we can look at comments 
 unique(messy_secchi$Comments)
 
 #lets look at the ones that include arrival times
 messy_secchi %>%
-  dplyr::filter(stringr::str_detect(Comments, regex("arrived", ignore_case = TRUE))) %>%
+  dplyr::filter(stringr::str_detect(Comments, stringr::regex("arrived", ignore_case = TRUE))) %>%
   dplyr::select(Time, Comments)
 #These times line up with recorded times, where recording starts 5 minutes after arrival
 #for this reason these comments are redundant and i think can be removed
 
 messy_secchi <- messy_secchi %>%
-  dplyr::mutate(Comments = dplyr::if_else(
-      stringr::str_detect(Comments, regex("arrived", ignore_case = TRUE)),
+  dplyr::mutate(Comments_clean = dplyr::if_else(
+      stringr::str_detect(Comments, stringr::regex("arrived", ignore_case = TRUE)),
       NA_character_,
       Comments ))
 
 #for the comment "brighter then yesterday" I think it would be neater to not make comments 
 #dependent on other columns. we can change this to something like "slightly bright"
 messy_secchi <- messy_secchi %>%
-  dplyr::mutate( Comments = dplyr::if_else(stringr::str_detect(Comments, 
-  regex("brighter than yeserday", ignore_case = TRUE)),"slightly bright", Comments))
+  dplyr::mutate( Comments_clean = dplyr::if_else(stringr::str_detect(Comments, 
+  stringr::regex("brighter than yeserday", ignore_case = TRUE)),"slightly bright", Comments_clean))
 
 #For the comment "Only gathered Secchi depth at Roe Station A!" 
 #we can change this to row station B and C to instead say "Depth not recorded"
 messy_secchi <- messy_secchi %>%
-  dplyr::mutate(Comments = dplyr::if_else(Site %in% c("Roe Station B", "Roe Station C") &
-    is.na(`Average Secchi depth (m)`),"Depth not recorded",Comments))
+  dplyr::mutate(Comments_clean = dplyr::if_else(Site %in% c("Roe Station B", "Roe Station C") &
+    is.na(`Average Secchi depth (m)`),"Depth not recorded",Comments_clean))
 #We can then remove the comment "Only gathered Secchi depth at Roe Station A!" 
 messy_secchi <- messy_secchi %>%
   dplyr::mutate(
-    Comments = dplyr::na_if(Comments, "Only gathered Secchi depth at Roe Station A!")
-  )
+    Comments_clean = dplyr::na_if(Comments_clean, "Only gathered Secchi depth at Roe Station A!") )
 #We can also remove unnecessary symbols in comments such as "!"
 messy_secchi <- messy_secchi %>%
-  dplyr::mutate(Comments = stringr::str_remove_all(Comments, "!"))
+  dplyr::mutate(Comments_clean = stringr::str_remove_all(Comments_clean, "!"))
 
-unique(messy_secchi$Comments)
+unique(messy_secchi$Comments_clean)
 
 #While it is technically tidy to have only one piece of information per cell, for the Datastream 
 #Schema Cloud cover, wind conditions and wind directions will need to be combined into one 
 #comment section, so we will make one comment section called "All_comments" 
 messy_secchi <- messy_secchi %>%
   dplyr::mutate(
-    All_comments = paste("Cloud cover (%):", `Cloud cover (%)`,"; Wind conditions:", 
-    `Wind conditions`, "; Wind direction:", `Wind direction`, "; Comments:", Comments ))
+    All_comments = apply(
+      cbind(
+        ifelse(is.na(`Cloud cover (%)`), NA, paste("Cloud cover (%):", `Cloud cover (%)`)),
+        ifelse(is.na(Wind_conditions_standard), NA, paste("Wind conditions standardized:", Wind_conditions_standard)),
+        ifelse(is.na(`Wind direction`), NA, paste("Wind direction:", `Wind direction`)),
+        ifelse(is.na(Comments_clean), NA, paste("Comments:", Comments_clean)) ),
+      1, \(x) paste(na.omit(x), collapse = "; ")))
+
+messy_secchi <- messy_secchi %>%
+  dplyr::mutate(All_comments = na_if(All_comments, "")) # if no comments at all make NA 
+
 
 
 ## Sechi Outliers## 
