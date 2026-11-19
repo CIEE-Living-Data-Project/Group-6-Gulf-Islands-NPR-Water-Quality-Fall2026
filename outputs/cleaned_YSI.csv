@@ -1,0 +1,1004 @@
+"Observation_ID","Site","Date (YYYY-MM-DD)","Depth (m)","Temperature (°C)","DO (mg/L)","SpCond (µS/cm)","original_comments","Comments"
+"YSI1","Greenburn Station A",2015-06-08,0,24.5,NA,226,NA,NA
+"YSI2","Greenburn Station A",2015-06-08,0.5,22.99,NA,218,NA,NA
+"YSI3","Greenburn Station A",2015-06-08,1,22.26,NA,214,NA,NA
+"YSI4","Greenburn Station A",2015-06-08,1.5,21.62,NA,210,NA,NA
+"YSI5","Greenburn Station A",2015-06-08,2,20.99,NA,208,NA,NA
+"YSI6","Greenburn Station A",2015-06-08,2.5,20.47,NA,206,NA,NA
+"YSI7","Greenburn Station A",2015-06-08,3,18.46,NA,198,NA,NA
+"YSI8","Greenburn Station A",2015-06-08,3.5,15.76,NA,188,NA,NA
+"YSI9","Greenburn Station A",2015-06-08,4,13.01,NA,176,NA,NA
+"YSI10","Greenburn Station A",2015-06-08,4.5,11.34,NA,173,NA,NA
+"YSI11","Greenburn Station A",2015-06-08,5,10,NA,170,NA,NA
+"YSI12","Greenburn Station A",2015-06-08,5.5,8.85,NA,166,NA,NA
+"YSI13","Greenburn Station A",2015-06-08,6,8,NA,167,NA,NA
+"YSI14","Greenburn Station A",2015-06-08,6.5,7.47,NA,176,NA,NA
+"YSI15","Greenburn Station A",2015-06-08,7,7.13,NA,191,NA,NA
+"YSI16","Greenburn Station A",2015-06-08,7.5,7.11,NA,200,NA,NA
+"YSI17","Roe Station A",2015-06-15,0,23.18,10.05,152,NA,NA
+"YSI18","Roe Station A",2015-06-15,0.5,22.39,10.24,150,NA,NA
+"YSI19","Roe Station A",2015-06-15,1,22.1,9.73,149,NA,NA
+"YSI20","Roe Station A",2015-06-15,1.5,21.35,6.98,147,NA,NA
+"YSI21","Roe Station A",2015-06-15,2,18.53,5.82,134,NA,NA
+"YSI22","Roe Station A",2015-06-15,2.5,14.35,0.53,122,NA,NA
+"YSI23","Roe Station A",2015-06-15,3,11.42,0.22,116,NA,NA
+"YSI24","Roe Station A",2015-06-15,3.5,9.79,0.18,110,NA,NA
+"YSI25","Roe Station A",2015-06-15,4,8.18,0.14,105,NA,NA
+"YSI26","Roe Station A",2015-06-15,4.5,7.3,0.13,103,NA,NA
+"YSI27","Roe Station A",2015-06-15,5,6.66,0.11,101,NA,NA
+"YSI28","Roe Station A",2015-06-15,5.5,6.17,0.1,100,NA,NA
+"YSI29","Roe Station A",2015-06-15,6,5.87,0.1,102,NA,NA
+"YSI30","Roe Station A",2015-06-15,6.5,5.69,0.09,103,NA,NA
+"YSI31","Roe Station A",2015-06-15,7,5.58,0.08,110,NA,NA
+"YSI32","Roe Station A",2015-06-15,7.5,5.54,0.08,113,NA,NA
+"YSI33","Roe Station A",2015-06-15,8,NA,NA,NA,NA,NA
+"YSI34","Roe Station A",2015-06-15,8.5,NA,NA,NA,NA,NA
+"YSI35","Roe Station A",2015-06-15,9,NA,NA,NA,NA,NA
+"YSI36","Greenburn Station A",2015-11-30,0,4.52,9.38,244,"Not sure why June 2015 SpCond data was to two decimal points and Nov/Dec data was to three decimal points. MD","Not sure why June 2015 SpCond data was to two decimal points and Nov/Dec data was to three decimal points. MD"
+"YSI37","Greenburn Station A",2015-11-30,0.5,4.51,9.35,244,NA,NA
+"YSI38","Greenburn Station A",2015-11-30,1,4.52,9.34,243,NA,NA
+"YSI39","Greenburn Station A",2015-11-30,1.5,4.49,9.33,244,NA,NA
+"YSI40","Greenburn Station A",2015-11-30,2,4.48,9.31,244,NA,NA
+"YSI41","Greenburn Station A",2015-11-30,2.5,4.47,9.3,244,NA,NA
+"YSI42","Greenburn Station A",2015-11-30,3,4.47,9.28,244,NA,NA
+"YSI43","Greenburn Station A",2015-11-30,3.5,4.46,9.27,244,NA,NA
+"YSI44","Greenburn Station A",2015-11-30,4,4.45,9.25,244,NA,NA
+"YSI45","Greenburn Station A",2015-11-30,4.5,4.45,9.24,243,NA,NA
+"YSI46","Greenburn Station A",2015-11-30,5,4.45,9.22,243,NA,NA
+"YSI47","Greenburn Station A",2015-11-30,5.5,4.44,9.21,244,NA,NA
+"YSI48","Greenburn Station A",2015-11-30,6,4.44,9.2,244,NA,NA
+"YSI49","Greenburn Station A",2015-11-30,6.5,4.44,9.2,244,NA,NA
+"YSI50","Greenburn Station A",2015-11-30,7,4.44,9.17,244,NA,NA
+"YSI51","Greenburn Station B",2015-11-30,0,4.44,10.9,244,NA,NA
+"YSI52","Greenburn Station B",2015-11-30,0.5,4.42,10.33,244,NA,NA
+"YSI53","Greenburn Station B",2015-11-30,1,4.42,9.83,244,NA,NA
+"YSI54","Greenburn Station B",2015-11-30,1.5,4.41,9.62,244,NA,NA
+"YSI55","Greenburn Station B",2015-11-30,2,4.42,9.5,244,NA,NA
+"YSI56","Greenburn Station B",2015-11-30,2.5,4.41,9.45,244,NA,NA
+"YSI57","Greenburn Station B",2015-11-30,3,4.41,9.38,244,NA,NA
+"YSI58","Greenburn Station B",2015-11-30,3.5,4.42,9.3,244,NA,NA
+"YSI59","Greenburn Station B",2015-11-30,4,4.42,9.23,244,NA,NA
+"YSI60","Greenburn Station B",2015-11-30,4.5,4.42,9.21,244,NA,NA
+"YSI61","Greenburn Station B",2015-11-30,5,4.42,9.19,244,NA,NA
+"YSI62","Greenburn Station B",2015-11-30,5.5,4.42,9.15,244,NA,NA
+"YSI63","Greenburn Station B",2015-11-30,6,4.42,9.1,244,NA,NA
+"YSI64","Greenburn Station B",2015-11-30,6.5,4.42,9.07,244,NA,NA
+"YSI65","Greenburn Station B",2015-11-30,7,4.42,9.05,244,NA,NA
+"YSI66","Greenburn Station C",2015-11-30,0,4.47,10.54,244,NA,NA
+"YSI67","Greenburn Station C",2015-11-30,0.5,4.45,10.06,244,NA,NA
+"YSI68","Greenburn Station C",2015-11-30,1,4.43,9.8,244,NA,NA
+"YSI69","Greenburn Station C",2015-11-30,1.5,4.44,9.62,244,NA,NA
+"YSI70","Greenburn Station C",2015-11-30,2,4.43,9.5,244,NA,NA
+"YSI71","Greenburn Station C",2015-11-30,2.5,4.43,9.41,244,NA,NA
+"YSI72","Greenburn Station C",2015-11-30,3,4.42,9.3,244,NA,NA
+"YSI73","Greenburn Station C",2015-11-30,3.5,4.43,9.22,244,NA,NA
+"YSI74","Greenburn Station C",2015-11-30,4,4.43,9.2,244,NA,NA
+"YSI75","Greenburn Station C",2015-11-30,4.5,4.43,9.22,244,NA,NA
+"YSI76","Greenburn Station C",2015-11-30,5,4.43,9.24,244,NA,NA
+"YSI77","Greenburn Station C",2015-11-30,5.5,4.43,9.23,244,NA,NA
+"YSI78","Greenburn Station C",2015-11-30,6,4.42,9.16,244,NA,NA
+"YSI79","Greenburn Station C",2015-11-30,6.5,4.42,9.1,244,NA,NA
+"YSI80","Greenburn Station C",2015-11-30,7,4.42,9.05,244,NA,NA
+"YSI81","Roe Station A",2015-12-07,0,6.19,5.47,163,NA,NA
+"YSI82","Roe Station A",2015-12-07,0.5,6.17,5.43,163,NA,NA
+"YSI83","Roe Station A",2015-12-07,1,6.17,5.43,163,NA,NA
+"YSI84","Roe Station A",2015-12-07,1.5,6.16,5.42,163,NA,NA
+"YSI85","Roe Station A",2015-12-07,2,6.16,5.39,163,NA,NA
+"YSI86","Roe Station A",2015-12-07,2.5,6.15,5.36,163,NA,NA
+"YSI87","Roe Station A",2015-12-07,3,6.13,5.34,163,NA,NA
+"YSI88","Roe Station A",2015-12-07,3.5,6.05,5.29,163,NA,NA
+"YSI89","Roe Station A",2015-12-07,4,6.02,5.15,163,NA,NA
+"YSI90","Roe Station A",2015-12-07,4.5,5.98,4.9,163,NA,NA
+"YSI91","Roe Station A",2015-12-07,5,5.95,4.72,163,NA,NA
+"YSI92","Roe Station A",2015-12-07,5.5,5.93,4.56,163,NA,NA
+"YSI93","Roe Station A",2015-12-07,6,5.91,4.41,163,NA,NA
+"YSI94","Roe Station A",2015-12-07,6.5,5.65,4.29,164,NA,NA
+"YSI95","Roe Station A",2015-12-07,7,5.55,3.79,164,NA,NA
+"YSI96","Roe Station A",2015-12-07,7.5,5.45,2.4,165,NA,NA
+"YSI97","Roe Station A",2015-12-07,8,5.41,1.56,165,NA,NA
+"YSI98","Roe Station A",2015-12-07,8.5,5.35,1.34,165,NA,NA
+"YSI99","Roe Station A",2015-12-07,9,5.33,0.7,166,NA,NA
+"YSI100","Roe Station B",2015-12-07,0,6.2,5.55,162,NA,NA
+"YSI101","Roe Station B",2015-12-07,0.5,6.19,5.55,163,NA,NA
+"YSI102","Roe Station B",2015-12-07,1,6.18,5.56,163,NA,NA
+"YSI103","Roe Station B",2015-12-07,1.5,6.16,5.52,163,NA,NA
+"YSI104","Roe Station B",2015-12-07,2,6.16,5.53,163,NA,NA
+"YSI105","Roe Station B",2015-12-07,2.5,6.13,5.55,163,NA,NA
+"YSI106","Roe Station B",2015-12-07,3,6.09,5.43,163,NA,NA
+"YSI107","Roe Station B",2015-12-07,3.5,6.06,5.33,163,NA,NA
+"YSI108","Roe Station B",2015-12-07,4,6.03,5.11,163,NA,NA
+"YSI109","Roe Station B",2015-12-07,4.5,5.93,4.82,163,NA,NA
+"YSI110","Roe Station B",2015-12-07,5,5.93,4.5,163,NA,NA
+"YSI111","Roe Station B",2015-12-07,5.5,5.92,4.27,163,NA,NA
+"YSI112","Roe Station B",2015-12-07,6,5.86,4.15,164,NA,NA
+"YSI113","Roe Station B",2015-12-07,6.5,5.72,3.75,164,NA,NA
+"YSI114","Roe Station B",2015-12-07,7,5.54,2.13,165,NA,NA
+"YSI115","Roe Station B",2015-12-07,7.5,5.45,1.29,165,NA,NA
+"YSI116","Roe Station B",2015-12-07,8,5.42,1.03,165,NA,NA
+"YSI117","Roe Station B",2015-12-07,8.5,5.36,0.98,165,NA,NA
+"YSI118","Roe Station B",2015-12-07,9,5.34,0.46,165,NA,NA
+"YSI119","Roe Station C",2015-12-07,0,6.21,5.42,163,NA,NA
+"YSI120","Roe Station C",2015-12-07,0.5,6.18,5.4,163,NA,NA
+"YSI121","Roe Station C",2015-12-07,1,6.15,5.33,163,NA,NA
+"YSI122","Roe Station C",2015-12-07,1.5,6.15,5.27,163,NA,NA
+"YSI123","Roe Station C",2015-12-07,2,6.13,5.25,163,NA,NA
+"YSI124","Roe Station C",2015-12-07,2.5,6.08,5.16,163,NA,NA
+"YSI125","Roe Station C",2015-12-07,3,6.08,4.95,163,NA,NA
+"YSI126","Roe Station C",2015-12-07,3.5,6.07,5.89,163,NA,NA
+"YSI127","Roe Station C",2015-12-07,4,6.02,4.87,163,NA,NA
+"YSI128","Roe Station C",2015-12-07,4.5,5.92,4.77,163,NA,NA
+"YSI129","Roe Station C",2015-12-07,5,5.9,4.36,163,NA,NA
+"YSI130","Roe Station C",2015-12-07,5.5,5.87,4.1,164,NA,NA
+"YSI131","Roe Station C",2015-12-07,6,5.85,3.81,164,NA,NA
+"YSI132","Roe Station C",2015-12-07,6.5,5.66,2.9,164,NA,NA
+"YSI133","Roe Station C",2015-12-07,7,5.62,2.5,164,NA,NA
+"YSI134","Roe Station C",2015-12-07,7.5,5.42,1.05,164,NA,NA
+"YSI135","Roe Station C",2015-12-07,8,5.39,0.71,165,NA,NA
+"YSI136","Roe Station C",2015-12-07,8.5,5.32,0.27,165,NA,NA
+"YSI137","Roe Station C",2015-12-07,9,5.29,0.2,165,NA,NA
+"YSI138","Greenburn Station A",2016-11-21,0,9.21,7.19,164,NA,NA
+"YSI139","Greenburn Station A",2016-11-21,0.5,8.99,7.22,164,NA,NA
+"YSI140","Greenburn Station A",2016-11-21,1,8.89,7.08,163,NA,NA
+"YSI141","Greenburn Station A",2016-11-21,1.5,8.88,6.95,163,NA,NA
+"YSI142","Greenburn Station A",2016-11-21,2,8.87,6.88,163,NA,NA
+"YSI143","Greenburn Station A",2016-11-21,2.5,8.87,6.84,163,NA,NA
+"YSI144","Greenburn Station A",2016-11-21,3,8.86,6.8,163,NA,NA
+"YSI145","Greenburn Station A",2016-11-21,3.5,8.86,6.77,163,NA,NA
+"YSI146","Greenburn Station A",2016-11-21,4,8.86,6.75,163,NA,NA
+"YSI147","Greenburn Station A",2016-11-21,4.5,8.85,6.71,163,NA,NA
+"YSI148","Greenburn Station A",2016-11-21,5,8.85,6.53,163,NA,NA
+"YSI149","Greenburn Station A",2016-11-21,5.5,8.85,6.43,163,NA,NA
+"YSI150","Greenburn Station A",2016-11-21,6,8.85,6.48,163,NA,NA
+"YSI151","Greenburn Station A",2016-11-21,6.5,8.84,6.45,163,NA,NA
+"YSI152","Greenburn Station A",2016-11-21,7,8.83,6.22,163,NA,NA
+"YSI153","Greenburn Station B",2016-11-23,0,8.52,7.6,163,NA,NA
+"YSI154","Greenburn Station B",2016-11-23,0.5,8.5,10.25,160,NA,NA
+"YSI155","Greenburn Station B",2016-11-23,1,8.52,8.4,160,NA,NA
+"YSI156","Greenburn Station B",2016-11-23,1.5,8.52,7.91,162,NA,NA
+"YSI157","Greenburn Station B",2016-11-23,2,8.52,7.73,162,NA,NA
+"YSI158","Greenburn Station B",2016-11-23,2.5,8.51,7.67,162,NA,NA
+"YSI159","Greenburn Station B",2016-11-23,3,8.52,7.62,162,NA,NA
+"YSI160","Greenburn Station B",2016-11-23,3.5,8.52,7.61,162,NA,NA
+"YSI161","Greenburn Station B",2016-11-23,4,8.51,7.61,162,NA,NA
+"YSI162","Greenburn Station B",2016-11-23,4.5,8.51,7.6,162,NA,NA
+"YSI163","Greenburn Station B",2016-11-23,5,8.51,7.59,162,NA,NA
+"YSI164","Greenburn Station B",2016-11-23,5.5,8.51,7.58,162,NA,NA
+"YSI165","Greenburn Station B",2016-11-23,6,8.51,7.59,162,NA,NA
+"YSI166","Greenburn Station B",2016-11-23,6.5,8.51,7.59,162,NA,NA
+"YSI167","Greenburn Station B",2016-11-23,7,8.6,7.58,163,NA,NA
+"YSI168","Greenburn Station C",2016-11-23,0,8.57,8.57,163,NA,NA
+"YSI169","Greenburn Station C",2016-11-23,0.5,8.56,8.02,162,NA,NA
+"YSI170","Greenburn Station C",2016-11-23,1,8.54,7.8,162,NA,NA
+"YSI171","Greenburn Station C",2016-11-23,1.5,8.53,7.75,161,NA,NA
+"YSI172","Greenburn Station C",2016-11-23,2,8.52,7.66,161,NA,NA
+"YSI173","Greenburn Station C",2016-11-23,2.5,8.52,7.62,161,NA,NA
+"YSI174","Greenburn Station C",2016-11-23,3,8.52,7.54,161,NA,NA
+"YSI175","Greenburn Station C",2016-11-23,3.5,8.52,7.5,161,NA,NA
+"YSI176","Greenburn Station C",2016-11-23,4,8.51,7.49,161,NA,NA
+"YSI177","Greenburn Station C",2016-11-23,4.5,8.51,7.48,161,NA,NA
+"YSI178","Greenburn Station C",2016-11-23,5,8.51,7.46,161,NA,NA
+"YSI179","Greenburn Station C",2016-11-23,5.5,8.51,7.44,161,NA,NA
+"YSI180","Greenburn Station C",2016-11-23,6,8.49,7.35,161,NA,NA
+"YSI181","Greenburn Station C",2016-11-23,6.5,8.48,7.33,161,NA,NA
+"YSI182","Greenburn Station C",2016-11-23,7,8.49,7.26,161,NA,NA
+"YSI183","Roe Station A",2016-11-29,0,7.67,7.66,99,NA,NA
+"YSI184","Roe Station A",2016-11-29,0.5,7.65,8.16,102,NA,NA
+"YSI185","Roe Station A",2016-11-29,1,7.58,5.84,102,NA,NA
+"YSI186","Roe Station A",2016-11-29,1.5,7.56,5.76,102,NA,NA
+"YSI187","Roe Station A",2016-11-29,2,7.55,5.72,102,NA,NA
+"YSI188","Roe Station A",2016-11-29,2.5,7.54,5.66,102,NA,NA
+"YSI189","Roe Station A",2016-11-29,3,7.54,5.66,102,NA,NA
+"YSI190","Roe Station A",2016-11-29,3.5,7.53,5.63,102,NA,NA
+"YSI191","Roe Station A",2016-11-29,4,7.53,5.6,102,NA,NA
+"YSI192","Roe Station A",2016-11-29,4.5,7.52,5.57,102,NA,NA
+"YSI193","Roe Station A",2016-11-29,5,7.52,5.56,102,NA,NA
+"YSI194","Roe Station A",2016-11-29,5.5,7.52,5.55,102,NA,NA
+"YSI195","Roe Station A",2016-11-29,6,7.52,5.35,102,NA,NA
+"YSI196","Roe Station A",2016-11-29,6.5,7.48,5.24,102,NA,NA
+"YSI197","Roe Station A",2016-11-29,7,7.45,4.94,103,NA,NA
+"YSI198","Roe Station A",2016-11-29,7.5,7.31,3.14,108,NA,NA
+"YSI199","Roe Station A",2016-11-29,8,6.82,0.72,135,NA,NA
+"YSI200","Roe Station A",2016-11-29,8.5,6.76,0.44,142,NA,NA
+"YSI201","Roe Station A",2016-11-29,9,6.76,0.28,159,NA,NA
+"YSI202","Roe Station B",2016-11-29,0,7.73,6.87,103,NA,NA
+"YSI203","Roe Station B",2016-11-29,0.5,7.7,6.26,103,NA,NA
+"YSI204","Roe Station B",2016-11-29,1,7.67,5.96,103,NA,NA
+"YSI205","Roe Station B",2016-11-29,1.5,7.58,5.76,102,NA,NA
+"YSI206","Roe Station B",2016-11-29,2,7.56,5.71,102,NA,NA
+"YSI207","Roe Station B",2016-11-29,2.5,7.55,5.67,102,NA,NA
+"YSI208","Roe Station B",2016-11-29,3,7.55,5.64,102,NA,NA
+"YSI209","Roe Station B",2016-11-29,3.5,7.54,5.64,102,NA,NA
+"YSI210","Roe Station B",2016-11-29,4,7.54,5.61,102,NA,NA
+"YSI211","Roe Station B",2016-11-29,4.5,7.54,5.58,102,NA,NA
+"YSI212","Roe Station B",2016-11-29,5,7.53,5.56,102,NA,NA
+"YSI213","Roe Station B",2016-11-29,5.5,7.53,5.56,102,NA,NA
+"YSI214","Roe Station B",2016-11-29,6,7.53,5.59,102,NA,NA
+"YSI215","Roe Station B",2016-11-29,6.5,7.49,5.57,102,NA,NA
+"YSI216","Roe Station B",2016-11-29,7,7.44,5.16,103,NA,NA
+"YSI217","Roe Station B",2016-11-29,7.5,7.3,1.39,115,NA,NA
+"YSI218","Roe Station B",2016-11-29,8,6.92,0.69,132,NA,NA
+"YSI219","Roe Station B",2016-11-29,8.5,6.57,0.48,142,NA,NA
+"YSI220","Roe Station B",2016-11-29,9,6.43,0.35,152,NA,NA
+"YSI221","Roe Station C",2016-12-07,0,5.57,4.53,99,NA,NA
+"YSI222","Roe Station C",2016-12-07,0.5,5.59,4.28,99,NA,NA
+"YSI223","Roe Station C",2016-12-07,1,5.59,4.21,99,NA,NA
+"YSI224","Roe Station C",2016-12-07,1.5,5.6,4.16,99,NA,NA
+"YSI225","Roe Station C",2016-12-07,2,5.6,4.11,99,NA,NA
+"YSI226","Roe Station C",2016-12-07,2.5,5.6,4.04,99,NA,NA
+"YSI227","Roe Station C",2016-12-07,3,5.6,4.02,99,NA,NA
+"YSI228","Roe Station C",2016-12-07,3.5,5.6,4.02,99,NA,NA
+"YSI229","Roe Station C",2016-12-07,4,5.59,4.01,99,NA,NA
+"YSI230","Roe Station C",2016-12-07,4.5,5.59,4,99,NA,NA
+"YSI231","Roe Station C",2016-12-07,5,5.58,4,99,NA,NA
+"YSI232","Roe Station C",2016-12-07,5.5,5.58,3.99,99,NA,NA
+"YSI233","Roe Station C",2016-12-07,6,5.56,3.97,99,NA,NA
+"YSI234","Roe Station C",2016-12-07,6.5,5.54,3.94,99,NA,NA
+"YSI235","Roe Station C",2016-12-07,7,5.54,3.9,99,NA,NA
+"YSI236","Roe Station C",2016-12-07,7.5,5.51,3.89,99,NA,NA
+"YSI237","Roe Station C",2016-12-07,8,5.51,3.87,99,NA,NA
+"YSI238","Roe Station C",2016-12-07,8.5,5.53,3.85,104,NA,NA
+"YSI239","Roe Station C",2016-12-07,9,5.56,3.73,107,NA,NA
+"YSI240","Roe Station C",2016-12-07,9.5,5.74,3.5,117,NA,NA
+"YSI241","Greenburn Station A",2017-11-28,0,6.79,9.87,162,NA,NA
+"YSI242","Greenburn Station A",2017-11-28,0.5,6.8,9.61,162,NA,NA
+"YSI243","Greenburn Station A",2017-11-28,1,6.79,9.57,162,NA,NA
+"YSI244","Greenburn Station A",2017-11-28,1.5,6.79,9.53,162,NA,NA
+"YSI245","Greenburn Station A",2017-11-28,2,6.79,9.55,162,NA,NA
+"YSI246","Greenburn Station A",2017-11-28,2.5,6.79,9.52,162,NA,NA
+"YSI247","Greenburn Station A",2017-11-28,3,6.78,9.47,162,NA,NA
+"YSI248","Greenburn Station A",2017-11-28,3.5,6.76,9.4,162,NA,NA
+"YSI249","Greenburn Station A",2017-11-28,4,6.77,9.25,162,NA,NA
+"YSI250","Greenburn Station A",2017-11-28,4.5,6.76,9.26,162,NA,NA
+"YSI251","Greenburn Station A",2017-11-28,5,6.76,9.24,162,NA,NA
+"YSI252","Greenburn Station A",2017-11-28,5.5,6.75,9.2,162,NA,NA
+"YSI253","Greenburn Station A",2017-11-28,6,6.69,9.13,164,NA,NA
+"YSI254","Greenburn Station B",2017-11-28,0,6.79,10.53,159,NA,NA
+"YSI255","Greenburn Station B",2017-11-28,0.5,6.8,10.14,159,NA,NA
+"YSI256","Greenburn Station B",2017-11-28,1,6.8,9.96,159,NA,NA
+"YSI257","Greenburn Station B",2017-11-28,1.5,6.8,9.81,159,NA,NA
+"YSI258","Greenburn Station B",2017-11-28,2,6.8,9.69,159,NA,NA
+"YSI259","Greenburn Station B",2017-11-28,2.5,6.8,9.64,159,NA,NA
+"YSI260","Greenburn Station B",2017-11-28,3,6.79,9.61,159,NA,NA
+"YSI261","Greenburn Station B",2017-11-28,3.5,6.78,9.54,159,NA,NA
+"YSI262","Greenburn Station B",2017-11-28,4,6.79,9.33,159,NA,NA
+"YSI263","Greenburn Station B",2017-11-28,4.5,6.79,9.32,159,NA,NA
+"YSI264","Greenburn Station B",2017-11-28,5,6.79,9.32,159,NA,NA
+"YSI265","Greenburn Station B",2017-11-28,5.5,6.77,9.31,159,NA,NA
+"YSI266","Greenburn Station C",2017-11-28,0,6.79,10.33,159,NA,NA
+"YSI267","Greenburn Station C",2017-11-28,0.5,6.8,9.89,159,NA,NA
+"YSI268","Greenburn Station C",2017-11-28,1,6.8,9.83,159,NA,NA
+"YSI269","Greenburn Station C",2017-11-28,1.5,6.8,9.76,159,NA,NA
+"YSI270","Greenburn Station C",2017-11-28,2,6.79,9.67,159,NA,NA
+"YSI271","Greenburn Station C",2017-11-28,2.5,6.79,9.59,159,NA,NA
+"YSI272","Greenburn Station C",2017-11-28,3,6.79,9.59,159,NA,NA
+"YSI273","Greenburn Station C",2017-11-28,3.5,6.79,9.56,159,NA,NA
+"YSI274","Greenburn Station C",2017-11-28,4,6.79,9.55,159,NA,NA
+"YSI275","Greenburn Station C",2017-11-28,4.5,6.78,9.52,159,NA,NA
+"YSI276","Greenburn Station C",2017-11-28,5,6.78,9.51,159,NA,NA
+"YSI277","Greenburn Station C",2017-11-28,5.5,6.75,9.37,159,NA,NA
+"YSI278","Roe Station A",2017-11-29,0,6.7,9.52,103,NA,NA
+"YSI279","Roe Station A",2017-11-29,0.5,6.7,9.08,103,NA,NA
+"YSI280","Roe Station A",2017-11-29,1,6.7,9.7,103,NA,NA
+"YSI281","Roe Station A",2017-11-29,1.5,6.7,9.5,103,NA,NA
+"YSI282","Roe Station A",2017-11-29,2,6.7,9.43,103,NA,NA
+"YSI283","Roe Station A",2017-11-29,2.5,6.69,9.42,103,NA,NA
+"YSI284","Roe Station A",2017-11-29,3,6.7,9.41,103,NA,NA
+"YSI285","Roe Station A",2017-11-29,3.5,6.69,9.39,103,NA,NA
+"YSI286","Roe Station A",2017-11-29,4,6.69,9.38,103,NA,NA
+"YSI287","Roe Station A",2017-11-29,4.5,6.69,9.37,103,NA,NA
+"YSI288","Roe Station A",2017-11-29,5,6.69,9.37,103,NA,NA
+"YSI289","Roe Station A",2017-11-29,5.5,6.67,9.35,103,NA,NA
+"YSI290","Roe Station A",2017-11-29,6,6.58,8.16,105,NA,NA
+"YSI291","Roe Station A",2017-11-29,6.5,6.55,7.21,105,NA,NA
+"YSI292","Roe Station A",2017-11-29,7,6.53,6.22,105,NA,NA
+"YSI293","Roe Station A",2017-11-29,7.5,6.45,3.35,111,NA,NA
+"YSI294","Roe Station A",2017-11-29,8,6.34,2.29,121,NA,NA
+"YSI295","Roe Station A",2017-11-29,8.5,6.27,1.55,126,NA,NA
+"YSI296","Roe Station A",2017-11-29,9,6.17,1.22,136,NA,NA
+"YSI297","Roe Station B",2017-11-29,0,6.7,9.81,102,NA,NA
+"YSI298","Roe Station B",2017-11-29,0.5,6.7,9.78,102,NA,NA
+"YSI299","Roe Station B",2017-11-29,1,6.7,9.73,102,NA,NA
+"YSI300","Roe Station B",2017-11-29,1.5,6.7,9.66,102,NA,NA
+"YSI301","Roe Station B",2017-11-29,2,6.7,9.62,102,NA,NA
+"YSI302","Roe Station B",2017-11-29,2.5,6.69,9.6,102,NA,NA
+"YSI303","Roe Station B",2017-11-29,3,6.69,9.57,102,NA,NA
+"YSI304","Roe Station B",2017-11-29,3.5,6.69,9.55,102,NA,NA
+"YSI305","Roe Station B",2017-11-29,4,6.69,9.54,102,NA,NA
+"YSI306","Roe Station B",2017-11-29,4.5,6.69,9.51,102,NA,NA
+"YSI307","Roe Station B",2017-11-29,5,6.68,9.46,102,NA,NA
+"YSI308","Roe Station B",2017-11-29,5.5,6.67,9.21,103,NA,NA
+"YSI309","Roe Station B",2017-11-29,6,6.67,9.12,103,NA,NA
+"YSI310","Roe Station B",2017-11-29,6.5,6.55,8.82,104,NA,NA
+"YSI311","Roe Station B",2017-11-29,7,6.53,7.62,105,NA,NA
+"YSI312","Roe Station B",2017-11-29,7.5,6.44,3.39,111,NA,NA
+"YSI313","Roe Station B",2017-11-29,8,6.35,2.02,119,NA,NA
+"YSI314","Roe Station B",2017-11-29,8.5,6.31,1.17,123,NA,NA
+"YSI315","Roe Station B",2017-11-29,9,6.17,0.96,133,NA,NA
+"YSI316","Roe Station C",2017-11-29,0,6.72,9.82,103,NA,NA
+"YSI317","Roe Station C",2017-11-29,0.5,6.72,9.77,103,NA,NA
+"YSI318","Roe Station C",2017-11-29,1,6.71,9.74,103,NA,NA
+"YSI319","Roe Station C",2017-11-29,1.5,6.7,9.6,102,NA,NA
+"YSI320","Roe Station C",2017-11-29,2,6.7,9.54,102,NA,NA
+"YSI321","Roe Station C",2017-11-29,2.5,6.69,9.41,102,NA,NA
+"YSI322","Roe Station C",2017-11-29,3,6.68,9.36,102,NA,NA
+"YSI323","Roe Station C",2017-11-29,3.5,6.68,9.31,102,NA,NA
+"YSI324","Roe Station C",2017-11-29,4,6.68,9.28,102,NA,NA
+"YSI325","Roe Station C",2017-11-29,4.5,6.67,9.26,102,NA,NA
+"YSI326","Roe Station C",2017-11-29,5,6.67,9.26,102,NA,NA
+"YSI327","Roe Station C",2017-11-29,5.5,6.67,9.27,103,NA,NA
+"YSI328","Roe Station C",2017-11-29,6,6.62,9.21,104,NA,NA
+"YSI329","Roe Station C",2017-11-29,6.5,6.59,8.32,104,NA,NA
+"YSI330","Roe Station C",2017-11-29,7,6.54,7.23,105,NA,NA
+"YSI331","Roe Station C",2017-11-29,7.5,6.44,4.82,110,NA,NA
+"YSI332","Roe Station C",2017-11-29,8,6.36,3.54,118,NA,NA
+"YSI333","Roe Station C",2017-11-29,8.5,6.27,1.95,125,NA,NA
+"YSI334","Roe Station C",2017-11-29,9,6.19,1.46,138,NA,NA
+"YSI335","Greenburn Station A",2018-11-19,0,8.13,5.48,179,NA,NA
+"YSI336","Greenburn Station A",2018-11-19,0.5,7.88,5.15,178,NA,NA
+"YSI337","Greenburn Station A",2018-11-19,1,7.75,4.75,177,NA,NA
+"YSI338","Greenburn Station A",2018-11-19,1.5,7.74,4.62,177,NA,NA
+"YSI339","Greenburn Station A",2018-11-19,2,7.74,4.5,177,NA,NA
+"YSI340","Greenburn Station A",2018-11-19,2.5,7.73,4.42,177,NA,NA
+"YSI341","Greenburn Station A",2018-11-19,3,7.73,4.36,177,NA,NA
+"YSI342","Greenburn Station A",2018-11-19,3.5,7.73,4.3,177,NA,NA
+"YSI343","Greenburn Station A",2018-11-19,4,7.71,4.25,177,NA,NA
+"YSI344","Greenburn Station A",2018-11-19,4.5,7.66,4.15,177,NA,NA
+"YSI345","Greenburn Station A",2018-11-19,5,7.65,4,177,NA,NA
+"YSI346","Greenburn Station A",2018-11-19,5.5,7.61,4.06,177,NA,NA
+"YSI347","Greenburn Station A",2018-11-19,6,7.48,4.34,176,NA,NA
+"YSI348","Greenburn Station A",2018-11-19,6.5,7.45,4,176,NA,NA
+"YSI349","Greenburn Station A",2018-11-19,7,7.58,2.01,211,"Hit bottom at 7m","Hit bottom at 7m"
+"YSI350","Greenburn Station B",2018-11-19,0,8.25,5.44,179,NA,NA
+"YSI351","Greenburn Station B",2018-11-19,0.5,8.16,5.31,178,NA,NA
+"YSI352","Greenburn Station B",2018-11-19,1,7.8,5.03,176,NA,NA
+"YSI353","Greenburn Station B",2018-11-19,1.5,7.74,4.74,176,NA,NA
+"YSI354","Greenburn Station B",2018-11-19,2,7.72,4.65,176,NA,NA
+"YSI355","Greenburn Station B",2018-11-19,2.5,7.71,4.6,176,NA,NA
+"YSI356","Greenburn Station B",2018-11-19,3,7.7,4.59,176,NA,NA
+"YSI357","Greenburn Station B",2018-11-19,3.5,7.69,4.55,176,NA,NA
+"YSI358","Greenburn Station B",2018-11-19,4,7.68,4.52,176,NA,NA
+"YSI359","Greenburn Station B",2018-11-19,4.5,7.61,4.53,176,NA,NA
+"YSI360","Greenburn Station B",2018-11-19,5,7.53,4.57,175,NA,NA
+"YSI361","Greenburn Station B",2018-11-19,5.5,8.21,1.29,175,"Hit bottom","Hit bottom"
+"YSI362","Greenburn Station C",2018-11-19,0,8.61,7.31,181,NA,NA
+"YSI363","Greenburn Station C",2018-11-19,0.5,7.94,5.75,178,NA,NA
+"YSI364","Greenburn Station C",2018-11-19,1,7.76,5.01,177,NA,NA
+"YSI365","Greenburn Station C",2018-11-19,1.5,7.73,4.67,177,NA,NA
+"YSI366","Greenburn Station C",2018-11-19,2,7.72,4.4,177,NA,NA
+"YSI367","Greenburn Station C",2018-11-19,2.5,7.71,4.37,176,NA,NA
+"YSI368","Greenburn Station C",2018-11-19,3,7.7,4.41,176,NA,NA
+"YSI369","Greenburn Station C",2018-11-19,3.5,7.68,4.48,176,NA,NA
+"YSI370","Greenburn Station C",2018-11-19,4,7.66,4.5,176,NA,NA
+"YSI371","Greenburn Station C",2018-11-19,4.5,7.99,3.38,183,"Hit bottom","Hit bottom"
+"YSI372","Roe Station A",2018-12-10,0,5.53,15.56,111,"DO is jumping around within 1.00mg/L. Decided not to record as sonde was showing DO%ages well over 100%.","DO is jumping around within 1.00mg/L. Decided not to record as sonde was showing DO%ages well over 100%."
+"YSI373","Roe Station A",2018-12-10,0.5,5.42,16.39,110,"DO is jumping around within 1.00mg/L. Decided not to record as sonde was showing DO%ages well over 100%.","DO is jumping around within 1.00mg/L. Decided not to record as sonde was showing DO%ages well over 100%."
+"YSI374","Roe Station A",2018-12-10,1,5.37,NA,110,NA,NA
+"YSI375","Roe Station A",2018-12-10,1.5,5.34,NA,110,NA,NA
+"YSI376","Roe Station A",2018-12-10,2,5.34,NA,110,NA,NA
+"YSI377","Roe Station A",2018-12-10,2.5,5.34,NA,110,NA,NA
+"YSI378","Roe Station A",2018-12-10,3,5.33,NA,110,NA,NA
+"YSI379","Roe Station A",2018-12-10,3.5,5.33,NA,110,NA,NA
+"YSI380","Roe Station A",2018-12-10,4,5.34,NA,110,NA,NA
+"YSI381","Roe Station A",2018-12-10,4.5,5.34,NA,110,NA,NA
+"YSI382","Roe Station A",2018-12-10,5,5.34,NA,110,NA,NA
+"YSI383","Roe Station A",2018-12-10,5.5,5.33,NA,110,NA,NA
+"YSI384","Roe Station A",2018-12-10,6,5.24,NA,110,NA,NA
+"YSI385","Roe Station A",2018-12-10,6.5,5.22,NA,110,NA,NA
+"YSI386","Roe Station A",2018-12-10,7,5.2,NA,110,NA,NA
+"YSI387","Roe Station A",2018-12-10,7.5,5.18,NA,110,NA,NA
+"YSI388","Roe Station A",2018-12-10,8,5.18,NA,110,NA,NA
+"YSI389","Roe Station A",2018-12-10,8.5,5.23,NA,115,NA,NA
+"YSI390","Roe Station A",2018-12-10,9,5.57,NA,182,NA,NA
+"YSI391","Roe Station A",2018-12-11,9.5,5.67,NA,252,"Approx bottom","Approx bottom"
+"YSI392","Roe Station B",2018-12-10,0,5.6,NA,111,NA,NA
+"YSI393","Roe Station B",2018-12-10,0.5,5.47,NA,110,NA,NA
+"YSI394","Roe Station B",2018-12-10,1,5.37,10.68,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI395","Roe Station B",2018-12-10,1.5,5.35,10.46,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI396","Roe Station B",2018-12-10,2,5.34,10.22,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI397","Roe Station B",2018-12-10,2.5,5.33,10.21,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI398","Roe Station B",2018-12-10,3,5.32,9.81,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI399","Roe Station B",2018-12-10,3.5,5.31,9.73,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI400","Roe Station B",2018-12-10,4,5.29,9.66,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI401","Roe Station B",2018-12-10,4.5,5.28,9.52,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI402","Roe Station B",2018-12-10,5,5.28,9.36,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI403","Roe Station B",2018-12-10,5.5,5.25,9.24,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI404","Roe Station B",2018-12-10,6,5.24,8.83,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI405","Roe Station B",2018-12-10,6.5,5.22,8.7,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI406","Roe Station B",2018-12-10,7,5.22,8.24,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI407","Roe Station B",2018-12-10,7.5,5.21,8.14,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI408","Roe Station B",2018-12-10,8,5.18,7.84,110,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI409","Roe Station B",2018-12-10,8.5,5.23,7.02,121,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI410","Roe Station B",2018-12-10,9,5.44,7.67,169,"Bottom.","Bottom."
+"YSI411","Roe Station C",2018-12-10,0,5.62,12.09,110,NA,NA
+"YSI412","Roe Station C",2018-12-10,0.5,5.49,10.71,109,NA,NA
+"YSI413","Roe Station C",2018-12-10,1,5.46,9.92,109,NA,NA
+"YSI414","Roe Station C",2018-12-10,1.5,5.35,9.07,109,NA,NA
+"YSI415","Roe Station C",2018-12-10,2,5.34,8.56,109,NA,NA
+"YSI416","Roe Station C",2018-12-10,2.5,5.34,8.35,109,NA,NA
+"YSI417","Roe Station C",2018-12-10,3,5.29,7.64,109,NA,NA
+"YSI418","Roe Station C",2018-12-10,3.5,5.28,7.45,109,NA,NA
+"YSI419","Roe Station C",2018-12-10,4,5.28,7.37,109,NA,NA
+"YSI420","Roe Station C",2018-12-10,4.5,5.28,7.21,109,NA,NA
+"YSI421","Roe Station C",2018-12-10,5,5.27,7.1,109,NA,NA
+"YSI422","Roe Station C",2018-12-10,5.5,5.25,6.97,109,NA,NA
+"YSI423","Roe Station C",2018-12-10,6,5.24,6.8,109,NA,NA
+"YSI424","Roe Station C",2018-12-10,6.5,5.24,6.59,109,NA,NA
+"YSI425","Roe Station C",2018-12-10,7,5.21,6.34,109,NA,NA
+"YSI426","Roe Station C",2018-12-10,7.5,5.2,6.08,109,NA,NA
+"YSI427","Roe Station C",2018-12-10,8,5.18,5.88,109,NA,NA
+"YSI428","Roe Station C",2018-12-10,8.5,5.24,5.5,123,"Bottom.","Bottom."
+"YSI429","Roe Station A",2019-12-02,0,4.7,4.7,162.1,NA,NA
+"YSI430","Roe Station A",2019-12-02,0.5,4.7,4.78,162.2,NA,NA
+"YSI431","Roe Station A",2019-12-02,1,4.7,4.62,162.1,NA,NA
+"YSI432","Roe Station A",2019-12-02,1.5,4.7,4.6,162.2,NA,NA
+"YSI433","Roe Station A",2019-12-02,2,4.6,4.62,162.2,NA,NA
+"YSI434","Roe Station A",2019-12-02,2.5,4.6,4.54,162.1,NA,NA
+"YSI435","Roe Station A",2019-12-02,3,4.6,4.56,162.1,NA,NA
+"YSI436","Roe Station A",2019-12-02,3.5,4.6,4.6,162.2,NA,NA
+"YSI437","Roe Station A",2019-12-02,4,4.6,4.44,162.2,NA,NA
+"YSI438","Roe Station A",2019-12-02,4.5,4.6,4.59,162.2,NA,NA
+"YSI439","Roe Station A",2019-12-02,5,4.6,4.47,162.2,NA,NA
+"YSI440","Roe Station A",2019-12-02,5.5,4.6,4.52,162.2,NA,NA
+"YSI441","Roe Station A",2019-12-02,6,4.6,4.56,162.2,NA,NA
+"YSI442","Roe Station A",2019-12-02,6.5,4.6,4.61,162.2,NA,NA
+"YSI443","Roe Station A",2019-12-02,7,4.6,4.55,162.2,NA,NA
+"YSI444","Roe Station A",2019-12-02,7.5,4.6,4.55,162.3,NA,NA
+"YSI445","Roe Station A",2019-12-02,8,4.6,4.5,162.3,NA,NA
+"YSI446","Roe Station A",2019-12-02,8.5,4.6,4.55,162.3,NA,NA
+"YSI447","Roe Station A",2019-12-02,9,4.5,4.2,164,NA,NA
+"YSI448","Roe Station B",2019-12-02,0,4.7,4.58,162.1,NA,NA
+"YSI449","Roe Station B",2019-12-02,0.5,4.7,4.58,162.2,NA,NA
+"YSI450","Roe Station B",2019-12-02,1,4.7,4.71,162.1,NA,NA
+"YSI451","Roe Station B",2019-12-02,1.5,4.7,4.66,162.1,NA,NA
+"YSI452","Roe Station B",2019-12-02,2,4.7,4.7,162.1,NA,NA
+"YSI453","Roe Station B",2019-12-02,2.5,4.6,4.65,162.1,NA,NA
+"YSI454","Roe Station B",2019-12-02,3,4.6,4.55,162.1,NA,NA
+"YSI455","Roe Station B",2019-12-02,3.5,4.6,4.53,162.2,NA,NA
+"YSI456","Roe Station B",2019-12-02,4,4.6,4.5,162.2,NA,NA
+"YSI457","Roe Station B",2019-12-02,4.5,4.6,4.48,162.1,NA,NA
+"YSI458","Roe Station B",2019-12-02,5,4.6,4.45,162.2,NA,NA
+"YSI459","Roe Station B",2019-12-02,5.5,4.6,4.54,162.2,NA,NA
+"YSI460","Roe Station B",2019-12-02,6,4.6,4.4,162.3,NA,NA
+"YSI461","Roe Station B",2019-12-02,6.5,4.6,4.37,162.4,NA,NA
+"YSI462","Roe Station B",2019-12-02,7,4.6,4.32,162.4,NA,NA
+"YSI463","Roe Station B",2019-12-02,7.5,4.6,4.1,162.4,NA,NA
+"YSI464","Roe Station B",2019-12-02,8,4.6,3.92,162.6,NA,NA
+"YSI465","Roe Station B",2019-12-02,8.5,4.5,4.04,163.1,NA,NA
+"YSI466","Roe Station B",2019-12-02,9,NA,NA,NA,"Didn't record at 9m","Didn't record at 9m"
+"YSI467","Roe Station C",2019-12-02,0,4.7,4.68,162,NA,NA
+"YSI468","Roe Station C",2019-12-02,0.5,4.7,4.6,162,NA,NA
+"YSI469","Roe Station C",2019-12-02,1,4.7,4.67,162,NA,NA
+"YSI470","Roe Station C",2019-12-02,1.5,4.7,4.57,162.1,NA,NA
+"YSI471","Roe Station C",2019-12-02,2,4.7,4.62,162.1,NA,NA
+"YSI472","Roe Station C",2019-12-02,2.5,4.7,4.59,162,NA,NA
+"YSI473","Roe Station C",2019-12-02,3,4.7,4.6,162.1,NA,NA
+"YSI474","Roe Station C",2019-12-02,3.5,4.7,4.75,162.1,NA,NA
+"YSI475","Roe Station C",2019-12-02,4,4.6,4.53,162.1,NA,NA
+"YSI476","Roe Station C",2019-12-02,4.5,4.6,4.6,162.1,NA,NA
+"YSI477","Roe Station C",2019-12-02,5,4.6,4.49,162.1,NA,NA
+"YSI478","Roe Station C",2019-12-02,5.5,4.6,4.58,162.1,NA,NA
+"YSI479","Roe Station C",2019-12-02,6,4.6,4.51,162.1,NA,NA
+"YSI480","Roe Station C",2019-12-02,6.5,4.6,4.61,162.1,NA,NA
+"YSI481","Roe Station C",2019-12-02,7,4.6,4.62,162.1,NA,NA
+"YSI482","Roe Station C",2019-12-02,7.5,4.6,4.59,162.1,NA,NA
+"YSI483","Roe Station C",2019-12-02,8,4.6,4.5,162.1,NA,NA
+"YSI484","Roe Station C",2019-12-02,8.5,4.6,3.5,163,NA,NA
+"YSI485","Roe Station C",2019-12-02,9,4.6,1.6,209.4,"Didn't feel sonde hit bottom. DO mg/L value ""1.60 and dropping""","Didn't feel sonde hit bottom. DO mg/L value ""1.60 and dropping"""
+"YSI486","Greenburn Station A",2019-12-03,0,3.9,8.7,244,NA,NA
+"YSI487","Greenburn Station A",2019-12-03,0.5,3.9,8.55,244,NA,NA
+"YSI488","Greenburn Station A",2019-12-03,1,3.9,8.51,244,NA,NA
+"YSI489","Greenburn Station A",2019-12-03,1.5,3.8,8.53,244.2,NA,NA
+"YSI490","Greenburn Station A",2019-12-03,2,3.8,8.45,244.1,NA,NA
+"YSI491","Greenburn Station A",2019-12-03,2.5,3.9,8.57,244.1,NA,NA
+"YSI492","Greenburn Station A",2019-12-03,3,3.8,8.53,244,NA,NA
+"YSI493","Greenburn Station A",2019-12-03,3.5,3.8,8.42,244.3,NA,NA
+"YSI494","Greenburn Station A",2019-12-03,4,3.8,8.27,244.3,NA,NA
+"YSI495","Greenburn Station A",2019-12-03,4.5,3.9,7.95,244.4,NA,NA
+"YSI496","Greenburn Station A",2019-12-03,5,3.9,8.03,244.2,NA,NA
+"YSI497","Greenburn Station A",2019-12-03,5.5,3.8,8.06,244.3,NA,NA
+"YSI498","Greenburn Station A",2019-12-03,6,3.9,7.77,244.5,NA,NA
+"YSI499","Greenburn Station A",2019-12-03,6.5,3.9,2.3,283.8,NA,NA
+"YSI500","Greenburn Station A",2019-12-03,7,4.9,0.53,287.7,"""Hit bottom at 8m"". On the first try at Greenburn Station A there was a 1.0 degree celsius difference between 6.0m and 7.0m (3.9 degrees to 4.9 degrees) Tried measuring at these depths again and got similar values. Decided to carry on with sampling and the two other profiles (Stations B and C) were well within the threshold of not more than 1 degree celsius temperature change over a 1m distance.","""Hit bottom at 8m"". On the first try at Greenburn Station A there was a 1.0 degree Celsius difference between 6.0m and 7.0m (3.9 degrees to 4.9 degrees) Tried measuring at these depths again and got similar values. Decided to carry on with sampling and the two other profiles (Stations B and C) were well within the threshold of not more than 1 degree Celsius temperature change over a 1m distance."
+"YSI501","Greenburn Station B",2019-12-03,0,3.9,8.82,243.8,NA,NA
+"YSI502","Greenburn Station B",2019-12-03,0.5,3.9,8.68,244,NA,NA
+"YSI503","Greenburn Station B",2019-12-03,1,3.9,8.63,244,NA,NA
+"YSI504","Greenburn Station B",2019-12-03,1.5,3.9,8.5,243.9,NA,NA
+"YSI505","Greenburn Station B",2019-12-03,2,3.9,8.43,244.1,NA,NA
+"YSI506","Greenburn Station B",2019-12-03,2.5,3.9,8.14,244.2,NA,NA
+"YSI507","Greenburn Station B",2019-12-03,3,3.9,7.89,244.2,NA,NA
+"YSI508","Greenburn Station B",2019-12-03,3.5,3.9,7.9,244.4,NA,NA
+"YSI509","Greenburn Station B",2019-12-03,4,3.9,8.26,244.3,NA,NA
+"YSI510","Greenburn Station B",2019-12-03,4.5,3.9,7.5,244.8,NA,NA
+"YSI511","Greenburn Station B",2019-12-03,5,3.9,7.33,244.9,NA,NA
+"YSI512","Greenburn Station B",2019-12-03,5.5,3.9,7.44,245.2,NA,NA
+"YSI513","Greenburn Station B",2019-12-03,6,3.9,7.24,245.2,NA,NA
+"YSI514","Greenburn Station B",2019-12-03,6.5,4.1,5.41,246,NA,NA
+"YSI515","Greenburn Station B",2019-12-03,7,4.4,4.86,284.1,"* MD 2019-12-04: We didn't ""feel"" bottom on this profile but looking at conductivity and DO and temperature values I would guess that the sonde hit bottom at around 7m","* MD 2019-12-04: We didn't ""feel"" bottom on this profile but looking at conductivity and DO and temperature values I would guess that the sonde hit bottom at around 7m"
+"YSI516","Greenburn Station B",2019-12-03,7.5,4.5,4.72,284.1,"* MD 2019-12-04: We didn't ""feel"" bottom on this profile but looking at conductivity and DO and temperature values I would guess that the sonde hit bottom at around 7m","* MD 2019-12-04: We didn't ""feel"" bottom on this profile but looking at conductivity and DO and temperature values I would guess that the sonde hit bottom at around 7m"
+"YSI517","Greenburn Station B",2019-12-03,8,4.6,4.6,283.8,"* MD 2019-12-04: We didn't ""feel"" bottom on this profile but looking at conductivity and DO and temperature values I would guess that the sonde hit bottom at around 7m","* MD 2019-12-04: We didn't ""feel"" bottom on this profile but looking at conductivity and DO and temperature values I would guess that the sonde hit bottom at around 7m"
+"YSI518","Greenburn Station B",2019-12-03,8.5,4.6,4.5,283.9,"* MD 2019-12-04: We didn't ""feel"" bottom on this profile but looking at conductivity and DO and temperature values I would guess that the sonde hit bottom at around 7m","* MD 2019-12-04: We didn't ""feel"" bottom on this profile but looking at conductivity and DO and temperature values I would guess that the sonde hit bottom at around 7m"
+"YSI519","Greenburn Station B",2019-12-03,9,4.6,4.38,283.8,"9m is the end of the cord. * MD 2019-12-04: We didn't ""feel"" bottom on this profile but looking at conductivity and DO and temperature values I would guess that the sonde hit bottom at around 7m","9m is the end of the cord. * MD 2019-12-04: We didn't ""feel"" bottom on this profile but looking at conductivity and DO and temperature values I would guess that the sonde hit bottom at around 7m"
+"YSI520","Greenburn Station C",2019-12-03,0,3.9,8.46,243.7,NA,NA
+"YSI521","Greenburn Station C",2019-12-03,0.5,3.9,8.39,244.1,NA,NA
+"YSI522","Greenburn Station C",2019-12-03,1,3.9,8.35,244.1,NA,NA
+"YSI523","Greenburn Station C",2019-12-03,1.5,3.9,8.4,244.1,NA,NA
+"YSI524","Greenburn Station C",2019-12-03,2,3.9,8.26,244,NA,NA
+"YSI525","Greenburn Station C",2019-12-03,2.5,3.9,7.94,244.5,NA,NA
+"YSI526","Greenburn Station C",2019-12-03,3,3.9,7.91,244.6,NA,NA
+"YSI527","Greenburn Station C",2019-12-03,3.5,3.9,7.65,244.6,NA,NA
+"YSI528","Greenburn Station C",2019-12-03,4,3.9,7.67,244.9,NA,NA
+"YSI529","Greenburn Station C",2019-12-03,4.5,3.9,7.59,244.9,NA,NA
+"YSI530","Greenburn Station C",2019-12-03,5,3.9,7.51,244.9,NA,NA
+"YSI531","Greenburn Station C",2019-12-03,5.5,3.9,7.45,245,NA,NA
+"YSI532","Greenburn Station C",2019-12-03,6,3.9,7.52,244.8,NA,NA
+"YSI533","Greenburn Station C",2019-12-03,6.5,4,6.62,246.1,NA,NA
+"YSI534","Greenburn Station C",2019-12-03,7,4,3.88,257.8,NA,NA
+"YSI535","Roe Station A",2018-11-20,0,8.29,6.37,126,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI536","Roe Station A",2018-11-20,0.5,7.95,6.41,125,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI537","Roe Station A",2018-11-20,1,7.85,6.33,124,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI538","Roe Station A",2018-11-20,1.5,7.8,6.05,124,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI539","Roe Station A",2018-11-20,2,7.8,5.98,124,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI540","Roe Station A",2018-11-20,2.5,7.79,5.87,124,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI541","Roe Station A",2018-11-20,3,7.79,5.8,124,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI542","Roe Station A",2018-11-20,3.5,7.78,5.76,124,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI543","Roe Station A",2018-11-20,4,7.78,5.72,124,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI544","Roe Station A",2018-11-20,4.5,7.76,5.68,124,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI545","Roe Station A",2018-11-20,5,7.74,5.61,124,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI546","Roe Station A",2018-11-20,5.5,7.68,5.19,124,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI547","Roe Station A",2018-11-20,6,7.52,4.35,125,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI548","Roe Station A",2018-11-20,6.5,7.18,0.81,133,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI549","Roe Station A",2018-11-20,7,6.33,0.37,139,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI550","Roe Station A",2018-11-20,7.5,5.97,0.22,151,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI551","Roe Station A",2018-11-20,8,5.74,0.19,170,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI552","Roe Station A",2018-11-20,8.5,5.67,0.17,184,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI553","Roe Station A",2018-11-20,9,5.62,0.16,197,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI554","Roe Station A",2018-11-20,9.5,5.61,0.17,216,"""9.54m = max depth"" Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","""9.54m = max depth"" Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI555","Roe Station C",2018-11-20,0,8.13,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI556","Roe Station C",2018-11-20,0.5,7.88,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI557","Roe Station C",2018-11-20,1,7.82,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI558","Roe Station C",2018-11-20,1.5,NA,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI559","Roe Station C",2018-11-20,2,7.79,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI560","Roe Station C",2018-11-20,2.5,NA,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI561","Roe Station C",2018-11-20,3,7.78,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI562","Roe Station C",2018-11-20,3.5,NA,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI563","Roe Station C",2018-11-20,4,7.78,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI564","Roe Station C",2018-11-20,4.5,NA,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI565","Roe Station C",2018-11-20,5,7.73,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI566","Roe Station C",2018-11-20,5.5,NA,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI567","Roe Station C",2018-11-20,6,7.59,5.06,125,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI568","Roe Station C",2018-11-20,6.5,7.19,0.82,132,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI569","Roe Station C",2018-11-20,7,6.39,0.41,139,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI570","Roe Station C",2018-11-20,7.5,6.09,0.29,153,"""Hit bottom at 7.8m"" Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","""Hit bottom at 7.8m"" Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI571","Roe Station A",2021-12-13,0,5.1,1.92,144.3,NA,NA
+"YSI572","Roe Station A",2021-12-13,0.5,5,0.73,144.6,NA,NA
+"YSI573","Roe Station A",2021-12-13,1,5,1.35,144.4,NA,NA
+"YSI574","Roe Station A",2021-12-13,1.5,5,1.53,144.6,NA,NA
+"YSI575","Roe Station A",2021-12-13,2,5,1.12,144.6,NA,NA
+"YSI576","Roe Station A",2021-12-13,2.5,5,1.07,144.4,NA,NA
+"YSI577","Roe Station A",2021-12-13,3,5,0.21,144.4,NA,NA
+"YSI578","Roe Station A",2021-12-13,3.5,5,0.1,144.4,NA,NA
+"YSI579","Roe Station A",2021-12-13,4,5,0.07,144.4,NA,NA
+"YSI580","Roe Station A",2021-12-13,4.5,5,0.06,144.4,NA,NA
+"YSI581","Roe Station A",2021-12-13,5,5,0.2,144.6,NA,NA
+"YSI582","Roe Station A",2021-12-13,5.5,5,0.12,144.4,NA,NA
+"YSI583","Roe Station A",2021-12-13,6,5,0.03,144.7,NA,NA
+"YSI584","Roe Station A",2021-12-13,6.5,5.1,0.08,146.9,NA,NA
+"YSI585","Roe Station A",2021-12-13,7,5.2,0.13,147.4,NA,NA
+"YSI586","Roe Station B",2021-12-13,0,5.1,5.45,144,NA,NA
+"YSI587","Roe Station B",2021-12-13,0.5,5.1,5.26,144.3,NA,NA
+"YSI588","Roe Station B",2021-12-13,1,5.1,5.02,144.2,NA,NA
+"YSI589","Roe Station B",2021-12-13,1.5,5.1,4.88,144.3,NA,NA
+"YSI590","Roe Station B",2021-12-13,2,5.1,4.8,144.3,NA,NA
+"YSI591","Roe Station B",2021-12-13,2.5,5.1,4.77,144.3,NA,NA
+"YSI592","Roe Station B",2021-12-13,3,5.1,4.7,144.3,NA,NA
+"YSI593","Roe Station B",2021-12-13,3.5,5.1,0.63,144.3,"bottom?","bottom?"
+"YSI594","Roe Station B",2021-12-13,4,5,4.32,144.3,NA,NA
+"YSI595","Roe Station B",2021-12-13,4.5,5,4.44,144.4,NA,NA
+"YSI596","Roe Station B",2021-12-13,5,5,4.43,144.4,NA,NA
+"YSI597","Roe Station B",2021-12-13,5.5,5,4.47,144.4,NA,NA
+"YSI598","Roe Station B",2021-12-13,6,5,4.52,144.3,NA,NA
+"YSI599","Roe Station B",2021-12-13,6.5,5,4.13,144.4,NA,NA
+"YSI600","Roe Station B",2021-12-13,7,5,4.28,144.3,NA,NA
+"YSI601","Roe Station B",2021-12-13,7.5,5,0.34,144.4,"bottom","bottom"
+"YSI602","Roe Station C",2021-12-13,0,5.1,0.44,144.3,NA,NA
+"YSI603","Roe Station C",2021-12-13,0.5,5,0.24,144.2,NA,NA
+"YSI604","Roe Station C",2021-12-13,1,5.1,0.19,144.4,NA,NA
+"YSI605","Roe Station C",2021-12-13,1.5,5,4.88,144.6,NA,NA
+"YSI606","Roe Station C",2021-12-13,2,5,4.77,144,NA,NA
+"YSI607","Roe Station C",2021-12-13,2.5,5,4.72,144.2,NA,NA
+"YSI608","Roe Station C",2021-12-13,3,5,4.73,144.3,NA,NA
+"YSI609","Roe Station C",2021-12-13,3.5,5,4.54,144.3,NA,NA
+"YSI610","Roe Station C",2021-12-13,4,5,4.52,144.3,NA,NA
+"YSI611","Roe Station C",2021-12-13,4.5,5,4.54,144.3,NA,NA
+"YSI612","Roe Station C",2021-12-13,5,5,4.51,144.2,NA,NA
+"YSI613","Roe Station C",2021-12-13,5.5,5,4.47,144.2,NA,NA
+"YSI614","Roe Station C",2021-12-13,6,5,4.49,144.4,NA,NA
+"YSI615","Roe Station C",2021-12-13,6.5,5,4.43,144.3,NA,NA
+"YSI616","Roe Station C",2021-12-13,7,5,4.34,144.3,NA,NA
+"YSI617","Roe Station C",2021-12-13,7.5,5,4.32,144.4,NA,NA
+"YSI618","Roe Station C",2021-12-13,8,5,4.33,144.4,NA,NA
+"YSI619","Roe Station C",2021-12-13,8.5,5,4.37,144.5,NA,NA
+"YSI620","Roe Station C",2021-12-13,9,5,4.3,146.7,"Likely touched bottom here, confirmed by 9.5 readings","Likely touched bottom here, confirmed by 9.5 readings"
+"YSI621","Roe Station C",2021-12-13,9.5,5,3.4,159.2,NA,NA
+"YSI622","Greenburn Station A",2021-12-14,0,4.7,8.66,215,NA,NA
+"YSI623","Greenburn Station A",2021-12-14,0.5,4.7,8.56,215,NA,NA
+"YSI624","Greenburn Station A",2021-12-14,1,4.7,8.43,215,NA,NA
+"YSI625","Greenburn Station A",2021-12-14,1.5,4.7,8.6,215.1,NA,NA
+"YSI626","Greenburn Station A",2021-12-14,2,4.7,8.45,215,NA,NA
+"YSI627","Greenburn Station A",2021-12-14,2.5,4.7,8.54,215,NA,NA
+"YSI628","Greenburn Station A",2021-12-14,3,4.7,8.56,215.1,NA,NA
+"YSI629","Greenburn Station A",2021-12-14,3.5,4.7,8.33,215.1,NA,NA
+"YSI630","Greenburn Station A",2021-12-14,4,4.7,8.43,215,NA,NA
+"YSI631","Greenburn Station A",2021-12-14,4.5,4.7,8.46,215.1,NA,NA
+"YSI632","Greenburn Station A",2021-12-14,5,4.7,8.42,214.8,NA,NA
+"YSI633","Greenburn Station A",2021-12-14,5.5,4.8,7.92,214.5,"bottom","bottom"
+"YSI634","Greenburn Station B",2021-12-14,0,4.8,9.11,215.1,NA,NA
+"YSI635","Greenburn Station B",2021-12-14,0.5,4.7,8.83,215.2,NA,NA
+"YSI636","Greenburn Station B",2021-12-14,1,4.8,8.7,215.2,NA,NA
+"YSI637","Greenburn Station B",2021-12-14,1.5,4.7,8.22,215.2,NA,NA
+"YSI638","Greenburn Station B",2021-12-14,2,4.7,8.15,215.1,NA,NA
+"YSI639","Greenburn Station B",2021-12-14,2.5,4.7,8.28,215.1,NA,NA
+"YSI640","Greenburn Station B",2021-12-14,3,4.7,8.29,215.2,NA,NA
+"YSI641","Greenburn Station B",2021-12-14,3.5,4.7,8.33,215.2,NA,NA
+"YSI642","Greenburn Station B",2021-12-14,4,4.7,8.23,215.2,NA,NA
+"YSI643","Greenburn Station B",2021-12-14,4.5,4.7,8.25,215.2,NA,NA
+"YSI644","Greenburn Station B",2021-12-14,5,4.7,7.79,215.3,NA,NA
+"YSI645","Greenburn Station B",2021-12-14,5.5,4.7,7.94,215.3,NA,NA
+"YSI646","Greenburn Station B",2021-12-14,6,4.7,8.19,215.2,NA,NA
+"YSI647","Greenburn Station B",2021-12-14,6.5,4.7,7.98,215.3,NA,NA
+"YSI648","Greenburn Station B",2021-12-14,7,4.7,7.98,215.3,NA,NA
+"YSI649","Greenburn Station C",2021-12-14,0,4.8,8.27,215.2,NA,NA
+"YSI650","Greenburn Station C",2021-12-14,0.5,4.8,8.36,215.1,NA,NA
+"YSI651","Greenburn Station C",2021-12-14,1,4.8,8.2,215.1,NA,NA
+"YSI652","Greenburn Station C",2021-12-14,1.5,4.8,8.2,215.2,NA,NA
+"YSI653","Greenburn Station C",2021-12-14,2,4.7,8.35,215.3,NA,NA
+"YSI654","Greenburn Station C",2021-12-14,2.5,4.7,8.41,215.3,NA,NA
+"YSI655","Greenburn Station C",2021-12-14,3,4.7,8.22,215.3,NA,NA
+"YSI656","Greenburn Station C",2021-12-14,3.5,4.7,8.4,215.3,NA,NA
+"YSI657","Greenburn Station C",2021-12-14,4,4.7,8.33,215.3,NA,NA
+"YSI658","Greenburn Station C",2021-12-14,4.5,4.7,8.42,215.3,NA,NA
+"YSI659","Greenburn Station C",2021-12-14,5,4.7,8.35,215.3,NA,NA
+"YSI660","Greenburn Station C",2021-12-14,5.5,4.7,8.4,215.3,NA,NA
+"YSI661","Greenburn Station C",2021-12-14,6,4.7,8.18,215.3,NA,NA
+"YSI662","Greenburn Station C",2021-12-14,6.5,4.7,8.3,215.3,NA,NA
+"YSI663","Greenburn Station C",2021-12-14,7,4.7,8.24,215.3,NA,NA
+"YSI664","Greenburn Station C",2021-12-14,7.5,4.7,8.01,215.4,NA,NA
+"YSI665","Greenburn Station C",2021-12-14,8,4.8,7.62,231.5,NA,NA
+"YSI666","Roe Station A",2022-11-28,0,5.3,3.68,147,NA,NA
+"YSI667","Roe Station A",2022-11-28,0.5,5.3,3.49,147,NA,NA
+"YSI668","Roe Station A",2022-11-28,1,5.4,3.43,147,NA,NA
+"YSI669","Roe Station A",2022-11-28,1.5,5.4,3.4,147.1,NA,NA
+"YSI670","Roe Station A",2022-11-28,2,5.4,3.4,147,NA,NA
+"YSI671","Roe Station A",2022-11-28,2.5,5.4,3.32,147.2,NA,NA
+"YSI672","Roe Station A",2022-11-28,3,5.4,3.22,147.3,NA,NA
+"YSI673","Roe Station A",2022-11-28,3.5,5.3,3.2,147.2,NA,NA
+"YSI674","Roe Station A",2022-11-28,4,5.4,3.22,147.1,NA,NA
+"YSI675","Roe Station A",2022-11-28,4.5,5.3,3.1,147.2,NA,NA
+"YSI676","Roe Station A",2022-11-28,5,5.3,3.22,147.2,NA,NA
+"YSI677","Roe Station A",2022-11-28,5.5,5.3,3.24,147.1,NA,NA
+"YSI678","Roe Station A",2022-11-28,6,5.3,3.3,147.1,NA,NA
+"YSI679","Roe Station A",2022-11-28,6.5,5.3,3.42,147.2,NA,NA
+"YSI680","Roe Station A",2022-11-28,7,5.3,3.25,147.4,NA,NA
+"YSI681","Roe Station A",2022-11-28,7.5,5.3,3,148.2,NA,NA
+"YSI682","Roe Station A",2022-11-28,8,5.2,3.15,148.1,NA,NA
+"YSI683","Roe Station A",2022-11-28,8.5,5.2,3.12,147.8,NA,NA
+"YSI684","Roe Station A",2022-11-28,9,5.2,2.85,152.6,"Bottom","Bottom"
+"YSI685","Roe Station A",2022-11-28,9.5,5.4,0.18,201.1,"Due to values collected for data @ 9.5 it is speculated that data was collected either the lake bottom or sonde was covered wiith excessive plant growth at the bottom.  The data at this depth should not be taken into account.","Due to values collected for data @ 9.5 it is speculated that data was collected either the lake bottom or sonde was covered with excessive plant growth at the bottom.  The data at this depth should not be taken into account."
+"YSI686","Roe Station B",2022-11-28,0,5.3,3.98,147.4,"Start time 1400hrs and surveyed from top to bottom","Start time 1400hrs and surveyed from top to bottom"
+"YSI687","Roe Station B",2022-11-28,0.5,5.3,3.84,147.4,NA,NA
+"YSI688","Roe Station B",2022-11-28,1,5.3,3.51,147.3,NA,NA
+"YSI689","Roe Station B",2022-11-28,1.5,5.4,3.55,147.3,NA,NA
+"YSI690","Roe Station B",2022-11-28,2,5.3,3.53,147.3,NA,NA
+"YSI691","Roe Station B",2022-11-28,2.5,5.4,3.51,147.2,NA,NA
+"YSI692","Roe Station B",2022-11-28,3,5.4,3.41,147.2,NA,NA
+"YSI693","Roe Station B",2022-11-28,3.5,5.4,3.39,147.2,NA,NA
+"YSI694","Roe Station B",2022-11-28,4,5.4,3.3,147.2,NA,NA
+"YSI695","Roe Station B",2022-11-28,4.5,5.3,3.33,147.2,NA,NA
+"YSI696","Roe Station B",2022-11-28,5,5.3,3.36,147.2,NA,NA
+"YSI697","Roe Station B",2022-11-28,5.5,5.3,3.38,147.2,NA,NA
+"YSI698","Roe Station B",2022-11-28,6,5.3,3.22,147.5,NA,NA
+"YSI699","Roe Station B",2022-11-28,6.5,5.3,3.26,147.5,NA,NA
+"YSI700","Roe Station B",2022-11-28,7,5.2,3.2,147.8,NA,NA
+"YSI701","Roe Station B",2022-11-28,7.5,5.2,3.15,147.7,NA,NA
+"YSI702","Roe Station B",2022-11-28,8,5.2,3.11,149.4,NA,NA
+"YSI703","Roe Station B",2022-11-28,8.5,5.2,2.94,150.2,NA,NA
+"YSI704","Roe Station B",2022-11-28,9,5.2,2.85,150.7,"bottom","bottom"
+"YSI705","Roe Station C",2022-11-28,0,5.2,3.79,147.1,"Start time: 1458hrs and surveyed from top to bottom.  YSI battery froze dud to cold weatherr and was inoperable.  Warmed inside jacket and continued monitoring.","Start time: 1458hrs and surveyed from top to bottom.  YSI battery froze dud to cold weather and was inoperable.  Warmed inside jacket and continued monitoring."
+"YSI706","Roe Station C",2022-11-28,0.5,5.3,3.72,147.1,NA,NA
+"YSI707","Roe Station C",2022-11-28,1,5.3,3.78,147.1,NA,NA
+"YSI708","Roe Station C",2022-11-28,1.5,5.4,3.51,147.1,NA,NA
+"YSI709","Roe Station C",2022-11-28,2,5.3,3.41,147,NA,NA
+"YSI710","Roe Station C",2022-11-28,2.5,5.3,3.47,147,NA,NA
+"YSI711","Roe Station C",2022-11-28,3,5.3,3.42,147,NA,NA
+"YSI712","Roe Station C",2022-11-28,3.5,5.3,3.36,147.1,NA,NA
+"YSI713","Roe Station C",2022-11-28,4,5.3,3.36,147.1,NA,NA
+"YSI714","Roe Station C",2022-11-28,4.5,5.3,3.41,147,NA,NA
+"YSI715","Roe Station C",2022-11-28,5,5.3,3.3,147,NA,NA
+"YSI716","Roe Station C",2022-11-28,5.5,5.3,3.29,147,NA,NA
+"YSI717","Roe Station C",2022-11-28,6,5.3,3.29,147,NA,NA
+"YSI718","Roe Station C",2022-11-28,6.5,5.3,3.3,147.1,NA,NA
+"YSI719","Roe Station C",2022-11-28,7,5.3,3.09,148.1,NA,NA
+"YSI720","Roe Station C",2022-11-28,7.5,5.2,3.03,148.3,NA,NA
+"YSI721","Roe Station C",2022-11-28,8,5.2,2.93,148.7,NA,NA
+"YSI722","Roe Station C",2022-11-28,8.5,5.2,3.05,148.8,NA,NA
+"YSI723","Roe Station C",2022-11-28,9,5.2,2.44,153.1,"bottom","bottom"
+"YSI724","Greenburn Station A",2022-12-12,0,3.8,10.1,220.8,"Start time 1138hrs and surveyed from top to bottom","Start time 1138hrs and surveyed from top to bottom"
+"YSI725","Greenburn Station A",2022-12-12,0.5,3.7,9.6,220.3,NA,NA
+"YSI726","Greenburn Station A",2022-12-12,1,3.7,9.46,220.3,NA,NA
+"YSI727","Greenburn Station A",2022-12-12,1.5,3.7,9.55,220.3,NA,NA
+"YSI728","Greenburn Station A",2022-12-12,2,3.7,9.57,220.2,NA,NA
+"YSI729","Greenburn Station A",2022-12-12,2.5,3.7,9.55,220.2,NA,NA
+"YSI730","Greenburn Station A",2022-12-12,3,3.7,9.33,220.2,NA,NA
+"YSI731","Greenburn Station A",2022-12-12,3.5,3.7,9.47,220.2,NA,NA
+"YSI732","Greenburn Station A",2022-12-12,4,3.7,9.44,220.2,NA,NA
+"YSI733","Greenburn Station A",2022-12-12,4.5,3.7,9.68,220.2,NA,NA
+"YSI734","Greenburn Station A",2022-12-12,5,3.7,9.44,220.2,NA,NA
+"YSI735","Greenburn Station A",2022-12-12,5.5,3.7,9.52,220.2,NA,NA
+"YSI736","Greenburn Station A",2022-12-12,6,3.7,9.42,220.2,NA,NA
+"YSI737","Greenburn Station A",2022-12-12,6.5,3.7,9.36,220.2,"Bottom","Bottom"
+"YSI738","Greenburn Station B",2022-12-12,0,3.7,10.23,219.8,"Start time 1221hrs and surveyed from top to bottom","Start time 1221hrs and surveyed from top to bottom"
+"YSI739","Greenburn Station B",2022-12-12,0.5,3.7,10.24,219.9,NA,NA
+"YSI740","Greenburn Station B",2022-12-12,1,3.7,9.83,219.9,NA,NA
+"YSI741","Greenburn Station B",2022-12-12,1.5,3.7,9.84,219.9,NA,NA
+"YSI742","Greenburn Station B",2022-12-12,2,3.7,9.74,219.9,NA,NA
+"YSI743","Greenburn Station B",2022-12-12,2.5,3.7,9.83,219.9,NA,NA
+"YSI744","Greenburn Station B",2022-12-12,3,3.7,9.86,219.8,NA,NA
+"YSI745","Greenburn Station B",2022-12-12,3.5,3.7,9.75,219.9,NA,NA
+"YSI746","Greenburn Station B",2022-12-12,4,3.7,9.77,220,NA,NA
+"YSI747","Greenburn Station B",2022-12-12,4.5,3.7,9.65,219.9,NA,NA
+"YSI748","Greenburn Station B",2022-12-12,5,3.7,9.59,219.9,NA,NA
+"YSI749","Greenburn Station B",2022-12-12,5.5,3.7,9.6,219.9,NA,NA
+"YSI750","Greenburn Station B",2022-12-12,6,3.7,9.68,219.9,NA,NA
+"YSI751","Greenburn Station B",2022-12-12,6.5,3.7,9.54,219.9,"Bottom","Bottom"
+"YSI752","Greenburn Station C",2022-12-12,0,3.7,10.5,219.8,"Start time 1221hrs and surveyed from top to bottom","Start time 1221hrs and surveyed from top to bottom"
+"YSI753","Greenburn Station C",2022-12-12,0.5,3.7,10.03,219.7,NA,NA
+"YSI754","Greenburn Station C",2022-12-12,1,3.7,9.8,219.7,NA,NA
+"YSI755","Greenburn Station C",2022-12-12,1.5,3.7,9.76,219.7,NA,NA
+"YSI756","Greenburn Station C",2022-12-12,2,3.7,9.74,219.7,NA,NA
+"YSI757","Greenburn Station C",2022-12-12,2.5,3.7,9.71,219.8,NA,NA
+"YSI758","Greenburn Station C",2022-12-12,3,3.7,9.64,219.8,NA,NA
+"YSI759","Greenburn Station C",2022-12-12,3.5,3.7,9.7,219.7,NA,NA
+"YSI760","Greenburn Station C",2022-12-12,4,3.7,9.72,219.8,NA,NA
+"YSI761","Greenburn Station C",2022-12-12,4.5,3.6,9.76,219.8,NA,NA
+"YSI762","Greenburn Station C",2022-12-12,5,3.6,9.66,219.8,NA,NA
+"YSI763","Greenburn Station C",2022-12-12,5.5,3.6,9.7,219.8,NA,NA
+"YSI764","Greenburn Station C",2022-12-12,6,3.6,9.72,219.8,NA,NA
+"YSI765","Greenburn Station C",2022-12-12,6.5,3.6,9.32,219.8,"Bottom","Bottom"
+"YSI766","Roe Station C",2024-01-30,0,6.1,8.41,93.1,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI767","Roe Station C",2024-01-30,0.5,6,8.4,93,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI768","Roe Station C",2024-01-30,1,5.3,7.92,91.7,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI769","Roe Station C",2024-01-30,1.5,5.1,8,91.3,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI770","Roe Station C",2024-01-30,2,4.9,8.09,90.6,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI771","Roe Station C",2024-01-30,2.5,4.7,7.82,90.6,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI772","Roe Station C",2024-01-30,3,4.4,7.9,90.2,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI773","Roe Station C",2024-01-30,3.5,4,7.77,89.6,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI774","Roe Station C",2024-01-30,4,3.9,7.59,89.6,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI775","Roe Station C",2024-01-30,4.5,3.9,7.32,89.8,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI776","Roe Station C",2024-01-30,5,3.8,7.14,90.1,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI777","Roe Station C",2024-01-30,5.5,3.8,6.46,90.7,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI778","Roe Station C",2024-01-30,6,3.7,5.86,91.6,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI779","Roe Station C",2024-01-30,6.5,3.7,5.21,92,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI780","Roe Station C",2024-01-30,7,3.7,3.81,93.6,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI781","Roe Station C",2024-01-30,7.5,3.7,2.13,96.9,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI782","Roe Station C",2024-01-30,8,3.7,1.68,98.1,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI783","Roe Station C",2024-01-30,8.5,3.7,1.45,99.3,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI784","Roe Station C",2024-01-30,9,3.7,1.95,99.4,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI785","Greenburn Station A",2024-01-30,0,4.8,12.9,133.2,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI786","Greenburn Station A",2024-01-30,0.5,4.7,12.85,132.7,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI787","Greenburn Station A",2024-01-30,1,4.5,12.8,132,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI788","Greenburn Station A",2024-01-30,1.5,4.4,12.5,131.8,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI789","Greenburn Station A",2024-01-30,2,4.3,12.25,131.5,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI790","Greenburn Station A",2024-01-30,2.5,4.1,12.55,130.9,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI791","Greenburn Station A",2024-01-30,3,4,12.2,130.3,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI792","Greenburn Station A",2024-01-30,3.5,3.7,11.8,130,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI793","Greenburn Station A",2024-01-30,4,3.5,11.15,130.3,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI794","Greenburn Station A",2024-01-30,4.5,3.4,10.45,131.3,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI795","Greenburn Station A",2024-01-30,5,3.2,7.28,135.5,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI796","Greenburn Station A",2024-01-30,5.5,3.3,4.6,140,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI797","Greenburn Station A",2024-01-30,6,3.4,2.25,142.4,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI798","Greenburn Station A",2024-01-30,6.5,3.5,1.61,145.4,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI799","Greenburn Station A",2024-01-30,7,3.7,1.7,151,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI800","Roe Station A",2024-12-02,0,6.7,NA,NA,"Only collected DO(%) and Temp (°C) readings as there were calibration/technical issues with the YSI ProSolo. Cannot convert to DO (mg/L) without the SpCond value!","Only collected DO(%) and Temp (°C) readings as there were calibration/technical issues with the YSI ProSolo. Cannot convert to DO (mg/L) without the SpCond value"
+"YSI801","Roe Station A",2024-12-02,0.5,6.7,NA,NA,NA,NA
+"YSI802","Roe Station A",2024-12-02,1,6.6,NA,NA,NA,NA
+"YSI803","Roe Station A",2024-12-02,1.5,6.6,NA,NA,NA,NA
+"YSI804","Roe Station A",2024-12-02,2,6.6,NA,NA,NA,NA
+"YSI805","Roe Station A",2024-12-02,2.5,6.6,NA,NA,NA,NA
+"YSI806","Roe Station A",2024-12-02,3,6.6,NA,NA,NA,NA
+"YSI807","Roe Station A",2024-12-02,3.5,6.6,NA,NA,NA,NA
+"YSI808","Roe Station A",2024-12-02,4,6.6,NA,NA,NA,NA
+"YSI809","Roe Station A",2024-12-02,4.5,6.6,NA,NA,NA,NA
+"YSI810","Roe Station A",2024-12-02,5,6.6,NA,NA,NA,NA
+"YSI811","Roe Station A",2024-12-02,5.5,6.5,NA,NA,NA,NA
+"YSI812","Roe Station A",2024-12-02,6,6.5,NA,NA,NA,NA
+"YSI813","Roe Station A",2024-12-02,6.5,6.5,NA,NA,NA,NA
+"YSI814","Roe Station A",2024-12-02,7,6.5,NA,NA,NA,NA
+"YSI815","Roe Station A",2024-12-02,7.5,6.5,NA,NA,NA,NA
+"YSI816","Roe Station A",2024-12-02,8,6.5,NA,NA,NA,NA
+"YSI817","Roe Station A",2024-12-02,8.5,6.5,NA,NA,NA,NA
+"YSI818","Roe Station A",2024-12-02,9,6.3,NA,NA,"Appears to be a bottom stratified layer as there was a significant drop in DO (%) at 8.75m (1.6 %). Must be near the bottom where decomposition is occuring. Probe was clean when brought up.","Appears to be a bottom stratified layer as there was a significant drop in DO (%) at 8.75m (1.6 %). Must be near the bottom where decomposition is occuring. Probe was clean when brought up."
+"YSI819","Roe Station B",2024-12-02,0,6.7,NA,NA,NA,NA
+"YSI820","Roe Station B",2024-12-02,0.5,6.8,NA,NA,NA,NA
+"YSI821","Roe Station B",2024-12-02,1,6.7,NA,NA,NA,NA
+"YSI822","Roe Station B",2024-12-02,1.5,6.6,NA,NA,NA,NA
+"YSI823","Roe Station B",2024-12-02,2,6.6,NA,NA,NA,NA
+"YSI824","Roe Station B",2024-12-02,2.5,6.6,NA,NA,NA,NA
+"YSI825","Roe Station B",2024-12-02,3,6.6,NA,NA,NA,NA
+"YSI826","Roe Station B",2024-12-02,3.5,6.6,NA,NA,NA,NA
+"YSI827","Roe Station B",2024-12-02,4,6.6,NA,NA,NA,NA
+"YSI828","Roe Station B",2024-12-02,4.5,6.5,NA,NA,NA,NA
+"YSI829","Roe Station B",2024-12-02,5,6.5,NA,NA,NA,NA
+"YSI830","Roe Station B",2024-12-02,5.5,6.5,NA,NA,NA,NA
+"YSI831","Roe Station B",2024-12-02,6,6.5,NA,NA,NA,NA
+"YSI832","Roe Station B",2024-12-02,6.5,6.5,NA,NA,NA,NA
+"YSI833","Roe Station B",2024-12-02,7,6.5,NA,NA,NA,NA
+"YSI834","Roe Station B",2024-12-02,7.5,6.5,NA,NA,NA,NA
+"YSI835","Roe Station B",2024-12-02,8,6.5,NA,NA,NA,NA
+"YSI836","Roe Station B",2024-12-02,8.5,6.5,NA,NA,NA,NA
+"YSI837","Roe Station B",2024-12-02,9,6.3,NA,NA,NA,NA
+"YSI838","Roe Station C",2024-12-02,0,6.7,NA,NA,NA,NA
+"YSI839","Roe Station C",2024-12-02,0.5,6.7,NA,NA,NA,NA
+"YSI840","Roe Station C",2024-12-02,1,6.7,NA,NA,NA,NA
+"YSI841","Roe Station C",2024-12-02,1.5,6.6,NA,NA,NA,NA
+"YSI842","Roe Station C",2024-12-02,2,6.6,NA,NA,NA,NA
+"YSI843","Roe Station C",2024-12-02,2.5,6.6,NA,NA,NA,NA
+"YSI844","Roe Station C",2024-12-02,3,6.6,NA,NA,NA,NA
+"YSI845","Roe Station C",2024-12-02,3.5,6.6,NA,NA,NA,NA
+"YSI846","Roe Station C",2024-12-02,4,6.6,NA,NA,NA,NA
+"YSI847","Roe Station C",2024-12-02,4.5,6.6,NA,NA,NA,NA
+"YSI848","Roe Station C",2024-12-02,5,6.6,NA,NA,NA,NA
+"YSI849","Roe Station C",2024-12-02,5.5,6.6,NA,NA,NA,NA
+"YSI850","Roe Station C",2024-12-02,6,6.5,NA,NA,NA,NA
+"YSI851","Roe Station C",2024-12-02,6.5,6.5,NA,NA,NA,NA
+"YSI852","Roe Station C",2024-12-02,7,6.5,NA,NA,NA,NA
+"YSI853","Roe Station C",2024-12-02,7.5,6.5,NA,NA,NA,NA
+"YSI854","Roe Station C",2024-12-02,8,6.5,NA,NA,NA,NA
+"YSI855","Roe Station C",2024-12-02,8.5,6.5,NA,NA,NA,NA
+"YSI856","Roe Station C",2024-12-02,9,6.5,NA,NA,NA,NA
+"YSI857","Greenburn Station A",2024-12-03,0,6.3,NA,NA,"Only collected DO(%) and Temp (°C) readings as there were calibration/technical issues with the YSI ProSolo. Cannot convert to DO (mg/L) without the SpCond value!","Only collected DO(%) and Temp (°C) readings as there were calibration/technical issues with the YSI ProSolo. Cannot convert to DO (mg/L) without the SpCond value"
+"YSI858","Greenburn Station A",2024-12-03,0.5,6.3,NA,NA,NA,NA
+"YSI859","Greenburn Station A",2024-12-03,1,6.3,NA,NA,NA,NA
+"YSI860","Greenburn Station A",2024-12-03,1.5,6.3,NA,NA,NA,NA
+"YSI861","Greenburn Station A",2024-12-03,2,6.3,NA,NA,NA,NA
+"YSI862","Greenburn Station A",2024-12-03,2.5,6.2,NA,NA,NA,NA
+"YSI863","Greenburn Station A",2024-12-03,3,6.2,NA,NA,NA,NA
+"YSI864","Greenburn Station A",2024-12-03,3.5,6.2,NA,NA,NA,NA
+"YSI865","Greenburn Station A",2024-12-03,4,6.2,NA,NA,NA,NA
+"YSI866","Greenburn Station A",2024-12-03,4.5,6.2,NA,NA,NA,NA
+"YSI867","Greenburn Station A",2024-12-03,5,6.2,NA,NA,NA,NA
+"YSI868","Greenburn Station A",2024-12-03,5.5,6.2,NA,NA,NA,NA
+"YSI869","Greenburn Station A",2024-12-03,6,6.1,NA,NA,NA,NA
+"YSI870","Greenburn Station A",2024-12-03,6.5,6.1,NA,NA,NA,NA
+"YSI871","Greenburn Station A",2024-12-03,7,6.1,NA,NA,NA,NA
+"YSI872","Greenburn Station B",2024-12-03,0,6.2,NA,NA,NA,NA
+"YSI873","Greenburn Station B",2024-12-03,0.5,6.2,NA,NA,NA,NA
+"YSI874","Greenburn Station B",2024-12-03,1,6.2,NA,NA,NA,NA
+"YSI875","Greenburn Station B",2024-12-03,1.5,6.2,NA,NA,NA,NA
+"YSI876","Greenburn Station B",2024-12-03,2,6.2,NA,NA,NA,NA
+"YSI877","Greenburn Station B",2024-12-03,2.5,6.2,NA,NA,NA,NA
+"YSI878","Greenburn Station B",2024-12-03,3,6.2,NA,NA,NA,NA
+"YSI879","Greenburn Station B",2024-12-03,3.5,6.2,NA,NA,NA,NA
+"YSI880","Greenburn Station B",2024-12-03,4,6.2,NA,NA,NA,NA
+"YSI881","Greenburn Station B",2024-12-03,4.5,6.2,NA,NA,NA,NA
+"YSI882","Greenburn Station B",2024-12-03,5,6.2,NA,NA,NA,NA
+"YSI883","Greenburn Station B",2024-12-03,5.5,6.2,NA,NA,NA,NA
+"YSI884","Greenburn Station B",2024-12-03,6,6.2,NA,NA,NA,NA
+"YSI885","Greenburn Station B",2024-12-03,6.5,6.2,NA,NA,NA,NA
+"YSI886","Greenburn Station B",2024-12-03,7,6.1,NA,NA,NA,NA
+"YSI887","Greenburn Station C",2024-12-03,0,6.2,NA,NA,NA,NA
+"YSI888","Greenburn Station C",2024-12-03,0.5,6.2,NA,NA,NA,NA
+"YSI889","Greenburn Station C",2024-12-03,1,6.2,NA,NA,NA,NA
+"YSI890","Greenburn Station C",2024-12-03,1.5,6.2,NA,NA,NA,NA
+"YSI891","Greenburn Station C",2024-12-03,2,6.2,NA,NA,NA,NA
+"YSI892","Greenburn Station C",2024-12-03,2.5,6.2,NA,NA,NA,NA
+"YSI893","Greenburn Station C",2024-12-03,3,6.2,NA,NA,NA,NA
+"YSI894","Greenburn Station C",2024-12-03,3.5,6.2,NA,NA,NA,NA
+"YSI895","Greenburn Station C",2024-12-03,4,6.2,NA,NA,NA,NA
+"YSI896","Greenburn Station C",2024-12-03,4.5,6.2,NA,NA,NA,NA
+"YSI897","Greenburn Station C",2024-12-03,5,6.2,NA,NA,NA,NA
+"YSI898","Greenburn Station C",2024-12-03,5.5,6.2,NA,NA,NA,NA
+"YSI899","Greenburn Station C",2024-12-03,6,6.2,NA,NA,NA,NA
+"YSI900","Greenburn Station C",2024-12-03,6.5,6.1,NA,NA,NA,NA
+"YSI901","Greenburn Station C",2024-12-03,7,6.1,NA,NA,NA,NA
+"YSI902","Roe Station A",2025-12-01,0,7.3,6.04,146.3,NA,NA
+"YSI903","Roe Station A",2025-12-01,0.5,7.3,6.01,146.3,NA,NA
+"YSI904","Roe Station A",2025-12-01,1,7.3,5.98,146.5,NA,NA
+"YSI905","Roe Station A",2025-12-01,1.5,7.3,5.94,146,NA,NA
+"YSI906","Roe Station A",2025-12-01,2,7.2,5.89,145.6,NA,NA
+"YSI907","Roe Station A",2025-12-01,2.5,7.2,5.86,146,NA,NA
+"YSI908","Roe Station A",2025-12-01,3,7.2,5.83,145.5,NA,NA
+"YSI909","Roe Station A",2025-12-01,3.5,7.2,5.81,146,NA,NA
+"YSI910","Roe Station A",2025-12-01,4,7.2,5.79,145,NA,NA
+"YSI911","Roe Station A",2025-12-01,4.5,7.2,5.77,143.5,NA,NA
+"YSI912","Roe Station A",2025-12-01,5,7.2,5.72,147.5,NA,NA
+"YSI913","Roe Station A",2025-12-01,5.5,7.2,5.64,145,NA,NA
+"YSI914","Roe Station A",2025-12-01,6,7.2,5.63,146.5,NA,NA
+"YSI915","Roe Station A",2025-12-01,6.5,7.2,5.63,146.5,NA,NA
+"YSI916","Roe Station A",2025-12-01,7,7.1,5.63,146.5,NA,NA
+"YSI917","Roe Station A",2025-12-01,7.5,7.1,5.6,147,NA,NA
+"YSI918","Roe Station A",2025-12-01,8,6.9,0.52,157,NA,NA
+"YSI919","Roe Station A",2025-12-01,8.5,6.5,0.35,212,NA,NA
+"YSI920","Roe Station A",2025-12-01,9,6.4,0.24,227.5,NA,NA
+"YSI921","Roe Station B",2025-12-01,0,7.3,6.62,142,NA,NA
+"YSI922","Roe Station B",2025-12-01,0.5,7.3,6.23,146,NA,NA
+"YSI923","Roe Station B",2025-12-01,1,7.3,6.12,146.5,NA,NA
+"YSI924","Roe Station B",2025-12-01,1.5,7.3,6.03,145.3,NA,NA
+"YSI925","Roe Station B",2025-12-01,2,7.3,5.92,148,NA,NA
+"YSI926","Roe Station B",2025-12-01,2.5,7.3,5.86,141,NA,NA
+"YSI927","Roe Station B",2025-12-01,3,7.2,5.81,145.8,NA,NA
+"YSI928","Roe Station B",2025-12-01,3.5,7.2,5.75,150,NA,NA
+"YSI929","Roe Station B",2025-12-01,4,7.2,5.7,146.7,NA,NA
+"YSI930","Roe Station B",2025-12-01,4.5,7.2,5.68,143.9,NA,NA
+"YSI931","Roe Station B",2025-12-01,5,7.2,5.64,145.7,NA,NA
+"YSI932","Roe Station B",2025-12-01,5.5,7.2,5.6,155,NA,NA
+"YSI933","Roe Station B",2025-12-01,6,7.2,5.55,147.1,NA,NA
+"YSI934","Roe Station B",2025-12-01,6.5,7.2,5.5,151.2,NA,NA
+"YSI935","Roe Station B",2025-12-01,7,7.1,4.97,148.1,NA,NA
+"YSI936","Roe Station B",2025-12-01,7.5,7.1,5.3,144.4,NA,NA
+"YSI937","Roe Station B",2025-12-01,8,6.8,1.06,147.4,NA,NA
+"YSI938","Roe Station B",2025-12-01,8.5,6.7,0.45,204.4,NA,NA
+"YSI939","Roe Station B",2025-12-01,9,6.4,0.33,226.6,NA,NA
+"YSI940","Roe Station C",2025-12-01,0,7.5,6.25,144.2,NA,NA
+"YSI941","Roe Station C",2025-12-01,0.5,7.4,6.19,164,NA,NA
+"YSI942","Roe Station C",2025-12-01,1,7.4,6.11,147.1,NA,NA
+"YSI943","Roe Station C",2025-12-01,1.5,7.3,6.02,146.1,NA,NA
+"YSI944","Roe Station C",2025-12-01,2,7.3,5.95,145.8,NA,NA
+"YSI945","Roe Station C",2025-12-01,2.5,7.3,5.9,145.8,NA,NA
+"YSI946","Roe Station C",2025-12-01,3,7.3,5.88,145.4,NA,NA
+"YSI947","Roe Station C",2025-12-01,3.5,7.3,5.87,145.8,NA,NA
+"YSI948","Roe Station C",2025-12-01,4,7.2,5.86,145.8,NA,NA
+"YSI949","Roe Station C",2025-12-01,4.5,7.2,5.85,145.7,NA,NA
+"YSI950","Roe Station C",2025-12-01,5,7.2,5.81,145.9,NA,NA
+"YSI951","Roe Station C",2025-12-01,5.5,7.2,5.79,146.2,NA,NA
+"YSI952","Roe Station C",2025-12-01,6,7.2,5.72,146.8,NA,NA
+"YSI953","Roe Station C",2025-12-01,6.5,7.2,5.32,147.5,NA,NA
+"YSI954","Roe Station C",2025-12-01,7,7.1,5.2,148,NA,NA
+"YSI955","Roe Station C",2025-12-01,7.5,7.1,5.18,146.9,NA,NA
+"YSI956","Roe Station C",2025-12-01,8,6.8,0.71,180.2,NA,NA
+"YSI957","Roe Station C",2025-12-01,8.5,6.7,0.61,213,NA,NA
+"YSI958","Roe Station C",2025-12-01,9,6.3,0.47,231.8,"YSI @ 35% battery starting at station A; recommend charging overnight (& double checking battery level and unit is off after day 1)","YSI @ 35% battery starting at station A; recommend charging overnight (& double checking battery level and unit is off after day 1)"
+"YSI959","Greenburn Station A",2025-12-02,0,6.9,8.35,220.2,NA,NA
+"YSI960","Greenburn Station A",2025-12-02,0.5,6.9,8.34,220.3,NA,NA
+"YSI961","Greenburn Station A",2025-12-02,1,6.9,8.34,220.5,NA,NA
+"YSI962","Greenburn Station A",2025-12-02,1.5,6.9,8.3,220.7,NA,NA
+"YSI963","Greenburn Station A",2025-12-02,2,6.9,8.2,220.8,NA,NA
+"YSI964","Greenburn Station A",2025-12-02,2.5,6.8,8.11,220.8,NA,NA
+"YSI965","Greenburn Station A",2025-12-02,3,6.8,8.08,220.9,NA,NA
+"YSI966","Greenburn Station A",2025-12-02,3.5,6.8,8.06,221,NA,NA
+"YSI967","Greenburn Station A",2025-12-02,4,6.8,8.04,221.1,NA,NA
+"YSI968","Greenburn Station A",2025-12-02,4.5,6.8,8.02,221.2,NA,NA
+"YSI969","Greenburn Station A",2025-12-02,5,6.8,7.95,221.3,NA,NA
+"YSI970","Greenburn Station A",2025-12-02,5.5,6.8,7.95,221.2,NA,NA
+"YSI971","Greenburn Station A",2025-12-02,6,6.8,7.78,221.3,NA,NA
+"YSI972","Greenburn Station A",2025-12-02,6.5,6.8,7.57,222.3,NA,NA
+"YSI973","Greenburn Station A",2025-12-02,7,6.7,6.99,221.5,NA,NA
+"YSI974","Greenburn Station B",2025-12-02,0,6.9,8.4,221.5,"Heard chorus frogs <3 -> also heard them at Roe yesterday ! <3. YSI DO reading was not stabilizing @ 7m, restarted it and was better afterwards.","Heard chorus frogs <3 -> also heard them at Roe yesterday  <3. YSI DO reading was not stabilizing @ 7m, restarted it and was better afterwards."
+"YSI975","Greenburn Station B",2025-12-02,0.5,6.9,8.34,224,NA,NA
+"YSI976","Greenburn Station B",2025-12-02,1,6.8,8.17,221.6,NA,NA
+"YSI977","Greenburn Station B",2025-12-02,1.5,6.8,8.02,221.3,NA,NA
+"YSI978","Greenburn Station B",2025-12-02,2,6.8,7.94,221.8,NA,NA
+"YSI979","Greenburn Station B",2025-12-02,2.5,6.8,7.91,221.7,NA,NA
+"YSI980","Greenburn Station B",2025-12-02,3,6.8,7.89,221.7,NA,NA
+"YSI981","Greenburn Station B",2025-12-02,3.5,6.8,7.85,221.7,NA,NA
+"YSI982","Greenburn Station B",2025-12-02,4,6.8,7.77,221.9,NA,NA
+"YSI983","Greenburn Station B",2025-12-02,4.5,6.8,7.76,221.8,NA,NA
+"YSI984","Greenburn Station B",2025-12-02,5,6.8,7.75,221.7,NA,NA
+"YSI985","Greenburn Station B",2025-12-02,5.5,6.8,7.73,222.1,NA,NA
+"YSI986","Greenburn Station B",2025-12-02,6,6.8,7.66,221.6,NA,NA
+"YSI987","Greenburn Station B",2025-12-02,6.5,6.8,7.18,221.4,NA,NA
+"YSI988","Greenburn Station B",2025-12-02,7,6.7,3.42,222.2,NA,NA
+"YSI989","Greenburn Station C",2025-12-02,0,6.9,8.23,221.3,"Cold !","Cold "
+"YSI990","Greenburn Station C",2025-12-02,0.5,6.9,8.25,221.7,NA,NA
+"YSI991","Greenburn Station C",2025-12-02,1,6.9,8.12,221.7,NA,NA
+"YSI992","Greenburn Station C",2025-12-02,1.5,6.8,8.04,221.7,NA,NA
+"YSI993","Greenburn Station C",2025-12-02,2,6.8,8.02,222.1,NA,NA
+"YSI994","Greenburn Station C",2025-12-02,2.5,6.8,7.95,221.4,NA,NA
+"YSI995","Greenburn Station C",2025-12-02,3,6.8,7.93,220.5,NA,NA
+"YSI996","Greenburn Station C",2025-12-02,3.5,6.8,7.88,221.4,NA,NA
+"YSI997","Greenburn Station C",2025-12-02,4,6.8,7.81,221.8,NA,NA
+"YSI998","Greenburn Station C",2025-12-02,4.5,6.8,7.81,221.5,NA,NA
+"YSI999","Greenburn Station C",2025-12-02,5,6.8,7.78,221.4,NA,NA
+"YSI1000","Greenburn Station C",2025-12-02,5.5,6.8,7.71,222.7,NA,NA
+"YSI1001","Greenburn Station C",2025-12-02,6,6.8,7.7,221.7,NA,NA
+"YSI1002","Greenburn Station C",2025-12-02,6.5,6.8,7.64,221.9,NA,NA
+"YSI1003","Greenburn Station C",2025-12-02,7,6.9,0.12,220.9,NA,NA
