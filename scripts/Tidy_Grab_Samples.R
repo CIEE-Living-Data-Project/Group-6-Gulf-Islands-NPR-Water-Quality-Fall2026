@@ -182,7 +182,7 @@ grab_originals %>%
 
 # #checking that none of the date recieved values are earlier than the date sampled values
 # grab_reports <- grab_reports%>%
-#   mutate(days_diff = as.numeric(`Date Received` - `Date Sampled (YYYY-MM-DD)`))
+#   dplyr::mutate(days_diff = as.numeric(`Date Received` - `Date Sampled (YYYY-MM-DD)`))
 # summary(grab_reports) #holy moly why is the lowest days_diff values -729?? That's not right
 # unique(grab_reports$days_diff) #-729 and -1 are both impossible
 # #the -729 value comes from the recieved date year being entered as 2019 instead of 2021 (went back to the original lab report just to confirm!)
@@ -317,7 +317,7 @@ grab_data <- grab_data %>%
 #I'll make Top/Bottom it's own column called `Sample Level` and change site names to match the other subsets
 
 grab_data <- grab_data %>%
-  mutate(`Sample Level` = dplyr::case_when(
+  dplyr::mutate(`Sample Level` = dplyr::case_when(
       `Site` == "Greenburn A Bottom" ~ "Bottom",
       `Site` == "Greenburn A Top" ~ "Top",
       `Site` == "Greenburn B Bottom" ~ "Bottom",
@@ -338,7 +338,7 @@ grab_data <- grab_data %>%
     .after = Site)
 
 grab_data <- grab_data %>%
-  mutate(`Site` = dplyr::case_when(
+  dplyr::mutate(`Site` = dplyr::case_when(
     `Site` == "Greenburn A Bottom" ~ "Greenburn Station A",
     `Site` == "Greenburn A Top" ~ "Greenburn Station A",
     `Site` == "Greenburn B Bottom" ~ "Greenburn Station B",
@@ -366,57 +366,6 @@ grab_data %>%
 grab_data %>%
   count(`Entered by`) #looks fine
 grab_data %>%
-  count(Comments)#looks fine
-
-##################################################
-#### identifying and correcting outliers      ####
-##################################################
-
-summary(grab_data)
-
-hist(grab_data$`Depth (m)`, nclass = 30)
-hist(grab_data$`Total N (mg/L)`, nclass = 30)
-hist(grab_data$`Total P (mg/L)`, nclass = 30) #crazy outlying 0.41 here, but I'm inclined to preserve it. It is recorded as 0.41 in the lab report, too.
-
-
-###### final tasks #########
-
-#reorder columns
-grab_data <- grab_data %>%
-  relocate(`Date Received`, .after = `Date (YYYY-MM-DD)`)
-grab_data <- grab_data %>%
-  relocate(`N Lab ID`, `N Method ID`, `N Laboratory Method`, `P Lab ID`, `P Method ID`, `P Laboratory Method`, .after = `P method detection limit (mg/L)`)
-grab_data <- grab_data %>%
-  relocate(`Comments`, .after = `Report File Name`)
-
-## `Date Received`
-# should format the name to match the standard ie `Date Received (YYYY-MM-DD)`
-grab_data <- dplyr::rename(grab_data, `Date Received (YYYY-MM-DD)`= `Date Received`)
-
-grab_data <- dplyr::rename(grab_data, `Date Sampled (YYYY-MM-DD)`= `Date (YYYY-MM-DD)`)
-
-## Comments
-# want to merge these with the existing comments in grab_originals and enter any comments commented directly in excel, too
-
-grab_data <- grab_data %>% 
-  dplyr::mutate(`Grab Comments` = paste(Comments, grab_reports$Comments, sep = ". "))
-
-grab_data <- grab_data %>% 
-  dplyr::mutate(
-    `Grab Comments` = `Grab Comments` %>% 
-      stringr::str_remove_all("\\bNA\\b\\.\\s*|\\.\\s*\\bNA\\b|\\bNA\\b")
-  )
-
-grab_data <- grab_data %>% 
-  mutate(
-    `Grab Comments` = dplyr::case_when(date_site == "2016-11-29_Roe B Bottom" ~ paste(`Grab Comments`, "MD:
-Did we get lake-bottom junk in the Total N sample? Can't find any notes to this effect but value is weirdly high.", sep = ". "), .default = `Grab Comments`))
-
-
-## N Lab ID, N Method ID,  N Laboratory Method,      P Lab ID,      P Method ID,  P Laboratory Method,  Report File Name
-#check these for typos and spaces
-
-grab_data %>%
   count(`N Lab ID`) %>%
   print(n = 124) #looks fine
 grab_data %>%
@@ -438,12 +387,82 @@ grab_data %>%
   count(`Report File Name`)%>%
   print(n = 124) #looks fine
 
+##################################################
+#### identifying and correcting outliers      ####
+##################################################
+
+summary(grab_data)
+
+hist(grab_data$`Depth (m)`, nclass = 30)
+hist(grab_data$`Total N (mg/L)`, nclass = 30)
+hist(grab_data$`Total P (mg/L)`, nclass = 30) #crazy outlying 0.41 here, but I'm inclined to preserve it. It is recorded as 0.41 in the lab report, too.
+
+
+###### final tasks #########
+
+##################################################
+#### reordering and renaming columns          ####
+##################################################
+
+#reorder columns
+grab_data <- grab_data %>%
+  relocate(`Date Received`, .after = `Date (YYYY-MM-DD)`)
+grab_data <- grab_data %>%
+  relocate(`N Lab ID`, `N Method ID`, `N Laboratory Method`, `P Lab ID`, `P Method ID`, `P Laboratory Method`, .after = `P method detection limit (mg/L)`)
+grab_data <- grab_data %>%
+  relocate(`Comments`, .after = `Report File Name`)
+
+## `Date Received` and `Date (YYYY-MM-DD)`
+# should format the header names to complement each other ie `Date Sampled (YYYY-MM-DD)` and `Date Received (YYYY-MM-DD)`
+grab_data <- dplyr::rename(grab_data, `Date Received (YYYY-MM-DD)`= `Date Received`)
+
+grab_data <- dplyr::rename(grab_data, `Date Sampled (YYYY-MM-DD)`= `Date (YYYY-MM-DD)`)
+
+
+##################################################
+####        Merging Comments                  ####
+##################################################
+
+# want to merge lab report comments with the existing comments from grab_originals and enter any comments commented directly in excel, too
+
+grab_data <- grab_data %>% 
+  dplyr::mutate(`Grab Comments` = paste(Comments, grab_reports$Comments, sep = ". "))
+
+grab_data <- grab_data %>% 
+  dplyr::mutate(
+    `Grab Comments` = `Grab Comments` %>% 
+      stringr::str_remove_all("\\bNA\\b\\.\\s*|\\.\\s*\\bNA\\b|\\bNA\\b")
+  )
+
+grab_data <- grab_data %>% 
+  dplyr::mutate(
+    `Grab Comments` = dplyr::case_when(date_site == "2016-11-29_Roe B Bottom" ~ paste(`Grab Comments`, "MD:
+Did we get lake-bottom junk in the Total N sample? Can't find any notes to this effect but value is weirdly high.", sep = ". "), .default = `Grab Comments`))
+
+##################################################
+####Removing transient columns, adding obs ID ####
+##################################################
+
+#note: date_site should be kept until this point, but not needed for the final dataset. Original comments column should now be redundant
 #delete date_site column and Comments column
 
 grab_data <- grab_data %>% 
   dplyr::select(-date_site, -Comments)
 
-#make a tidy csv
+#Adding Observation ID to give the the clean table a primary 
+#for the other data tables.Things will be named for "Grab" data GRA1, GRA2, GRA(#number of rows), etc 
+grab_data <- grab_data %>%
+  dplyr::mutate(
+    Observation_ID = paste0("GRA", dplyr::row_number()))
+
+grab_data <- grab_data %>%
+  dplyr::relocate(Observation_ID, .before = 1) #move to first row of table 
+
+
+##################################################
+####           Making tidy csv                ####
+##################################################
+
 getwd()
 write_csv(grab_data, file= "outputs/tidy_grab_samples.csv")
 
