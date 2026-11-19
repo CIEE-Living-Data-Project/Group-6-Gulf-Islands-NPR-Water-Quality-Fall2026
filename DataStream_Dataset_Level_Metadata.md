@@ -104,11 +104,12 @@ Secchi disc readings were taken on the shaded side of the boat using a Secchi di
 
 **Lab Methods**
 
-From 2015 through 2024, grab samples were analyzed for total N and total P by Environment and Climate Change Canada's Pacific and Yukon Laboratory for Environmental Testing (PYLET). Analytical methods were modified from Standard Methods for the Examination of Water and Wastewater and QuikChem methods. Analytical accuracy was assessed using laboratory-prepared quality control samples or certified reference materials, precision was assessed using replicate samples, and potential contamination was evaluated using laboratory blanks.
+From 2015 through 2024, grab samples were analyzed for total nitrogen (N) and total phosphorus (P) by Environment and Climate Change Canada's Pacific and Yukon Laboratory for Environmental Testing (PYLET), later referred to as the Vancouver-PY Lab for Environmental Testing. Total N was analyzed using digestion followed by colorimetric analysis (method V0270D), modified from Standard Methods 4500-N A, B, and C and QuikChem Method 10-107-04-4-A. Total P was analyzed using digestion followed by automated colorimetric analysis (method V0271W), modified from Standard Methods 4500-P B, F, and H. These methods were documented in laboratory reports from 2016–2024 and inferred for 2015 based on the consistency in laboratory, analytes, and detection limits. Analytical accuracy was assessed using laboratory-prepared quality control samples or certified reference materials, precision was assessed using replicate samples, and potential contamination was evaluated using laboratory blanks.
 
-In 2025, grab samples were analyzed for total N and total P by ALS Environmental in Burnaby, British Columbia. Analytical accuracy was assessed using quality control samples, and precision was assessed using duplicate samples.
+In 2025, grab samples were analyzed for total N and total P by ALS Environmental in Burnaby, British Columbia. Total N was analyzed using digestion followed by colorimetric determination with vanadium chloride reduction using a discrete analyzer (method E366; Chinchilla Scientific Nitrate Method, 2011). Total P was analyzed using heated persulfate digestion followed by colorimetric determination using a discrete analyzer (method E372-U; modified APHA 4500-P E). Analytical accuracy was assessed using quality control samples, and precision was assessed using duplicate samples.
 
-[If it is available, briefly describe sample preservation, storage conditions, and holding times prior to analysis, particularly if these differed between laboratories or sampling years. Any deviations from standard procedures, such as samples exceeding recommended holding times, will be put in the observation-level metadata where appropriate.]
+[If available, add details on sample preservation, storage conditions, and holding times prior to analysis, particularly where these differed between laboratories or sampling years. Document sample-specific deviations, such as exceeded holding times, in the observation-level metadata.]
+
 
 ### Data Processing
 
