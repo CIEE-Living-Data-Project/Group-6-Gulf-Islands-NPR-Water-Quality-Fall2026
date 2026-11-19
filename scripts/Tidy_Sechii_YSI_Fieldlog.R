@@ -288,8 +288,6 @@ messy_secchi %>%
                  "Roe Station A", "Roe Station B", "Roe Station C"))
 #all site names are still correct
 
-write.csv(messy_secchi, here::here("outputs", "cleaned_secchi.csv"), row.names = FALSE)
-
 
 ## Cleaning Fieldwork Log ##
 
@@ -383,7 +381,6 @@ messy_fieldwork %>%
                  "Roe Station A", "Roe Station B", "Roe Station C"))
 #all site names are still correct
 
-write.csv(messy_secchi, here::here("outputs", "cleaned_secchi.csv"), row.names = FALSE)
 
 
 ## Cleaning YSI data ##
@@ -545,7 +542,42 @@ messy_YSI %>%
                  "Roe Station A", "Roe Station B", "Roe Station C"))
 
 #all site names are still correct
-write.csv(messy_YSI, here::here("outputs", "cleaned_YSI.csv"), row.names = FALSE)
 
 
+### Date Discrepancies Between Datasets ###
+
+# Compare Site and Date combinations across all three datasets, we want to see if the 
+#distinct date and sites match up because in theory all this data should be collected on the same 
+#days 
+site_date_comparison <- dplyr::bind_rows(
+  messy_YSI %>%
+    dplyr::distinct(Site, `Date (YYYY-MM-DD)`) %>%
+    dplyr::mutate(YSI = TRUE),
+  messy_secchi %>%
+    dplyr::distinct(Site, `Date (YYYY-MM-DD)`) %>%
+    dplyr::mutate(Secchi = TRUE),
+  messy_fieldwork %>%
+    dplyr::distinct(Site, `Date (YYYY-MM-DD)`) %>%
+    dplyr::mutate(Fieldwork = TRUE)
+) %>%
+  dplyr::group_by(Site, `Date (YYYY-MM-DD)`) %>%
+  dplyr::summarise(
+    YSI = any(YSI, na.rm = TRUE),
+    Secchi = any(Secchi, na.rm = TRUE),
+    Fieldwork = any(Fieldwork, na.rm = TRUE),
+    .groups = "drop"
+  )
+
+# Show combinations missing from at least one dataset
+site_date_comparison %>%
+  dplyr::filter(!YSI | !Secchi | !Fieldwork) %>%
+  dplyr::arrange(`Date (YYYY-MM-DD)`)
+#Not sure how to resolve at the moment 
+#resolved grad sample dates might be helpful here 
+
+#Export all files 
+
+write.csv(messy_YSI, here::here("outputs", "cleaned_YSI.csv"), row.names = FALSE) 
+write.csv(messy_secchi, here::here("outputs", "cleaned_secchi.csv"), row.names = FALSE)
+write.csv(messy_secchi, here::here("outputs", "cleaned_secchi.csv"), row.names = FALSE)
 #renv::snapshot()
