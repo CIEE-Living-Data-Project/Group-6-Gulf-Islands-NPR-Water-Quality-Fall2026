@@ -1,6 +1,7 @@
-#observation level metadata
-#Written by: Haley Clifford
+#Observation-level Metadata
+#Written by: Haley Clifford, Jada Ripley, Jessica Smith
 #November 12, 2026
+
 #Required packages 
 library(renv)
 library(assertr)
@@ -8,6 +9,7 @@ library(stringdist)
 library(tidyverse)
 library(here)
 library(readxl)
+library(readr)
 
 
 #Use this to restore the renv lockfile
@@ -30,7 +32,6 @@ secchi_samples <-read_excel(
 names(grab_samples) <- c("date_ymd", "site", "depth_m", "totalN_mgL", "N_methoddetectionlimit", "totalP_mgL", "P_methoddetectionlimit", "lab", "comments", "entered_by")
 names(ysi_samples) <- c("site", "date_ymd", "depth_m", "temperature_c", "do_mgperL", "spcond_uSpercm", "comments")
 names(secchi_samples) <- c("date_ymd", "site", "time", "secchi_depth_m", "secchi_depth_disappeared_m", "secchi_depth_reappered_m", "average_secchi_depth_m", "cloud_cover", "wind_conditions", "comments")
-
 
 #Generate monitoring location metadata using a function
 #This function takes 2 inputs: 
@@ -75,3 +76,25 @@ generate_monitoringlocation(grab_samples, "grab_samples")
 generate_monitoringlocation(ysi_samples, "ysi_samples")
 generate_monitoringlocation(secchi_samples, "secchi_samples")
 
+
+
+# Fields K to V -----
+
+generate_activityinfo <- function(dataset_i, name_i) {
+  dataset_i %>%
+  # Activity Type
+  # Activity Media Type
+  ## The media should be surface water for all the grab_samples, ysi_samples, and secchi_samples dataset
+  mutate(ActivityMediaName = ifelse((str_detect("fieldwork", name_i) == TRUE), NA, "Surface Water")) %>%
+  ## Activity Start Date
+  mutate(ActivityStartDate = date_ymd) %>%
+  ## Activity Start Time
+  mutate(ActivityStartTime = time) %>%
+  ## Activity Start Time Zone
+  mutate(ActivityStartTimeZone = "-07:00") %>%
+  ## Activity Depth Height Measure  
+  mutate(ActivityDepthHeightMeasure = -depth_m)
+}
+
+
+## Sample Collection Equipment Name
