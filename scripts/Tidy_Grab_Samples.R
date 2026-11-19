@@ -445,6 +445,6 @@ grab_data <- grab_data %>%
 
 #make a tidy csv
 getwd()
-write_csv(grab_data, file= "data/water-quality/tidy_grab_samples.csv")
+write_csv(grab_data, file= "outputs/tidy_grab_samples.csv")
 
 
