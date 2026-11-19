@@ -1,5 +1,5 @@
 ########################################################
-## Combining YSI and Sechhi into one dataset ##
+## Combining YSI, Grab and Sechhi into one dataset ##
 ## Author: Grace Gardner ##
 ########################################################
 
@@ -12,9 +12,7 @@ library(dplyr) # for %>% FUNCTION
 #import data
 YSI <- read.csv( here::here('outputs', 'cleaned_YSI.csv'), check.names = FALSE)
 secchi <- read.csv( here::here('outputs', 'cleaned_secchi.csv'), check.names = FALSE)
-field <- read.csv( here::here('outputs', 'cleaned_fieldwork.csv'), check.names = FALSE)
-
-
+Grab <- read.csv( here::here('outputs', 'cleaned_fieldwork.csv'), check.names = FALSE)
 
 str(YSI)
 str(secchi)
