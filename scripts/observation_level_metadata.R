@@ -70,8 +70,58 @@ generate_monitoringlocation <- function(i_dataset, i_name) {
   assign(outputname, i_dataset, envir = .GlobalEnv)
   }
 
-#Now run this function 
+#-------------------------------------------------------------------------------------------------------------------------#
+#Now run this function for all messy datasets
 generate_monitoringlocation(grab_samples, "grab_samples")
-generate_monitoringlocation(ysi_samples, "ysi_samples")
 generate_monitoringlocation(secchi_samples, "secchi_samples")
+generate_monitoringlocation(ysi_samples, "ysi_samples")
+#-------------------------------------------------------------------------------------------------------------------------#
+#Now read in cleaned secchi csv file
+cleaned_secchi <-read_csv(
+  here('outputs', 'cleaned_secchi.csv'))
+
+#Rename the columns
+names(cleaned_secchi) <- c("date_ymd", "site", "time", "secchi_depth_disappeared_m", "secchi_depth_reappered_m", "average_secchi_depth_m", "cloud_cover", "wind_conditions", "comments", "wind_direction", "all_comments")
+
+#-------------------------------------------------------------------------------------------------------------------------#
+#Wind direction needs to be in degrees 
+cleaned_secchi <- cleaned_secchi %>%
+    mutate(wind_direction_deg = ifelse(wind_direction == "Northeast", 45, 
+                                       ifelse(wind_direction == "East", 90, 
+                                              ifelse(wind_direction == "Southeast", 135, 
+                                                     ifelse(wind_direction == "South", 180, 
+                                                            ifelse(wind_direction == "Southwest", 225, 
+                                                                   ifelse(wind_direction == "West", 270, 
+                                                                          ifelse(wind_direction == "Northwest", 
+                                                                                 ifelse(wind_direction == "North", 360, 
+                                                                                        ifelse(is.na(wind_direction), NA), "error")))))))))
+#------------------------------------------------------------------------------------------------------------#
+#remove wind_direction in words and change value columns to be character 
+#Needs to be character format to mutate in next step
+cleaned_secchi <- cleaned_secchi %>%
+    select(-c(wind_direction)) %>%
+    mutate(across(c(average_secchi_depth_m, cloud_cover, wind_conditions, wind_direction_deg), as.character))
+
+#Now pivot results columns so characteristic is beside the result 
+cleaned_secchi <- pivot_longer(cleaned_secchi, cols = c(average_secchi_depth_m, cloud_cover, wind_conditions, wind_direction), names_to = "Characteristic", values_to = "ResultValue")
+
+#Now create characteristicname and apply the correct one to each  
+cleaned_secchi <- cleaned_secchi %>%
+    mutate(CharacteristicName = ifelse(Characteristic == "average_secchi_depth_m", "Depth, Secchi disk depth", 
+                                       ifelse(Characteristic == "cloud_cover", "Cloud cover", 
+                                              ifelse(Characteristic == "wind_direction", "Wind direction (direction from, expressed 0-360 deg)", 
+                                                     ifelse(Chracteristic == "wind_conditions", "Wind velocity", 
+                                                          "error")))))
+  
+#------------------------------------------------------------------------------------------------------------------------#
+#lookup table to attach result unit and resultvaluetype based on characteristicname
+result_lookup <- data.frame(
+  CharacteristicName = c("Temperature, water", "Wind direction (direction from, expressed 0-360 deg)", "Wind velocity", "Depth, Secchi disk depth", "Cloud cover", "Dissolved oxygen (DO)", "Specific conductance"), 
+  ResultUnit = c("deg C", "Deg", "None", "m", "%", "mg/L", "uS/cm"),
+  ResultValueType = c("Actual", "Estimated", "Estimated", "Calculated", "Estimated", "Actual", "Actual")
+)
+#------------------------------------------------------------------------------------------------------------------------#
+cleaned_secchi <- cleaned_secchi %>%
+  left_join(result_lookup, by = CharacteristicName)
+
 
