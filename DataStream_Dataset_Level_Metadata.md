@@ -117,6 +117,12 @@ Describe any data cleaning, processing and/or QA/QC that was done to the data.
 
 Example: A threshold value of relative percent difference between replicate or split samples was applied to the dataset, and parameters with unacceptably high difference were removed/flagged.
 
+Data was originally separated into 3 sheets being grab samples, YSI data, and Secchi depth data. Each sheet was then individually cleaned.
+Station names and dates were made to be consistent across datasets. Missing values were standardized to be NA. Any comments within data columns were separated into a comments column. 
+Original comments were also standardized and cleaned to ensure consistent formatting across datasets. 
+Grab samples were cross referenced with lab reports to ensure matching values and dates.
+An observation ID was also added to all observations to ensure that each unique observation can be identified. 
+Finally, all 3 datasets were combined into one large dataset. 
 
 ### Other Data Sources
 
@@ -130,7 +136,7 @@ Example: Water Monitoring Association (2018). Green River Watershed Community-Ba
 ### Is this data already available online?
 
 - [ ] Yes
-- [x] No
+- [ ] No
 
 If “Yes” and the dataset is being cross-posted, provide the link to the original source of the data.
 
