@@ -82,6 +82,12 @@ cleaned_secchi <-read_csv(
 
 #Rename the columns
 names(cleaned_secchi) <- c("date_ymd", "site", "time", "secchi_depth_disappeared_m", "secchi_depth_reappered_m", "average_secchi_depth_m", "cloud_cover", "wind_conditions", "comments", "wind_direction", "all_comments")
+#-------------------------------------------------------------------------------------------------------------------------#
+#Check if any values are above/ below detection limits
+#for nitrogen and phosphorous
+grab_samples_check <- grab_samples %>%
+  filter(totalN_mgL < 0.03 | totalP_mgL < 0.002)
+
 
 #-------------------------------------------------------------------------------------------------------------------------#
 #Wind direction needs to be in degrees 
@@ -106,12 +112,14 @@ cleaned_secchi <- cleaned_secchi %>%
 cleaned_secchi <- pivot_longer(cleaned_secchi, cols = c(average_secchi_depth_m, cloud_cover, wind_conditions, wind_direction), names_to = "Characteristic", values_to = "ResultValue")
 
 #Now create characteristicname and apply the correct one to each  
-cleaned_secchi <- cleaned_secchi %>%
-    mutate(CharacteristicName = ifelse(Characteristic == "average_secchi_depth_m", "Depth, Secchi disk depth", 
-                                       ifelse(Characteristic == "cloud_cover", "Cloud cover", 
-                                              ifelse(Characteristic == "wind_direction", "Wind direction (direction from, expressed 0-360 deg)", 
-                                                     ifelse(Chracteristic == "wind_conditions", "Wind velocity", 
-                                                          "error")))))
+full_dataset <- full_dataset %>%
+  mutate(CharacteristicName = ifelse(grepl("average&secchi", Characteristic, ignore.case = TRUE), "Depth, Secchi disk depth", 
+                                     ifelse(grepl("temperature", Characteristic, ignore.case = TRUE), "Temperature, water", 
+                                            ifelse(grepl("\\bDO\\b", Characteristic, ignore.case = FALSE), "Dissolved oxygen (DO)", 
+                                                   ifelse(grepl("SpCond", Characteristic, ignore.case = TRUE), "Specific conductance",
+                                                          ifelse(grepl("\\bN\\b|nitrogen", Characteristic, ignore.case = TRUE), "Total Nitrogen, mixed forms", 
+                                                                 ifelse(grepl("\\bP\\b|phosphorus", Characteristic, ignore.case = TRUE), "Total Phosphorus, mixed forms",
+                                                                    "error")))))))
   
 #------------------------------------------------------------------------------------------------------------------------#
 #lookup table to attach result unit and resultvaluetype based on characteristicname
@@ -124,4 +132,12 @@ result_lookup <- data.frame(
 cleaned_secchi <- cleaned_secchi %>%
   left_join(result_lookup, by = CharacteristicName)
 
-
+#------------------------------------------------------------------------------------------------------------------------#
+#lookup table for ResultDetectionCondition
+ResultDetectionCondition <- list("Below Detection/Quantification Limit", 
+                               "Above Detection/Quantification Limit", 
+                               "Detected Not Quantified", 
+                               "Not Detected", 
+                               "Not Reported",
+                               "Unable to Measure")
+  
