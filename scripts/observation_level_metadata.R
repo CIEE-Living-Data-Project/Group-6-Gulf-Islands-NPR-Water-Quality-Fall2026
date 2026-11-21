@@ -8,7 +8,9 @@ library(stringdist)
 library(tidyverse)
 library(here)
 library(readxl)
+library(readr)
 
+#renv::snapshot()
 
 #Use this to restore the renv lockfile
 renv::restore() 
@@ -76,41 +78,110 @@ generate_monitoringlocation(grab_samples, "grab_samples")
 generate_monitoringlocation(secchi_samples, "secchi_samples")
 generate_monitoringlocation(ysi_samples, "ysi_samples")
 #-------------------------------------------------------------------------------------------------------------------------#
-#Now read in cleaned secchi csv file
-cleaned_secchi <-read_csv(
-  here('outputs', 'cleaned_secchi.csv'))
-
-#Rename the columns
-names(cleaned_secchi) <- c("date_ymd", "site", "time", "secchi_depth_disappeared_m", "secchi_depth_reappered_m", "average_secchi_depth_m", "cloud_cover", "wind_conditions", "comments", "wind_direction", "all_comments")
+#Now read in cleaned dataset csv file
+full_dataset <- readr::read_csv(
+  here::here('outputs', 'cleaned_all_data.csv'))
 #-------------------------------------------------------------------------------------------------------------------------#
-#Check if any values are above/ below detection limits
-#for nitrogen and phosphorous
-grab_samples_check <- grab_samples %>%
-  filter(totalN_mgL < 0.03 | totalP_mgL < 0.002)
-
-
-#-------------------------------------------------------------------------------------------------------------------------#
-#Wind direction needs to be in degrees 
-cleaned_secchi <- cleaned_secchi %>%
-    mutate(wind_direction_deg = ifelse(wind_direction == "Northeast", 45, 
-                                       ifelse(wind_direction == "East", 90, 
-                                              ifelse(wind_direction == "Southeast", 135, 
-                                                     ifelse(wind_direction == "South", 180, 
-                                                            ifelse(wind_direction == "Southwest", 225, 
-                                                                   ifelse(wind_direction == "West", 270, 
-                                                                          ifelse(wind_direction == "Northwest", 
-                                                                                 ifelse(wind_direction == "North", 360, 
-                                                                                        ifelse(is.na(wind_direction), NA), "error")))))))))
-#------------------------------------------------------------------------------------------------------------#
-#remove wind_direction in words and change value columns to be character 
-#Needs to be character format to mutate in next step
-cleaned_secchi <- cleaned_secchi %>%
-    select(-c(wind_direction)) %>%
-    mutate(across(c(average_secchi_depth_m, cloud_cover, wind_conditions, wind_direction_deg), as.character))
+columns2pivot <- c("Temperature (°C)", "DO (mg/L)", "SpCond (µS/cm)", "Average Secchi depth (m)", "Total N (mg/L)", "Total P (mg/L)")
 
 #Now pivot results columns so characteristic is beside the result 
-cleaned_secchi <- pivot_longer(cleaned_secchi, cols = c(average_secchi_depth_m, cloud_cover, wind_conditions, wind_direction), names_to = "Characteristic", values_to = "ResultValue")
+long_full_dataset <- pivot_longer(full_dataset, cols = c(`Temperature (°C)`, `DO (mg/L)`, `SpCond (µS/cm)`, `Average Secchi depth (m)`, `Total N (mg/L)`, `Total P (mg/L)`), 
+                             names_to = "Characteristic", values_to = "ResultValue")
 
+#-------------------------------------------------------------------------------------------------------------------------#
+#Use checks to make sure that it pivoted properly
+#Check that the expected rows is equal to actual rows
+expected_rows <- nrow(full_dataset)*length(columns2pivot)
+
+#Keep all the checks in a list format so that assertr will not stop operations
+#Use verify() to validate the pivot
+validation_check <- list(
+  #Check that number of rows was preserved
+  row_total <- tryCatch(
+    {
+      long_full_dataset %>%
+        verify(nrow(.) == expected_rows)
+      
+      "VALID"
+      
+      }, 
+    error = function(e) {
+      paste("ERROR: ", e$message)}
+  ), 
+  
+  #Check that observation_ids were preserved
+  ob_id_check <- tryCatch(
+    {
+      long_full_dataset %>%
+        verify(setequal(full_dataset$Observation_ID, Observation_ID))
+     
+       "VALID"
+       },
+    error = function(e) {
+      paste("ERROR: ", e$message)}
+  ),
+  
+  #Only have the expected characteristics
+  characteristic_check <- tryCatch(
+    {
+      long_full_dataset %>%
+        verify(setequal(unique(Characteristic), columns2pivot))
+      
+      "VALID"
+      },
+    error = function(e) {
+      paste("ERROR: ", e$message)} 
+  ), 
+  
+  #Check for NAs not in original dataset
+  na_check <- tryCatch(
+    {
+      long_full_dataset %>%
+        verify(
+      sum(is.na(full_dataset[columns2pivot])) == sum(is.na(ResultValue))
+        )
+      TRUE
+      },
+    error = function(e) FALSE
+  ),
+  
+  #Check that values were preserved using min, max, and sum
+  min_check <- tryCatch(
+    {
+      long_full_dataset %>%
+        verify(
+          min(ResultValue, na.rm = TRUE) ==
+            min(unlist(full_dataset[columns2pivot]), na.rm = TRUE)
+        )
+      TRUE
+    },
+    error = function(e) FALSE
+  ), 
+  max_check <- tryCatch(
+    {
+      long_full_dataset %>%
+        verify(
+          max(ResultValue, na.rm = TRUE) ==
+            max(unlist(full_dataset[columns2pivot]), na.rm = TRUE)
+        )
+      TRUE
+    },
+    error = function(e) FALSE
+  ), 
+  total_check <- tryCatch(
+    {
+      long_full_dataset %>%
+        verify(
+          sum(ResultValue, na.rm = TRUE) ==
+            sum(unlist(full_dataset[columns2pivot]), na.rm = TRUE)
+        )
+      TRUE
+    },
+    error = function(e) FALSE
+  )
+)
+
+#-------------------------------------------------------------------------------------------------------------------------#
 #Now create characteristicname and apply the correct one to each  
 full_dataset <- full_dataset %>%
   mutate(CharacteristicName = ifelse(grepl("average&secchi", Characteristic, ignore.case = TRUE), "Depth, Secchi disk depth", 
