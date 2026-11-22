@@ -81,6 +81,9 @@ generate_monitoringlocation(ysi_samples, "ysi_samples")
 #Now read in cleaned dataset csv file
 full_dataset <- readr::read_csv(
   here::here('outputs', 'cleaned_all_data.csv'))
+
+secchi_check <- cleaned_all_data %>%
+  filter(grepl("SEC33", Observation_ID))
 #-------------------------------------------------------------------------------------------------------------------------#
 columns2pivot <- c("Temperature (°C)", "DO (mg/L)", "SpCond (µS/cm)", "Average Secchi depth (m)", "Total N (mg/L)", "Total P (mg/L)")
 
@@ -172,8 +175,8 @@ validation_check <- list(
     {
       long_full_dataset %>%
         verify(
-          sum(ResultValue, na.rm = TRUE) ==
-            sum(unlist(full_dataset[columns2pivot]), na.rm = TRUE)
+          sum(as.numeric(ResultValue, na.rm = TRUE)) ==
+            sum(as.numeric(unlist(full_dataset[columns2pivot])), na.rm = TRUE)
         )
       TRUE
     },
@@ -181,6 +184,11 @@ validation_check <- list(
   )
 )
 
+check1 <- long_full_dataset %>%
+  filter(!is.na(ResultValue)) %>%
+  mutate(ResultValue = as.numeric(ResultValue)) %>%
+  filter(is.na(ResultValue))
+  
 #-------------------------------------------------------------------------------------------------------------------------#
 #Now create characteristicname and apply the correct one to each  
 full_dataset <- full_dataset %>%
