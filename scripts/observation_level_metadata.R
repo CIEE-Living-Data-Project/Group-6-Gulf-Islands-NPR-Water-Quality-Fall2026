@@ -376,6 +376,11 @@ join_full_dataset <- join_full_dataset %>%
                                                      CharacteristicName == "Total Phosphorus, mixed forms" & stringr::str_detect(`Date (YYYY-MM-DD)`, "2015") ~ "V0271W",                                                                 
                                                      .default = ResultAnalyticalMethodID)) #default to what was previously in ResultAnalyticalMethodID column
                 
+# For the samples that were not analyzed (i.e. no phosphorus sample for Roe C Top from 2018-12-12), we will add the ResultAnalyticalMethodID for the appropriate analyte
+# If ResultValue is NA, for the CharacteristicName "Total Phosphorus, mixed forms" with a`Date (YYYY-MM-DD)` of "2018-12-10", then we will replace the NA from ResultAnalyticalMethodID with "V0271W"
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(ResultAnalyticalMethodID = case_when(is.na(ResultValue) & CharacteristicName == "Total Phosphorus, mixed forms" & stringr::str_detect(`Date (YYYY-MM-DD)`, "2018-12-10") ~ "V0271W",
+                .default = ResultAnalyticalMethodID))
 
 
 ## Result Analytical Method Context --------------------------------------------
@@ -400,6 +405,10 @@ join_full_dataset <- join_full_dataset %>%
 join_full_dataset <- join_full_dataset %>%
   dplyr::mutate(AnalysisStartDate = `Date Received (YYYY-MM-DD)`)
 
+# In the 2025 lab report from ALS, the date received (aka date prepped) is the not the date the analysis started. Therefore, let's change the AnalysisStartDate to reflect the real analysis start date. 
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(AnalysisStartDate = dplyr::case_when(AnalysisStartDate == "2025-12-03" ~ "2025-12-04",
+                .default = AnalysisStartDate))
 
 ## Laboratory Name -------------------------------------------------------------
 join_full_dataset <- join_full_dataset %>%
@@ -413,4 +422,11 @@ join_full_dataset <- join_full_dataset %>%
   dplyr::mutate(LaboratorySampleID = case_when(CharacteristicName == "Total Nitrogen, mixed forms" ~ `N Lab ID`,
                                                          CharacteristicName == "Total Phosphorus, mixed forms" ~ `P Lab ID`,
                                                          .default = "NA")) #default to NA if not a lab measurement))
+
+
+
+
+
+
+
 
