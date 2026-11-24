@@ -77,24 +77,38 @@ generate_monitoringlocation(ysi_samples, "ysi_samples")
 generate_monitoringlocation(secchi_samples, "secchi_samples")
 
 
-
 # Fields K to V -----
 
-generate_activityinfo <- function(dataset_i, name_i) {
-  dataset_i %>%
+generate_activityinfo <- function(dataset_i) {
+  name_i <- as.character(deparse(substitute(dataset_i)))
   # Activity Type
+  ## Field Msr/Obs-Integrated Vertical Profile: "A discrete measurement collected in the field that represents an integrated portion or segment of a vertical track within the study area."
+  mutate(ActivityType = ifelse(str_detect(name_i, "ysi") == TRUE, "Field Msr/Obs-Integrated Vertical Profile", 
+                               ## Field Msr/Obs: "Discrete measurements collected by observations or using equipment other than portable loggers (e.g. YSI) in the field."
+                               ifelse(str_detect(name_i, "secchi") == TRUE, "Field Msr/Obs", 
+                                      ## Sample-Integrated Vertical Profile: "A discrete sample that represents an integrated portion or segment of a vertical track within the study area."
+                                      ifelse(str_detect(name_i, "grab") == TRUE, "Sample-Integrated Vertical Profile", NA)))) %>%
   # Activity Media Type
   ## The media should be surface water for all the grab_samples, ysi_samples, and secchi_samples dataset
-  mutate(ActivityMediaName = ifelse((str_detect("fieldwork", name_i) == TRUE), NA, "Surface Water")) %>%
-  ## Activity Start Date
+  mutate(ActivityMediaName = ifelse((str_detect(name_i, "fieldwork") == TRUE), NA, "Surface Water")) %>%
+  # Activity Start Date
   mutate(ActivityStartDate = date_ymd) %>%
-  ## Activity Start Time
-  mutate(ActivityStartTime = time) %>%
-  ## Activity Start Time Zone
-  mutate(ActivityStartTimeZone = "-07:00") %>%
-  ## Activity Depth Height Measure  
-  mutate(ActivityDepthHeightMeasure = -depth_m)
+  # Activity Start Time
+  mutate(ActivityStartTime = ifelse(str_detect(name_i, "secchi") == TRUE, time, NA)) %>%
+  # Activity Start Time Zone
+  ## The time zone should be -07:00 for Gulf Islands National Park
+  mutate(ActivityStartTimeZone = ifelse(!is.na(ActivityStartTime), "-07:00", NA)) %>%
+  # Activity Depth Height Measure  
+    ## SOMETHING WEIRD IS HAPPENING HERE WHERE IT"S CONVERTING ALL THE DEPTHS TO 1
+  mutate(ActivityDepthHeightMeasure = ifelse(str_detect(name_i, "ysi") == TRUE, depth_m, NA))
 }
 
-
 ## Sample Collection Equipment Name
+generate_collectionequipment <- function(dataset_i) {
+  name_i <- as.character(deparse(substitute(dataset_i)))
+}
+
+# Generate the activity information and sample collection information
+generate_activityinfo(grab_samples) %>% View()
+generate_activityinfo(ysi_samples) %>% View()
+generate_activityinfo(secchi_samples) %>% View()
