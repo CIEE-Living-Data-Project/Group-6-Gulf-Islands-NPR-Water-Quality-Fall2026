@@ -371,9 +371,9 @@ join_full_dataset_2 <- join_full_dataset %>%
                                                      .default = "NA")) #default to NA if not a lab measurement
 
 # 2015 lab reports did not have N and P method IDs. However, since there is consistency in laboratory, analytes, detection limits, and documented methods in subsequent years, we will infer that the same methods were used and include the same method IDs for N and P results. 
-join_full_dataset_2 <- join_full_dataset_2 %>%
-  dplyr::mutate(ResultAnalyticalMethodID = case_when(CharacteristicName == "Total Nitrogen, mixed forms" & str_detect(`Date (YYYY-MM-DD)`, "2015") ~ "V0270D",
-                                                     CharacteristicName == "Total Phosphorus, mixed forms" & str_detect(`Date (YYYY-MM-DD)`, "2015") ~ "V0271W",                                                                 
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(ResultAnalyticalMethodID = case_when(CharacteristicName == "Total Nitrogen, mixed forms" & stringr::str_detect(`Date (YYYY-MM-DD)`, "2015") ~ "V0270D",
+                                                     CharacteristicName == "Total Phosphorus, mixed forms" & stringr::str_detect(`Date (YYYY-MM-DD)`, "2015") ~ "V0271W",                                                                 
                                                      .default = ResultAnalyticalMethodID)) #default to what was previously in ResultAnalyticalMethodID column
                 
 
