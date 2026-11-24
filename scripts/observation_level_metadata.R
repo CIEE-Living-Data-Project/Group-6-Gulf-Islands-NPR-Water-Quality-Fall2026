@@ -77,7 +77,7 @@ generate_monitoringlocation <- function(i_dataset, i_name) {
 generate_monitoringlocation(grab_samples, "grab_samples")
 generate_monitoringlocation(secchi_samples, "secchi_samples")
 generate_monitoringlocation(ysi_samples, "ysi_samples")
-# import dataset and double check it imported properly -------------------------------------------------------------------------------------------------------------------------#
+#-------------------------------------------------------------------------------------------------------------------------#
 #Now read in cleaned dataset csv file
 #Ran into a bunch of problems with R assuming that the secchi data was supposed to be T/F
 #This code makes sure that is creates all columns as characters so as to keep all values
@@ -89,7 +89,7 @@ full_dataset <- readr::read_csv(
 #Was having the most issues with secchi data so check it ran properly here
 secchi_check <- full_dataset %>%
   filter(grepl("SEC33", Observation_ID))
-# -------------------------------------------------------------------------------------------------------------------------#
+#-------------------------------------------------------------------------------------------------------------------------#
 #These are the 'Characteristic' columns that need to be pivoted
 columns2pivot <- c("Temperature (°C)", "DO (mg/L)", "SpCond (µS/cm)", "Average Secchi depth (m)", "Total N (mg/L)", "Total P (mg/L)")
 
@@ -320,7 +320,6 @@ join_full_dataset <- join_full_dataset %>%
                                                                               ifelse(is.na(ResultValue) & `Date (YYYY-MM-DD)` == "2015-06-15", "Not Reported", 
                                                                                      #All the rest should not have anything for ResultDetectionCondition
                                                                                      NA))))))))
-
 #Now check it worked
 is_na <- join_full_dataset %>%
   filter(is.na(ResultValue)) 
@@ -345,10 +344,10 @@ join_full_dataset <- join_full_dataset %>%
          ResultDetectionQuantitationLimitType = ifelse(below_limit == TRUE, "Method Detection Level", NA)) %>%
   mutate(ResultDetectionCondition = ifelse(below_limit %in% TRUE, "Below Detection/Quantification Limit", ResultDetectionCondition)
   ) %>% select(-c(below_limit))
-  
+
+
 #------------------------------------------------------------------------------------------------------------------------#
 #Now just need to rename comments to be ResultComment
 join_full_dataset <- join_full_dataset %>%
   rename(ResultComment = Comments)
 #------------------------------------------------------------------------------------------------------------------------#
-
