@@ -80,7 +80,8 @@ generate_monitoringlocation(secchi_samples, "secchi_samples")
 # Fields K to V -----
 
 generate_activityinfo <- function(dataset_i) {
-  name_i <- as.character(deparse(substitute(dataset_i)))
+  name_i <- deparse(substitute(dataset_i))
+  dataset_i %>%
   # Activity Type
   ## Field Msr/Obs-Integrated Vertical Profile: "A discrete measurement collected in the field that represents an integrated portion or segment of a vertical track within the study area."
   mutate(ActivityType = ifelse(str_detect(name_i, "ysi") == TRUE, "Field Msr/Obs-Integrated Vertical Profile", 
@@ -100,15 +101,24 @@ generate_activityinfo <- function(dataset_i) {
   mutate(ActivityStartTimeZone = ifelse(!is.na(ActivityStartTime), "-07:00", NA)) %>%
   # Activity Depth Height Measure  
     ## SOMETHING WEIRD IS HAPPENING HERE WHERE IT"S CONVERTING ALL THE DEPTHS TO 1
-  mutate(ActivityDepthHeightMeasure = ifelse(str_detect(name_i, "ysi") == TRUE, depth_m, NA))
+  mutate(ActivityDepthHeightMeasure = ifelse(str_detect(name_i, "ysi") == TRUE, depth_m, "NA"))
 }
 
 ## Sample Collection Equipment Name
-generate_collectionequipment <- function(dataset_i) {
+generate_equipment <- function(dataset_i) {
   name_i <- as.character(deparse(substitute(dataset_i)))
+  dataset_i %>%
+    mutate(SampleCollectionEquipmentName = ifelse(str_detect(name_i, "secchi") == TRUE, "Secchi Disk",
+                                                  ifelse(str_detect(name_i, "ysi") == TRUE, "Probe/Sensor",
+                                                         ifelse(str_detect(name_i, "grab") == TRUE, "Water Bottle", NA))))
 }
 
 # Generate the activity information and sample collection information
-generate_activityinfo(grab_samples) %>% View()
-generate_activityinfo(ysi_samples) %>% View()
-generate_activityinfo(secchi_samples) %>% View()
+generate_activityinfo(grab_samples) 
+generate_activityinfo(ysi_samples)
+generate_activityinfo(secchi_samples)
+
+# Generate sample collection equipment name
+generate_equipment(grab_samples)
+generate_equipment(ysi_samples)
+generate_equipment(secchi_samples) 
