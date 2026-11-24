@@ -365,7 +365,7 @@ join_full_dataset <- join_full_dataset %>%
 ## Result Analytical Method ID
 # We will need to pull the N method ID or P method ID depending on the lab analysis in question for a given row/observation
 # If CharacteristicName is "Total Phosphorus, mixed forms" or "Total Nitrogen, mixed forms", take the P_method_ID or N_method_ID respectively, and populate the ResultAnalyticalMethodID column. 
-join_full_dataset_2 <- join_full_dataset %>%
+join_full_dataset <- join_full_dataset %>%
   dplyr::mutate(ResultAnalyticalMethodID = case_when(CharacteristicName == "Total Nitrogen, mixed forms" ~ `N Method ID`,
                                                      CharacteristicName == "Total Phosphorus, mixed forms" ~ `P Method ID`,
                                                      .default = "NA")) #default to NA if not a lab measurement
@@ -380,7 +380,7 @@ join_full_dataset <- join_full_dataset %>%
 
 ## Result Analytical Method Context 
 # Let's create the ResultAnalyticalMethodContext column from the DataStream template and set it to ENV/CANADA for the PYLET lab results and to PROPRIETARY for the ALS Environmental lab results. Again, we are inferring that 2015 lab analyses done by PYLET used the same codes
-join_full_dataset_2 <- join_full_dataset_2 %>%
+join_full_dataset <- join_full_dataset %>%
   dplyr::mutate(ResultAnalyticalMethodContext = case_when(Lab == "Pacific and Yukon Laboratory for Environmental Testing (Environment Canada)" ~ "ENV/CANADA",
                                                           Lab == "ALS Environmental" ~ "PROPRIETARY",
                                                           .default = "NA")) #default to NA if not a lab measurement
@@ -397,12 +397,12 @@ join_full_dataset <- join_full_dataset %>%
 
 
 ## Analysis Start Date
-join_full_dataset_2 <- join_full_dataset_2 %>%
+join_full_dataset <- join_full_dataset %>%
   dplyr::mutate(AnalysisStartDate = `Date Received (YYYY-MM-DD)`)
 
 
 ## Laboratory Name
-join_full_dataset_2 <- join_full_dataset_2 %>%
+join_full_dataset <- join_full_dataset %>%
   dplyr::mutate(LaboratoryName = Lab)
 
 
