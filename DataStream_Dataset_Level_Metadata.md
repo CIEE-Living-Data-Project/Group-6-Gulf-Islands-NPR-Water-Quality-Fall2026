@@ -120,12 +120,16 @@ Describe any data cleaning, processing and/or QA/QC that was done to the data.
 
 Example: A threshold value of relative percent difference between replicate or split samples was applied to the dataset, and parameters with unacceptably high difference were removed/flagged.
 
-Data was originally separated into 3 sheets being grab samples, YSI data, and Secchi depth data. Each sheet was then individually cleaned.
-Station names and dates were made to be consistent across datasets. Missing values were standardized to be NA. Any comments within data columns were separated into a comments column. 
-Original comments were also standardized and cleaned to ensure consistent formatting across datasets. 
+Original data provided by Parks Canada were cleaned, standardized, and integrated using R scripts designed for reproducibility. 
+Data was originally separated into three .csv worksheets containing grab sample records, vertical water quality profiles, and Secchi depth measurements. 
+Each sheet was then individually cleaned.
+Date formats, station names, and missing value representations were standardized across all datasets. 
+Comments embedded within measurement fields were extracted and consolidated with existing comments into standardized comment fields. 
 Grab samples were cross referenced with lab reports to ensure matching values and dates.
 An observation ID was also added to all observations to ensure that each unique observation can be identified. 
-Finally, all 3 datasets were combined into one large dataset. 
+All three datasets were combined into one large dataset and the data was standardized according to DataStream's upload format. 
+This involved adding associated metadata to each data entry including measurement units, location information, and characteristic metadata according to DataStream's controlled vocabulary.  
+The original data, reproducible data processing scripts, and accompanying documentation are available on Zenodo (DOI: [placeholder]).
 
 ### Other Data Sources
 
