@@ -340,14 +340,86 @@ join_full_dataset <- join_full_dataset %>%
 #Next, depending on if the result value is below the detection limit, all the other columns will generate
 join_full_dataset <- join_full_dataset %>%
   mutate(below_limit = ifelse(ResultValue < ResultDetectionQuantitationLimitMeasure, TRUE, FALSE)) %>%
-  mutate(ResultDetectionQuantitationLimitUnit = ifelse(below_limit == TRUE, "mg/L", NA),
-         ResultDetectionQuantitationLimitType = ifelse(below_limit == TRUE, "Method Detection Level", NA)) %>%
-  mutate(ResultDetectionCondition = ifelse(below_limit %in% TRUE, "Below Detection/Quantification Limit", ResultDetectionCondition)
-  ) %>% select(-c(below_limit))
-
-
+  mutate(
+    ResultDetectionCondition = ifelse(below_limit == TRUE, "Below Detection/Quantification Limit", NA),
+    ResultDetectionQuantitationLimitUnit = ifelse(below_limit == TRUE, "mg/L", NA),
+    ResultDetectionQuantitationLimitType = ifelse(below_limit == TRUE, "Method Detection Level", NA)
+  ) %>%
+  select(-c(below_limit))
 #------------------------------------------------------------------------------------------------------------------------#
 #Now just need to rename comments to be ResultComment
 join_full_dataset <- join_full_dataset %>%
   rename(ResultComment = Comments)
 #------------------------------------------------------------------------------------------------------------------------#
+
+
+# Preparing lab-related fields for lab metadata (from cleaned and joined data) -----------------------------------------
+
+## Result Analytical Method ID --------------------------------------------------
+# We will need to pull the N method ID or P method ID depending on the lab analysis in question for a given row/observation
+# If CharacteristicName is "Total Phosphorus, mixed forms" or "Total Nitrogen, mixed forms", take the P_method_ID or N_method_ID respectively, and populate the ResultAnalyticalMethodID column. 
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(ResultAnalyticalMethodID = case_when(CharacteristicName == "Total Nitrogen, mixed forms" ~ `N Method ID`,
+                                                     CharacteristicName == "Total Phosphorus, mixed forms" ~ `P Method ID`,
+                                                     .default = "NA")) #default to NA if not a lab measurement
+
+# 2015 lab reports did not have N and P method IDs. However, since there is consistency in laboratory, analytes, detection limits, and documented methods in subsequent years, we will infer that the same methods were used and include the same method IDs for N and P results. 
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(ResultAnalyticalMethodID = case_when(CharacteristicName == "Total Nitrogen, mixed forms" & stringr::str_detect(`Date (YYYY-MM-DD)`, "2015") ~ "V0270D",
+                                                     CharacteristicName == "Total Phosphorus, mixed forms" & stringr::str_detect(`Date (YYYY-MM-DD)`, "2015") ~ "V0271W",                                                                 
+                                                     .default = ResultAnalyticalMethodID)) #default to what was previously in ResultAnalyticalMethodID column
+                
+# For the samples that were not analyzed (i.e. no phosphorus sample for Roe C Top from 2018-12-12), we will add the ResultAnalyticalMethodID for the appropriate analyte
+# If ResultValue is NA, for the CharacteristicName "Total Phosphorus, mixed forms" with a`Date (YYYY-MM-DD)` of "2018-12-10", then we will replace the NA from ResultAnalyticalMethodID with "V0271W"
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(ResultAnalyticalMethodID = case_when(is.na(ResultValue) & CharacteristicName == "Total Phosphorus, mixed forms" & stringr::str_detect(`Date (YYYY-MM-DD)`, "2018-12-10") ~ "V0271W",
+                .default = ResultAnalyticalMethodID))
+
+
+## Result Analytical Method Context --------------------------------------------
+# Let's create the ResultAnalyticalMethodContext column from the DataStream template and set it to ENV/CANADA for the PYLET lab results and to PROPRIETARY for the ALS Environmental lab results. Again, we are inferring that 2015 lab analyses done by PYLET used the same codes
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(ResultAnalyticalMethodContext = case_when(Lab == "Pacific and Yukon Laboratory for Environmental Testing (Environment Canada)" ~ "ENV/CANADA",
+                                                          Lab == "ALS Environmental" ~ "PROPRIETARY",
+                                                          .default = "NA")) #default to NA if not a lab measurement
+
+
+## Result Analytical Method Name -----------------------------------------------
+# Now, let's add the result analytical method name
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(ResultAnalyticalMethodName = case_when(Lab == "Pacific and Yukon Laboratory for Environmental Testing (Environment Canada)" & CharacteristicName == "Total Nitrogen, mixed forms" ~ "Modified from Std. Methods 4500-N A, B & C and QuikChem Method 10-107-04-4-A (nitrogen)",
+                                                       Lab == "Pacific and Yukon Laboratory for Environmental Testing (Environment Canada)" & CharacteristicName == "Total Phosphorus, mixed forms" ~ "Mod. from Std. Methods 4500-P (PHOSPHORUS) B, F (autoAscorbicAcidReduc), & H (FlowInjectAnalysis)",
+                                                       Lab == "ALS Environmental" & CharacteristicName == "Total Nitrogen, mixed forms" ~ "Total Nitrogen by Colourimetry",
+                                                       Lab == "ALS Environmental" & CharacteristicName == "Total Phosphorus, mixed forms" ~ "Total Phosphorus by Colourimetry (0.002 mg/L)",
+                                                       .default = "NA"))
+
+
+## Analysis Start Date ---------------------------------------------------------
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(AnalysisStartDate = `Date Received (YYYY-MM-DD)`)
+
+# In the 2025 lab report from ALS, the date received (aka date prepped) is the not the date the analysis started. Therefore, let's change the AnalysisStartDate to reflect the real analysis start date. 
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(AnalysisStartDate = dplyr::case_when(AnalysisStartDate == "2025-12-03" ~ "2025-12-04",
+                .default = AnalysisStartDate))
+
+## Laboratory Name -------------------------------------------------------------
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(LaboratoryName = Lab)
+
+
+## Laboratory Sample ID --------------------------------------------------------
+# add N_lab_ID and P_lab_ID
+# If characteristic name is "Total Nitrogen, mixed forms" or "Total Phosphorus, mixed forms", take the N_lab_ID or P_lab_ID, and populate the LaboratorySampleID column
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(LaboratorySampleID = case_when(CharacteristicName == "Total Nitrogen, mixed forms" ~ `N Lab ID`,
+                                                         CharacteristicName == "Total Phosphorus, mixed forms" ~ `P Lab ID`,
+                                                         .default = "NA")) #default to NA if not a lab measurement))
+
+
+
+
+
+
+
+
