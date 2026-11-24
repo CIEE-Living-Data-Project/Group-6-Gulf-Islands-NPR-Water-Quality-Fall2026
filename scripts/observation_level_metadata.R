@@ -360,9 +360,9 @@ join_full_dataset <- join_full_dataset %>%
 #------------------------------------------------------------------------------------------------------------------------#
 
 
-### Preparing lab-related fields for lab metadata (from joined and cleaned data) ----------------------
+# Preparing lab-related fields for lab metadata (from cleaned and joined data) -----------------------------------------
 
-## Result Analytical Method ID
+## Result Analytical Method ID --------------------------------------------------
 # We will need to pull the N method ID or P method ID depending on the lab analysis in question for a given row/observation
 # If CharacteristicName is "Total Phosphorus, mixed forms" or "Total Nitrogen, mixed forms", take the P_method_ID or N_method_ID respectively, and populate the ResultAnalyticalMethodID column. 
 join_full_dataset <- join_full_dataset %>%
@@ -378,7 +378,7 @@ join_full_dataset <- join_full_dataset %>%
                 
 
 
-## Result Analytical Method Context 
+## Result Analytical Method Context --------------------------------------------
 # Let's create the ResultAnalyticalMethodContext column from the DataStream template and set it to ENV/CANADA for the PYLET lab results and to PROPRIETARY for the ALS Environmental lab results. Again, we are inferring that 2015 lab analyses done by PYLET used the same codes
 join_full_dataset <- join_full_dataset %>%
   dplyr::mutate(ResultAnalyticalMethodContext = case_when(Lab == "Pacific and Yukon Laboratory for Environmental Testing (Environment Canada)" ~ "ENV/CANADA",
@@ -386,7 +386,7 @@ join_full_dataset <- join_full_dataset %>%
                                                           .default = "NA")) #default to NA if not a lab measurement
 
 
-## Result Analytical Method Name
+## Result Analytical Method Name -----------------------------------------------
 # Now, let's add the result analytical method name
 join_full_dataset <- join_full_dataset %>%
   dplyr::mutate(ResultAnalyticalMethodName = case_when(Lab == "Pacific and Yukon Laboratory for Environmental Testing (Environment Canada)" & CharacteristicName == "Total Nitrogen, mixed forms" ~ "Modified from Std. Methods 4500-N A, B & C and QuikChem Method 10-107-04-4-A (nitrogen)",
@@ -396,17 +396,17 @@ join_full_dataset <- join_full_dataset %>%
                                                        .default = "NA"))
 
 
-## Analysis Start Date
+## Analysis Start Date ---------------------------------------------------------
 join_full_dataset <- join_full_dataset %>%
   dplyr::mutate(AnalysisStartDate = `Date Received (YYYY-MM-DD)`)
 
 
-## Laboratory Name
+## Laboratory Name -------------------------------------------------------------
 join_full_dataset <- join_full_dataset %>%
   dplyr::mutate(LaboratoryName = Lab)
 
 
-## Laboratory Sample ID
+## Laboratory Sample ID --------------------------------------------------------
 # add N_lab_ID and P_lab_ID
 # If characteristic name is "Total Nitrogen, mixed forms" or "Total Phosphorus, mixed forms", take the N_lab_ID or P_lab_ID, and populate the LaboratorySampleID column
 join_full_dataset <- join_full_dataset %>%
