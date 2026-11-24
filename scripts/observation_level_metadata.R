@@ -1,7 +1,6 @@
-# Observation-level metadata
-# Written by: Haley Clifford, Jada Ripley, Jessica Smith
-# November 12, 2026
-
+#observation level metadata
+#Written by: Haley Clifford
+#November 12, 2026
 #Required packages 
 library(renv)
 library(assertr)
@@ -331,6 +330,8 @@ join_full_dataset <- join_full_dataset %>%
 
 #------------------------------------------------------------------------------------------------------------------------#
 #The last step is to see if any P or N values are below detection limit
+join_full_dataset$`P method detection limit (mg/L)` <- gsub("5e-04", "0.0005", join_full_dataset$`P method detection limit (mg/L)`)
+
 #First we need to move the detection limit into the proper datastream column, depending on if we're looking at P or N
 join_full_dataset <- join_full_dataset %>% 
   mutate(ResultDetectionQuantitationLimitMeasure = ifelse(CharacteristicName == "Total Nitrogen, mixed forms", `N method detection limit (mg/L)`, 
@@ -339,62 +340,59 @@ join_full_dataset <- join_full_dataset %>%
 #Next, depending on if the result value is below the detection limit, all the other columns will generate
 join_full_dataset <- join_full_dataset %>%
   mutate(below_limit = ifelse(ResultValue < ResultDetectionQuantitationLimitMeasure, TRUE, FALSE)) %>%
-  mutate(
-    ResultDetectionCondition = ifelse(below_limit == TRUE, "Below Detection/Quantification Limit", NA),
-    ResultDetectionQuantitationLimitUnit = ifelse(below_limit == TRUE, "mg/L", NA),
-    ResultDetectionQuantitationLimitType = ifelse(below_limit == TRUE, "Method Detection Level", NA)
-  ) %>%
-  select(-c(below_limit))
+  mutate(ResultDetectionQuantitationLimitUnit = ifelse(below_limit == TRUE, "mg/L", NA),
+         ResultDetectionQuantitationLimitType = ifelse(below_limit == TRUE, "Method Detection Level", NA)) %>%
+  mutate(ResultDetectionCondition = ifelse(below_limit %in% TRUE, "Below Detection/Quantification Limit", ResultDetectionCondition)
+  ) %>% select(-c(below_limit))
+
+
 #------------------------------------------------------------------------------------------------------------------------#
-#Now just need to rename comments to be ResultComment
+# Adding missing fields to the dataset
 join_full_dataset <- join_full_dataset %>%
-  rename(ResultComment = Comments)
-#------------------------------------------------------------------------------------------------------------------------#
+  
+# Filling out the Result Comments 
+  rename(ResultComment = Comments) %>%
 
-# Fields K to V -----
-
-# Activity Information
-generate_activityinfo <- function(dataset_i) {
-  name_i <- deparse(substitute(dataset_i))
-  dataset_i %>%
+# Filling out Activity Information   
   # Activity Type
+  ## Setting the type for YSI "YSI" samples
   ## Field Msr/Obs-Integrated Vertical Profile: "A discrete measurement collected in the field that represents an integrated portion or segment of a vertical track within the study area."
-  mutate(ActivityType = ifelse(str_detect(name_i, "ysi") == TRUE, "Field Msr/Obs-Integrated Vertical Profile", 
+  mutate(ActivityType = ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Field Msr/Obs-Integrated Vertical Profile", 
+                               ## Setting the type for secchi disk "SEC" samples
                                ## Field Msr/Obs: "Discrete measurements collected by observations or using equipment other than portable loggers (e.g. YSI) in the field."
-                               ifelse(str_detect(name_i, "secchi") == TRUE, "Field Msr/Obs", 
+                               ifelse(str_detect(Observation_ID, "SEC") == TRUE, "Field Msr/Obs", 
+                                      ## Setting the type for grab "GRA" samples
                                       ## Sample-Integrated Vertical Profile: "A discrete sample that represents an integrated portion or segment of a vertical track within the study area."
-                                      ifelse(str_detect(name_i, "grab") == TRUE, "Sample-Integrated Vertical Profile", NA)))) %>%
+                                      ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Sample-Integrated Vertical Profile", NA)))) %>%
   # Activity Media Type
   ## The media should be surface water for all the grab_samples, ysi_samples, and secchi_samples dataset
-  mutate(ActivityMediaName = ifelse((str_detect(name_i, "fieldwork") == TRUE), NA, "Surface Water")) %>%
+  mutate(ActivityMediaName = "Surface Water") %>%
   # Activity Start Date
-  mutate(ActivityStartDate = date_ymd) %>%
+  rename(ActivityStartDate = `Date (YYYY-MM-DD)`) %>%
   # Activity Start Time
-  mutate(ActivityStartTime = ifelse(str_detect(name_i, "secchi") == TRUE, time, NA)) %>%
+  rename(ActivityStartTime = Time) %>%
   # Activity Start Time Zone
   ## The time zone should be -07:00 for Gulf Islands National Park
   mutate(ActivityStartTimeZone = ifelse(!is.na(ActivityStartTime), "-07:00", NA)) %>%
+  # Activity End Date
+  mutate(ActivityEndDate = NA) %>%
+  # Activity End Time
+  mutate(ActivityEndTime = NA) %>%
+  # Activity End Time Zone
+  mutate(ActivityEndTimeZone = NA) %>%
   # Activity Depth Height Measure  
-    ## SOMETHING WEIRD IS HAPPENING HERE WHERE IT"S CONVERTING ALL THE DEPTHS TO 1
-  mutate(test_name = str_detect())
-  mutate(ActivityDepthHeightMeasure = ifelse(str_detect(name_i, "ysi") == TRUE, depth_m, "NA"))
-}
+  ## Secchi depth is not included here, and is in its own category
+  rename(ActivityDepthHeightMeasure = `Depth (m)`) %>%
+  # Activity Depth Height Unit
+  mutate(ActivityDepthHeightUnit = "m") %>%
 
-# Sample Collection Equipment Name
-generate_equipment <- function(dataset_i) {
-  name_i <- as.character(deparse(substitute(dataset_i)))
-  dataset_i %>%
-    mutate(SampleCollectionEquipmentName = ifelse(str_detect(name_i, "secchi") == TRUE, "Secchi Disk",
-                                                  ifelse(str_detect(name_i, "ysi") == TRUE, "Probe/Sensor",
-                                                         ifelse(str_detect(name_i, "grab") == TRUE, "Water Bottle", NA))))
-}
+# Filling out Equipment Information 
+    mutate(SampleCollectionEquipmentName = ifelse(str_detect(Observation_ID, "SEC") == TRUE, "Secchi Disk",
+                                                  ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Probe/Sensor",
+                                                         ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Water Bottle", NA))))
 
-# Generate the activity information and sample collection information
-generate_activityinfo(grab_samples) 
-generate_activityinfo(ysi_samples) %>% View()
-generate_activityinfo(secchi_samples)
+#------------------------------------------------------------------------------------------------------------------------#
+# Putting the columns in the order of the DataStream Upload Template
+#join_full_dataset %>%
+#  select(Observation_ID, Site, ActivityType, ActivityMediaName, ActivityStartDate, ActivityStartTime, ActivityStartTimeZone, ActivityEndDate, ActivityEndTime, ActivityEndTimeZone, ActivityDepthHeightMeasure, ActivityDepthHeightUnit, SampleCollectionEquipmentName, CharacteristicName, MethodSpeciation, ResultsSampleFraction)
 
-# Generate sample collection equipment name
-generate_equipment(grab_samples)
-generate_equipment(ysi_samples)
-generate_equipment(secchi_samples) 
