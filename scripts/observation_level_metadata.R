@@ -330,6 +330,8 @@ join_full_dataset <- join_full_dataset %>%
 
 #------------------------------------------------------------------------------------------------------------------------#
 #The last step is to see if any P or N values are below detection limit
+join_full_dataset$`P method detection limit (mg/L)` <- gsub("5e-04", "0.0005", join_full_dataset$`P method detection limit (mg/L)`)
+
 #First we need to move the detection limit into the proper datastream column, depending on if we're looking at P or N
 join_full_dataset <- join_full_dataset %>% 
   mutate(ResultDetectionQuantitationLimitMeasure = ifelse(CharacteristicName == "Total Nitrogen, mixed forms", `N method detection limit (mg/L)`, 
@@ -338,12 +340,12 @@ join_full_dataset <- join_full_dataset %>%
 #Next, depending on if the result value is below the detection limit, all the other columns will generate
 join_full_dataset <- join_full_dataset %>%
   mutate(below_limit = ifelse(ResultValue < ResultDetectionQuantitationLimitMeasure, TRUE, FALSE)) %>%
-  mutate(
-    ResultDetectionCondition = ifelse(below_limit == TRUE, "Below Detection/Quantification Limit", NA),
-    ResultDetectionQuantitationLimitUnit = ifelse(below_limit == TRUE, "mg/L", NA),
-    ResultDetectionQuantitationLimitType = ifelse(below_limit == TRUE, "Method Detection Level", NA)
-  ) %>%
-  select(-c(below_limit))
+  mutate(ResultDetectionQuantitationLimitUnit = ifelse(below_limit == TRUE, "mg/L", NA),
+         ResultDetectionQuantitationLimitType = ifelse(below_limit == TRUE, "Method Detection Level", NA)) %>%
+  mutate(ResultDetectionCondition = ifelse(below_limit %in% TRUE, "Below Detection/Quantification Limit", ResultDetectionCondition)
+  ) %>% select(-c(below_limit))
+
+
 #------------------------------------------------------------------------------------------------------------------------#
 #Now just need to rename comments to be ResultComment
 join_full_dataset <- join_full_dataset %>%
