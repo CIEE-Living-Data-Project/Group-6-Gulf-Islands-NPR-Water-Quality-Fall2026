@@ -359,6 +359,13 @@ messy_fieldwork <- messy_fieldwork %>%
   dplyr::mutate(Present = TRUE) %>%
   tidyr::pivot_wider(names_from = Observers,values_from = Present, values_fill = FALSE) %>%
   dplyr::rename(Observers = Observers_original) #Keep inial row 
+
+messy_fieldwork <- messy_fieldwork %>%
+  dplyr::rename_with(
+    ~ paste0(.x, " (Observer)"),
+    where(is.logical)
+  )
+
 head(messy_fieldwork)
 
 #These abbreviated names would make it hard for someone to understand the table without a readme file
@@ -574,6 +581,30 @@ site_date_comparison %>%
   dplyr::arrange(`Date (YYYY-MM-DD)`)
 #Not sure how to resolve at the moment 
 #resolved grad sample dates might be helpful here 
+
+Grab <- read.csv( here::here('outputs', 'tidy_grab_samples.csv'), check.names = FALSE)
+
+date_comparison <- dplyr::bind_rows(
+  messy_YSI %>%
+    dplyr::transmute(Date = as.Date(`Date (YYYY-MM-DD)`), YSI = TRUE),
+  messy_secchi %>%
+    dplyr::transmute(Date = as.Date(`Date (YYYY-MM-DD)`), Secchi = TRUE),
+  messy_fieldwork %>%
+    dplyr::transmute(Date = as.Date(`Date (YYYY-MM-DD)`), Fieldwork = TRUE),
+  grab %>%
+    dplyr::transmute(Date = as.Date(`Date Sampled (YYYY-MM-DD)`), Grab = TRUE)
+) %>%
+  dplyr::group_by(Date) %>%
+  dplyr::summarise(
+    dplyr::across(everything(), ~ any(.x, na.rm = TRUE)),
+    .groups = "drop"
+  )
+
+# Show dates missing from at least one dataset
+date_comparison %>%
+  dplyr::filter(!YSI | !Secchi | !Fieldwork | !Grab) %>%
+  dplyr::arrange(Date)
+
 
 #Export all files 
 
