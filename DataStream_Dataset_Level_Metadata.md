@@ -98,7 +98,7 @@ Additional 50 mL (for total phosphorus, P) and 250 mL (for total nitrogen, N) gr
 
 Secchi disc readings were taken on the shaded side of the boat using a Secchi disc attached to a calibrated cord. The depth at which the disc disappeared from view was recorded, followed by the depth at which the disc became visible again as it was slowly raised toward the surface. The mean of these two measurements was used to determine Secchi depth.
 
-Different types of data collection (i.e. YSI, Secchi, and grab samples) occasionally occurred on different days if, for example, the lake was deemed to be stratified after collecting the YSI temperature data. 
+Different types of data collection (i.e. YSI, Secchi, and grab samples) occasionally occurred on different days if, for example, the lake was deemed to be stratified after collecting the YSI temperature data. In January 2024, only one station per lake was sampled.
 
 *[We should add a brief statement describing whether sampling frequency or locations changed among years, and how measurements were not necessarily collected during the same sampling event (e.g., grab samples were not always collected with other sampling).]*
 
