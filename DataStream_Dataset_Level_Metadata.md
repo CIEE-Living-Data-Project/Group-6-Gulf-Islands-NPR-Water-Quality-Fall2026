@@ -110,7 +110,6 @@ In 2025, grab samples were analyzed for total N and total P by ALS Environmental
 
 *[If available, add details on sample preservation, storage conditions, and holding times prior to analysis, particularly where these differed between laboratories or sampling years. Document sample-specific deviations, such as exceeded holding times, in the observation-level metadata.]*
 
-
 ### Data Processing
 
 Describe any data cleaning, processing and/or QA/QC that was done to the data.
