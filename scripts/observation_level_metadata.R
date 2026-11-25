@@ -1,5 +1,5 @@
-#observation level metadata
-#Written by: Haley Clifford
+#observation level metadata ----
+#Written by: Haley Clifford, Jessica Smith
 #November 12, 2026
 #Required packages 
 library(renv)
@@ -9,17 +9,15 @@ library(tidyverse)
 library(here)
 library(readxl)
 library(lubridate)
+library(readr)
 
 
 #Use this to restore the renv lockfile
 renv::restore() 
 
-library(readr)
 
 #renv::snapshot()
 
-#Use this to restore the renv lockfile
-renv::restore() 
 #-------------------------------------------------------------------------------------------------------------------------#
 #Read in messy excel file
 grab_samples <-read_excel(
@@ -340,7 +338,7 @@ join_full_dataset <- join_full_dataset %>%
 is_na <- join_full_dataset %>%
   filter(is.na(ResultValue)) 
 #______________________________________________________________________________________________________
-#------------------------------------------------------------------------------------------------------------------------#
+# Fix ResultUnit if Missing ResultValue ------------------------------------------------------------------------------------------------------------------------#
 #ResultUnit is only needed if ResultValue is populated - so remove all if ResultValue is NA
 join_full_dataset <- join_full_dataset %>%
   mutate(ResultUnit = ifelse(is.na(ResultValue), NA, ResultUnit))
@@ -369,18 +367,6 @@ join_full_dataset <- join_full_dataset %>%
 join_full_dataset <- join_full_dataset %>%
   rename(ResultComment = Comments)
 #______________________________________________________________________________________________________
-  mutate(
-    ResultDetectionCondition = ifelse(below_limit == TRUE, "Below Detection/Quantification Limit", NA),
-    ResultDetectionQuantitationLimitUnit = ifelse(below_limit == TRUE, "mg/L", NA),
-    ResultDetectionQuantitationLimitType = ifelse(below_limit == TRUE, "Method Detection Level", NA)
-  ) %>%
-  select(-c(below_limit))
-#------------------------------------------------------------------------------------------------------------------------#
-#Now just need to rename comments to be ResultComment
-join_full_dataset <- join_full_dataset %>%
-  rename(ResultComment = Comments)
-#------------------------------------------------------------------------------------------------------------------------#
-
 
 # Preparing lab-related fields for lab metadata (from cleaned and joined data) -----------------------------------------
 
