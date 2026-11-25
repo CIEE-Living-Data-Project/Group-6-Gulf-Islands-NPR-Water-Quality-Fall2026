@@ -8,6 +8,12 @@ library(stringdist)
 library(tidyverse)
 library(here)
 library(readxl)
+library(lubridate)
+
+
+#Use this to restore the renv lockfile
+renv::restore() 
+
 library(readr)
 
 #renv::snapshot()

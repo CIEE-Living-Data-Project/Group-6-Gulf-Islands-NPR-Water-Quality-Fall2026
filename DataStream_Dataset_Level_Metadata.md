@@ -5,7 +5,6 @@ Datasets published on DataStream are accompanied by comprehensive metadata (info
 
 When you are ready to upload your dataset .csv file to DataStream, you will also enter the dataset-level metadata in an online form. This document can be used to prepare the information in advance, so you have the details on hand when you fill in the online form.
 
-
 ## Dataset Information
 
 ### Dataset Name: (Required)
@@ -18,13 +17,11 @@ Gulf Islands National Park Water Quality Dataset
 
 The email address that will be publicly associated with this dataset. This should be an email address that people can use to get in contact if they have questions about using or understanding your data.
 
-
 ### Data Upload Organization(s) (Required)
 
 The name of the organization(s) or researcher(s) uploading the data to DataStream. Use the full organization name, followed by the acronym (if applicable). Separate multiple Upload Organizations by semi-colon (;).
 
 Example: Government of Ontario, Ministry of the Environment, Conservation and Parks (MECP); Jane Doe, University of Calgary; Blue Water Lab, University of Waterloo
-
 
 ### Data Collection Organization(s) (Required)
 
@@ -32,15 +29,13 @@ Name of the organization(s) or other parties responsible for collecting the data
 
 Example: Government of Ontario, Ministry of the Environment, Conservation and Parks (MECP); Jane Doe, University of Calgary; Blue Water Lab, University of Waterloo
 
-
 ### Citation
 
 This will be auto-populated by DataStream.
 
 Format:
 
-Data Collection Organization(s). Publication Year. "Dataset Name" (dataset). Version. DataStream. https://doi.org/#####/####-####.
-
+Data Collection Organization(s). Publication Year. "Dataset Name" (dataset). Version. DataStream. [https://doi.org/#####/####-####](https://doi.org/#####/####-####){.uri}.
 
 ### Licence & Attribution (Required)
 
@@ -48,27 +43,25 @@ Choose one of the following options:
 
 - [ ] Attribution License (ODC-By) v1.0
 
-  You are free to share, copy, distribute, use, modify, transform, build upon, and produce works from the data as long as you attribute any public use of the data, or works produced from the data, in the manner specified in the license. For any use or redistribution of the data, or works produced from it, you must make clear to others the license of the data and keep intact any notices on the original data. Full legal text: https://opendatacommons.org/licenses/by/1.0/
+  You are free to share, copy, distribute, use, modify, transform, build upon, and produce works from the data as long as you attribute any public use of the data, or works produced from the data, in the manner specified in the license. For any use or redistribution of the data, or works produced from it, you must make clear to others the license of the data and keep intact any notices on the original data. Full legal text: <https://opendatacommons.org/licenses/by/1.0/>
 
-  Statement to appear on dataset download: “This dataset is made available under the Open Data Commons Attribution License: https://opendatacommons.org/licenses/by/1.0/
+  Statement to appear on dataset download: “This dataset is made available under the Open Data Commons Attribution License: <https://opendatacommons.org/licenses/by/1.0/>
 
 - [ ] Public Domain Dedication and License (PDDL) v1.0
 
-  This licence places the data in the public domain (waiving all rights). The PDDL imposes no restrictions on your use of the PDDL licensed data. You are free to share, copy, distribute, use, modify, transform, build upon, and produce works from the data. Full legal text: https://opendatacommons.org/licenses/pddl/1.0/
+  This licence places the data in the public domain (waiving all rights). The PDDL imposes no restrictions on your use of the PDDL licensed data. You are free to share, copy, distribute, use, modify, transform, build upon, and produce works from the data. Full legal text: <https://opendatacommons.org/licenses/pddl/1.0/>
 
-  Statement to appear on dataset download: “This dataset is made available under the Public Domain Dedication and License v1.0: http://www.opendatacommons.org/licenses/pddl/1.0/
+  Statement to appear on dataset download: “This dataset is made available under the Public Domain Dedication and License v1.0: <http://www.opendatacommons.org/licenses/pddl/1.0/>
 
 - [ ] Government Licence, see Disclaimer
 
   This licence is available to governments (or other entities) that have a pre-existing open data licence. A url to the data licence must be provided in the dataset level metadata. Any data on DataStream will be openly accessible and therefore the organization’s licence cannot restrict access.
 
-
 ### Data Disclaimer
 
 Any additional considerations regarding the use of your data. Note that ODC-By and PDDL licenses include general disclaimers. (For full text see ODC-By Section 5 and PDDL Section 7 via license links). Limit of 3000 characters.
 
-
-### Abstract (Required)
+### Abstract (Required) -- JESS
 
 A concise description of your dataset including the purpose, nature, and scope of your monitoring efforts. Limit of 2000 characters.
 
@@ -87,7 +80,6 @@ Options:
 - [ ] ClimatologyMeteorologyAtmosphere
 - [x] InlandWaters
 - [ ] Oceans
-
 
 ### Data Collection Information
 
@@ -112,7 +104,6 @@ From 2015 through 2024, grab samples were analyzed for total nitrogen (N) and to
 In 2025, grab samples were analyzed for total N and total P by ALS Environmental in Burnaby, British Columbia. Total N was analyzed using digestion followed by colorimetric determination with vanadium chloride reduction using a discrete analyzer (method E366; Chinchilla Scientific Nitrate Method, 2011). Total P was analyzed using heated persulfate digestion followed by colorimetric determination using a discrete analyzer (method E372-U; modified APHA 4500-P E). Analytical accuracy was assessed using quality control samples, and precision was assessed using duplicate samples.
 
 [If available, add details on sample preservation, storage conditions, and holding times prior to analysis, particularly where these differed between laboratories or sampling years. Document sample-specific deviations, such as exceeded holding times, in the observation-level metadata.]
-
 
 ### Data Processing
 
@@ -139,7 +130,6 @@ Suggested format: Creator (Publication Year). Dataset Title. Version. (Dataset).
 
 Example: Water Monitoring Association (2018). Green River Watershed Community-Based Water Monitoring. Version 1. (Dataset). Accessed on Data Platform. DOI
 
-
 ### Is this data already available online?
 
 - [ ] Yes
@@ -147,18 +137,15 @@ Example: Water Monitoring Association (2018). Green River Watershed Community-Ba
 
 If “Yes” and the dataset is being cross-posted, provide the link to the original source of the data.
 
-
 ### Data Source URL
 
 Example: www.datasource.com/path/to/dataset
-
 
 ### Funding Sources
 
 Funders of your monitoring project.
 
 Example: Government Environmental Fund
-
 
 ### Keywords
 
@@ -185,7 +172,6 @@ Options (select one):
 - [ ] As Needed
 - [ ] Not Planned
 - [ ] Unknown
-
 
 ### Monitoring Program Status (Required)
 
