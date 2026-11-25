@@ -77,7 +77,8 @@ generate_monitoringlocation <- function(i_dataset, i_name) {
 generate_monitoringlocation(grab_samples, "grab_samples")
 generate_monitoringlocation(secchi_samples, "secchi_samples")
 generate_monitoringlocation(ysi_samples, "ysi_samples")
-#-------------------------------------------------------------------------------------------------------------------------#
+#______________________________________________________________________________________________________
+# Read in Cleaned Data -------------------------------------------------------------------------------------------------------------------------#
 #Now read in cleaned dataset csv file
 #Ran into a bunch of problems with R assuming that the secchi data was supposed to be T/F
 #This code makes sure that is creates all columns as characters so as to keep all values
@@ -89,7 +90,8 @@ full_dataset <- readr::read_csv(
 #Was having the most issues with secchi data so check it ran properly here
 secchi_check <- full_dataset %>%
   filter(grepl("SEC33", Observation_ID))
-#-------------------------------------------------------------------------------------------------------------------------#
+#______________________________________________________________________________________________________
+# Pivot Data -------------------------------------------------------------------------------------------------------------------------#
 #These are the 'Characteristic' columns that need to be pivoted
 columns2pivot <- c("Temperature (°C)", "DO (mg/L)", "SpCond (µS/cm)", "Average Secchi depth (m)", "Total N (mg/L)", "Total P (mg/L)")
 
@@ -97,7 +99,8 @@ columns2pivot <- c("Temperature (°C)", "DO (mg/L)", "SpCond (µS/cm)", "Average
 long_full_dataset <- pivot_longer(full_dataset, cols = c(`Temperature (°C)`, `DO (mg/L)`, `SpCond (µS/cm)`, `Average Secchi depth (m)`, `Total N (mg/L)`, `Total P (mg/L)`), 
                              names_to = "Characteristic", values_to = "ResultValue")
 
-#-------------------------------------------------------------------------------------------------------------------------#
+#______________________________________________________________________________________________________
+# Check pivot-------------------------------------------------------------------------------------------------------------------------#
 #Use checks to make sure that it pivoted properly
 #Check that the expected rows is equal to actual rows
 expected_rows <- nrow(full_dataset)*length(columns2pivot)
@@ -190,8 +193,9 @@ validation_check <- list(
   )
 )
 #Should return VALID or TRUE for all, if not there may be an error with the pivot
- 
-#-------------------------------------------------------------------------------------------------------------------------#
+
+#______________________________________________________________________________________________________ 
+# Generate CharacteristicName -------------------------------------------------------------------------------------------------------------------------#
 #Now create characteristicname and apply the correct one to each  
 long_full_dataset <- long_full_dataset %>%
   mutate(CharacteristicName = ifelse(grepl("Secchi", Characteristic, ignore.case = TRUE), "Depth, Secchi disk depth", 
@@ -202,7 +206,8 @@ long_full_dataset <- long_full_dataset %>%
                                                                  ifelse(grepl("\\bP\\b|phosphorus", Characteristic, ignore.case = TRUE), "Total Phosphorus, mixed forms",
                                                                         "error")))))))
 
-#------------------------------------------------------------------------------------------------------------------------#
+#______________________________________________________________________________________________________
+# Remove NAs generated from pivot ------------------------------------------------------------------------------------------------------------------------#
 #Because of pivoting, there have been several rows added that do not need to be because they are just NA
 #Example: Secchi depth for YSI samples
 #We need to remove unecessary NAs
@@ -221,7 +226,9 @@ grab_data <- long_full_dataset %>%
 
 #Now rejoin these 3 datasets
 join_full_dataset <- sec_data %>% full_join(ysi_data) %>% full_join(grab_data)
-#------------------------------------------------------------------------------------------------------------------------#
+
+#______________________________________________________________________________________________________
+# Check Join------------------------------------------------------------------------------------------------------------------------#
 #Now have to perform checks again to make sure it worked
 #1st what are the expected rows? 
 #Calculate total rows for each dataset
@@ -278,7 +285,9 @@ validation_check2 <- list(
 )
 
 #IF FALSE or ERROR pops up, there may have been an error joining the datasets
-#------------------------------------------------------------------------------------------------------------------------#
+
+#______________________________________________________________________________________________________
+# Generate ResultUnit and ResultValueType------------------------------------------------------------------------------------------------------------------------#
 #lookup table to attach result unit and resultvaluetype based on characteristicname
 result_lookup <- data.frame(
   CharacteristicName = c("Temperature, water", "Wind direction (direction from, expressed 0-360 deg)", "Wind velocity", "Depth, Secchi disk depth", "Cloud cover", "Dissolved oxygen (DO)", "Specific conductance", "Total Phosphorus, mixed forms", "Total Nitrogen, mixed forms"), 
@@ -295,7 +304,8 @@ join_full_dataset <- join_full_dataset %>%
 #Use this to see if there were any:
 error_check <- join_full_dataset %>%
   filter(CharacteristicName == "error")
-#------------------------------------------------------------------------------------------------------------------------#
+#______________________________________________________________________________________________________
+# ResultDetectionCondition ------------------------------------------------------------------------------------------------------------------------#
 #Now we need to add ResultDetectionCondition for NA values in ResultValue
 #First look at the NAs
 is_na <- join_full_dataset %>%
@@ -323,12 +333,14 @@ join_full_dataset <- join_full_dataset %>%
 #Now check it worked
 is_na <- join_full_dataset %>%
   filter(is.na(ResultValue)) 
+#______________________________________________________________________________________________________
 #------------------------------------------------------------------------------------------------------------------------#
 #ResultUnit is only needed if ResultValue is populated - so remove all if ResultValue is NA
 join_full_dataset <- join_full_dataset %>%
   mutate(ResultUnit = ifelse(is.na(ResultValue), NA, ResultUnit))
 
-#------------------------------------------------------------------------------------------------------------------------#
+#______________________________________________________________________________________________________
+# Any P/N Below Detection? ------------------------------------------------------------------------------------------------------------------------#
 #The last step is to see if any P or N values are below detection limit
 join_full_dataset$`P method detection limit (mg/L)` <- gsub("5e-04", "0.0005", join_full_dataset$`P method detection limit (mg/L)`)
 
@@ -340,6 +352,17 @@ join_full_dataset <- join_full_dataset %>%
 #Next, depending on if the result value is below the detection limit, all the other columns will generate
 join_full_dataset <- join_full_dataset %>%
   mutate(below_limit = ifelse(ResultValue < ResultDetectionQuantitationLimitMeasure, TRUE, FALSE)) %>%
+  mutate(ResultDetectionQuantitationLimitUnit = ifelse(below_limit == TRUE, "mg/L", NA),
+         ResultDetectionQuantitationLimitType = ifelse(below_limit == TRUE, "Method Detection Level", NA)) %>%
+  mutate(ResultDetectionCondition = ifelse(below_limit %in% TRUE, "Below Detection/Quantification Limit", ResultDetectionCondition)
+  ) %>% select(-c(below_limit))
+
+#______________________________________________________________________________________________________
+# Change Comments to be ResultComment ------------------------------------------------------------------------------------------------------------------------#
+#Now just need to rename comments to be ResultComment
+join_full_dataset <- join_full_dataset %>%
+  rename(ResultComment = Comments)
+#______________________________________________________________________________________________________
   mutate(
     ResultDetectionCondition = ifelse(below_limit == TRUE, "Below Detection/Quantification Limit", NA),
     ResultDetectionQuantitationLimitUnit = ifelse(below_limit == TRUE, "mg/L", NA),
