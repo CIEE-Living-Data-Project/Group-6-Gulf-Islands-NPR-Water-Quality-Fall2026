@@ -373,33 +373,40 @@ join_full_dataset <- join_full_dataset %>%
   ) %>% select(-c(below_limit))
 
 #______________________________________________________________________________________________________
+# Adding Dataset Information -------------------------------------------------------------------------------------------------------------------------#
+
+join_full_dataset <- join_full_dataset %>%
+    #Dataset name is the same for all rows
+    mutate(DatasetName = "Gulf Islands National Park Water Quality Dataset")
+
+#______________________________________________________________________________________________________
 # Adding Location Information -------------------------------------------------------------------------------------------------------------------------#
 
 # Reading in the csv with the location information for each lake
-locations <- read_csv(here("data/spatial-data/Locations.csv"))
+locations <- readr::read_csv(here("data/spatial-data/Locations.csv"))
 
 # Incorporating the locations table values into the full dataset
 join_full_dataset <- join_full_dataset %>%
-  rename(MonitoringLocationName = Site) %>%
+  dplyr::rename(MonitoringLocationName = Site) %>%
   # Before joining, checking that there is a site listed for all rows so that no error occurs
-  assert(not_na, MonitoringLocationName) %>%
+  assertr::assert(not_na, MonitoringLocationName) %>%
   # Renaming site to monitoring location
-  left_join((locations %>%
+  dplyr::left_join((locations %>%
                # Tidying field names and fixing typos
-               rename(MonitoringLocationName = `MonitoringLocationName (Site)`) %>%
-               rename(MonitoringLocationType = Montitoring)), 
+               dplyr::rename(MonitoringLocationName = `MonitoringLocationName (Site)`) %>%
+               dplyr::rename(MonitoringLocationType = Montitoring)), 
             by = "MonitoringLocationName") %>%
   # Making sure that no rows were accidentally dropped after the join
-  verify(nrow(.) == sum(sec_rows, ysi_rows, grab_rows)) %>%
+  assertr::verify(nrow(.) == sum(sec_rows, ysi_rows, grab_rows)) %>%
   # Adding the accuracy information columns
-  mutate(MonitoringLocationHorizontalAccuracyMeasure = NA) %>%
-  mutate(MonitoringLocationHorizontalAccuracyUnit = NA)
+  dplyr::mutate(MonitoringLocationHorizontalAccuracyMeasure = NA) %>%
+  dplyr::mutate(MonitoringLocationHorizontalAccuracyUnit = NA)
   
 #______________________________________________________________________________________________________
 # Change Comments to be ResultComment ------------------------------------------------------------------------------------------------------------------------#
 # Now just need to rename comments to be ResultComment
 join_full_dataset <- join_full_dataset %>%
-  rename(ResultComment = Comments)
+  dplyr::rename(ResultComment = Comments)
 
 #______________________________________________________________________________________________________
 # Adding Activity and Equipment Info -------------------------------------------------------------------------------------------------------------------------#
@@ -407,13 +414,13 @@ join_full_dataset <- join_full_dataset %>%
 join_full_dataset <- join_full_dataset %>%
   # Activity Type
   ## Field Msr/Obs-Integrated Vertical Profile: "A discrete measurement collected in the field that represents an integrated portion or segment of a vertical track within the study area."
-  mutate(ActivityType = ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Field Msr/Obs-Integrated Vertical Profile", 
+  dplyr::mutate(ActivityType = ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Field Msr/Obs-Integrated Vertical Profile", 
                                ## Field Msr/Obs: "Discrete measurements collected by observations or using equipment other than portable loggers (e.g. YSI) in the field."
-                               ifelse(str_detect(Observation_ID, "SEC") == TRUE, "Field Msr/Obs", 
+                                  ifelse(str_detect(Observation_ID, "SEC") == TRUE, "Field Msr/Obs", 
                                       ## Sample-Integrated Vertical Profile: "A discrete sample that represents an integrated portion or segment of a vertical track within the study area."
                                       ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Sample-Integrated Vertical Profile", NA)))) %>%
   # All the values for Activity Type should have parsed, so making sure there are no NAs
-  assert(not_na, ActivityType) %>%
+  assertr::assert(not_na, ActivityType) %>%
   # Activity Media Type
   ## The media should be surface water for all the grab_samples, ysi_samples, and secchi_samples dataset
   dplyr::mutate(ActivityMediaName = "Surface Water") %>%
@@ -510,7 +517,12 @@ join_full_dataset <- join_full_dataset %>%
 # Checking the number of fields in the data to make sure none are dropped
 col_total <- ncol(join_full_dataset)
 
-# This does not work yet because some of the dataset information is still for the raw data
+# MethodSpeciation, ResultStatusID, SampleFraction are not included for now since it is added in the crosswalks script
 #join_full_dataset %>%
-#  dplyr::select(DatasetName, Observation_ID, MonitoringLocationID, MonitoringLocationName, MonitoringLocationLatitude, MonitoringLocationLongitude, MonitoringLocationHorizontalCoordinateReferenceSystem, MonitoringLocationHorizontalAccuracyMeasure, MonitoringLocationHorizontalAccuracyUnit, MonitoringLocationType, ActivityType, ActivityMediaName, ActivityStartDate, ActivityStartTime, ActivityStartTimeZone, ActivityEndDate, ActivityEndTime, ActivityEndTimeZone, ActivityDepthHeightMeasure, ActivityDepthHeightUnit, SampleCollectionEquipmentName, CharacteristicName, MethodSpeciation, ResultsSampleFraction, ResultValue, ResultUnit, ResultValueType, ResultDetectionCondition, ResultDetectionQuantitationLimitMeasure, ResultDetectionQuantitationLimitUnit, ResultDetectionQuantitationLimitType, ResultStatusID, ResultComment, ResultAnalyticalMethodID, ResultAnalyticalMethodContext, ResultAnalyticalMethodName, AnalysisStartDate, AnalysisStartTime, AnalysisStartTimeZone, LaboratoryName, LaboratorySampleID) %>%
-#  assertr::verify(ncol(.) == col_total)
+  #dplyr::select(DatasetName, Observation_ID, MonitoringLocationID, MonitoringLocationName, MonitoringLocationLatitude, MonitoringLocationLongitude, MonitoringLocationHorizontalCoordinateReferenceSystem, MonitoringLocationHorizontalAccuracyMeasure, MonitoringLocationHorizontalAccuracyUnit, MonitoringLocationType, ActivityType, ActivityMediaName, ActivityStartDate, ActivityStartTime, ActivityStartTimeZone, ActivityEndDate, ActivityEndTime, ActivityEndTimeZone, ActivityDepthHeightMeasure, ActivityDepthHeightUnit, SampleCollectionEquipmentName, CharacteristicName, MethodSpeciation, ResultsSampleFraction, ResultValue, ResultUnit, ResultValueType, ResultDetectionCondition, ResultDetectionQuantitationLimitMeasure, ResultDetectionQuantitationLimitUnit, ResultDetectionQuantitationLimitType, ResultStatusID, ResultComment, ResultAnalyticalMethodID, ResultAnalyticalMethodContext, ResultAnalyticalMethodName, AnalysisStartDate, AnalysisStartTime, AnalysisStartTimeZone, LaboratoryName, LaboratorySampleID) %>%
+  #assertr::verify(ncol(.) == col_total)
+
+#______________________________________________________________________________________________________
+# Saving the output
+
+readr::write_csv(join_full_dataset, "outputs/join_full_dataset.csv", col_names = TRUE)
