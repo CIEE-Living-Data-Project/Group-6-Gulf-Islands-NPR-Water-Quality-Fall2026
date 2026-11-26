@@ -1,0 +1,125 @@
+Date (YYYY-MM-DD),Site,Depth (m),Total N (mg/L),N method detection limit (mg/L),Total P (mg/L),P method detection limit (mg/L),Lab,Comments,Entered by
+2015-06-08,Greenburn Station,1,0.54,0.02,0.0444,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,NA
+2015-06-08,Greenburn Station,6,1.98,0.02,0.41,0.003,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,NA
+2015-06-15,Roe Station,1,0.86,0.02,0.0658,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,NA
+2015-06-15,Roe Station,8,3.85,0.02,0.126,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,NA
+2015-11-30,Greenburn A Top,0.5,0.62,0.02,0.0352,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Pippi Lawn
+2015-11-30,Greenburn A Bottom,6,0.63,0.02,0.0389,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Pippi Lawn
+2015-11-30,Greenburn B Top,0.5,0.62,0.02,0.0345,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Pippi Lawn
+2015-11-30,Greenburn B Bottom,6,0.63,0.02,0.0391,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Pippi Lawn
+2015-11-30,Greenburn C Top,0.5,0.62,0.02,0.037,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Pippi Lawn
+2015-11-30,Greenburn C Bottom,6,0.63,0.02,0.0396,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Pippi Lawn
+2015-12-07,Roe A Top,0.5,1.08,0.02,0.0284,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Pippi Lawn
+2015-12-07,Roe A Bottom,8,1.12,0.02,0.0332,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Pippi Lawn
+2015-12-07,Roe B Top,0.5,1.08,0.02,0.0316,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Pippi Lawn
+2015-12-07,Roe B Bottom,8,1.13,0.02,0.0351,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Pippi Lawn
+2015-12-07,Roe C Top,0.5,1.1,0.02,0.0312,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Pippi Lawn
+2015-12-07,Roe C Bottom,8,1.12,0.02,0.0332,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Pippi Lawn
+2016-11-21,Greenburn A Top,0.5,0.78,0.02,0.06,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Exceeded holding time,Morgan Davies
+2016-11-21,Greenburn A Bottom,6,0.72,0.02,0.0467,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Exceeded holding time,Morgan Davies
+2016-11-23,Greenburn B Top,0.5,0.73,0.02,0.0509,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Nitrogen exceeded holding time,Morgan Davies
+2016-11-23,Greenburn B Bottom,5.75,0.77,0.02,0.0488,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Nitrogen exceeded holding time,Morgan Davies
+2016-11-23,Greenburn C Top,0.5,0.72,0.02,0.0494,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Nitrogen exceeded holding time,Morgan Davies
+2016-11-23,Greenburn C Bottom,6,0.74,0.02,0.0478,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Nitrogen exceeded holding time,Morgan Davies
+2016-11-29,Roe A Top,0.5,0.83,0.02,0.0248,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Nitrogen exceeded holding time,Morgan Davies
+2016-11-29,Roe A Bottom,6.5,0.8,0.02,0.022,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Nitrogen exceeded holding time,Morgan Davies
+2016-11-29,Roe B Top,0.5,0.81,0.02,0.0256,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Nitrogen exceeded holding time,Morgan Davies
+2016-11-29,Roe B Bottom,7.5,3.87,0.02,0.0707,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Exceeded holding time,Morgan Davies
+2016-12-07,Roe C Top,0.5,1.17,0.02,0.0591,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Exceeded holding time,Morgan Davies
+2016-12-07,Roe C Bottom,8,1.18,0.02,0.0365,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Exceeded holding time,Morgan Davies
+2017-11-28,Greenburn A Top,0.5,0.76,0.02,0.032,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Nicole Paleczny
+2017-11-28,Greenburn A Bottom,5,0.76,0.02,0.0453,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Nicole Paleczny
+2017-11-28,Greenburn B Top,0.5,0.75,0.02,0.0416,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Nicole Paleczny
+2017-11-28,Greenburn B Bottom,5,0.79,0.02,0.0329,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Nicole Paleczny
+2017-11-28,Greenburn C Top,0.5,0.76,0.02,0.04,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Nicole Paleczny
+2017-11-28,Greenburn C Bottom,5,0.77,0.02,0.0391,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Nicole Paleczny
+2017-11-29,Roe A Top,0.5,1.04,0.02,0.0339,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Nicole Paleczny
+2017-11-29,Roe A Bottom,8,2.95,0.02,0.0891,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Nicole Paleczny
+2017-11-29,Roe B Top,0.5,0.94,0.02,0.0317,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Nicole Paleczny
+2017-11-29,Roe B Bottom,8,3.13,0.02,0.0906,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Nicole Paleczny
+2017-11-29,Roe C Top,0.5,1,0.02,0.0324,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Nicole Paleczny
+2017-11-29,Roe C Bottom,8,3.19,0.02,0.0906,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Nicole Paleczny
+2018-11-19,Greenburn A Top,0.5,0.99,0.02,0.0515,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2018-11-19,Greenburn A Bottom,5,1.05,0.02,0.0585,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2018-11-19,Greenburn B Top,0.5,0.98,0.02,0.0521,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2018-11-19,Greenburn B Bottom,5,1.05,0.02,0.0552,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2018-11-19,Greenburn C Top,0.5,0.96,0.02,0.0537,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2018-11-19,Greenburn C Bottom,5,1.04,0.02,0.0576,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2018-12-10,Roe A Top,0.5,1.4,0.02,0.0492,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2018-12-10,Roe A Bottom,7.5,1.44,0.02,0.0583,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2018-12-10,Roe B Top,0.5,1.41,0.02,0.0502,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2018-12-10,Roe B Bottom,7.5,1.55,0.02,0.0573,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2018-12-10,Roe C Top,0.5,1.44,0.02,NA,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Roe C Top P bottle broke during packing into cooler for analysis. Average is taken without this value,Morgan Davies
+2018-12-10,Roe C Bottom,7.5,1.38,0.02,0.0533,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2019-12-03,Greenburn A Top,0.5,0.88,0.02,0.0511,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2019-12-03,Greenburn A Bottom,6,1.07,0.02,0.0481,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2019-12-03,Greenburn B Top,0.5,0.89,0.02,0.0464,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2019-12-03,Greenburn B Bottom,5,0.98,0.02,0.0514,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),MD noticed small amount of sediment in G-B-BOTTOM glass sample (for phosphorous) bottle during packaging back in SOC ): Did not remove this value from average as all values are within range of other samples.,Morgan Davies
+2019-12-03,Greenburn C Top,0.5,0.92,0.02,0.0447,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2019-12-03,Greenburn C Bottom,5,0.94,0.02,0.0457,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2019-12-02,Roe A Top,0.5,1.41,0.02,0.0567,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Nitrogen exceeded holding time,Morgan Davies
+2019-12-02,Roe A Bottom,8,1.44,0.02,0.0519,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Nitrogen exceeded holding time,Morgan Davies
+2019-12-02,Roe B Top,0.5,1.4,0.02,0.047,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Nitrogen exceeded holding time,Morgan Davies
+2019-12-02,Roe B Bottom,8,1.44,0.02,0.0502,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Nitrogen exceeded holding time,Morgan Davies
+2019-12-02,Roe C Top,0.5,1.41,0.02,0.0463,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Nitrogen exceeded holding time,Morgan Davies
+2019-12-02,Roe C Bottom,8,1.39,0.02,0.0481,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Nitrogen exceeded holding time,Morgan Davies
+2021-12-14,Greenburn A Top,0.5,1.12,0.02,0.0543,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2021-12-14,Greenburn A Bottom,4,1.16,0.02,0.0571,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2021-12-14,Greenburn B Top,0.5,1.14,0.02,0.0547,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2021-12-14,Greenburn B Bottom,6,1.12,0.02,0.0535,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2021-12-14,Greenburn C Top,0.5,1.11,0.02,0.0542,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2021-12-14,Greenburn C Bottom,6,1.12,0.02,0.053,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2021-12-13,Roe A Top,0.5,1.17,0.02,0.0356,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2021-12-13,Roe A Bottom,5,1.29,0.02,0.0519,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2021-12-13,Roe B Top,0.5,1.31,0.02,0.0368,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),"Plastic (Nitrogen) bottles for RoeB Top and Roe B Bottom were switched during bottle filling on the lake. These results represent the ""un-switched"" true values.",Morgan Davies
+2021-12-13,Roe B Bottom,8,1.16,0.02,0.0347,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),"Plastic (Nitrogen) bottles for RoeB Top and Roe B Bottom were switched during bottle filling on the lake. These results represent the ""un-switched"" true values.",Morgan Davies
+2021-12-13,Roe C Top,0.5,1.18,0.02,0.0345,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2021-12-13,Roe C Bottom,8,1.2,0.02,0.0423,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Morgan Davies
+2022-12-12,Greenburn A Top,0.5,0.82,0.02,0.043,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Kalina Hunter
+2022-12-12,Greenburn A Bottom,6.5,0.8,0.02,0.0374,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Kalina Hunter
+2022-12-12,Greenburn B Top,0.5,0.81,0.02,0.0407,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Kalina Hunter
+2022-12-12,Greenburn B Bottom,6,0.8,0.02,0.036,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Kalina Hunter
+2022-12-12,Greenburn C Top,0.5,0.81,0.02,0.0347,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Kalina Hunter
+2022-12-12,Greenburn C Bottom,6,0.82,0.02,0.0372,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Kalina Hunter
+2022-11-28,Roe A Top,0.5,1.26,0.02,0.0315,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Exceeded holding time,Kalina Hunter
+2022-11-28,Roe A Bottom,8.5,1.93,0.02,0.0371,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Exceeded holding time,Kalina Hunter
+2022-11-28,Roe B Top,0.5,1.37,0.02,0.0259,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Exceeded holding time,Kalina Hunter
+2022-11-28,Roe B Bottom,8.5,2.6,0.02,0.0464,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Exceeded holding time,Kalina Hunter
+2022-11-28,Roe C Top,0.5,1.33,0.02,0.0252,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Exceeded holding time,Kalina Hunter
+2022-11-28,Roe C Bottom,8.5,1.98,0.02,0.0278,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),Exceeded holding time,Kalina Hunter
+2024-01-30,Greenburn A Top,0.5,0.72,0.02,0.0341,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-01-30,Greenburn A Bottom,6.5,1.31,0.02,0.0965,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-01-30,Greenburn B Top,0.5,0.68,0.02,0.0336,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-01-30,Greenburn B Bottom,6,1.2,0.02,0.0818,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-02-01,Greenburn C Top,0.5,0.69,0.02,0.0333,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-02-01,Greenburn C Bottom,6,1.04,0.02,0.0556,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-01-29,Roe A Top,0.5,1.15,0.02,0.0191,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-01-29,Roe A Bottom,5,1.39,0.02,0.0235,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-01-29,Roe B Top,0.5,1.13,0.02,0.0234,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-01-29,Roe B Bottom,8,1.43,0.02,0.028,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-01-29,Roe C Top,0.5,1.18,0.02,0.0204,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-01-29,Roe C Bottom,8,1.51,0.02,0.0483,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-12-03,Greenburn A Top,0.5,0.79,0.02,0.0443,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-12-03,Greenburn A Bottom,6.5,0.75,0.02,0.0379,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-12-03,Greenburn B Top,0.5,0.82,0.02,0.046,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-12-03,Greenburn B Bottom,6,0.79,0.02,0.041,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-12-03,Greenburn C Top,0.5,0.8,0.02,0.0439,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-12-03,Greenburn C Bottom,6,0.78,0.02,0.0424,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-12-02,Roe A Top,0.5,0.81,0.02,0.0192,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-12-02,Roe A Bottom,5,0.95,0.02,0.0249,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-12-02,Roe B Top,0.5,0.8,0.02,0.0154,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-12-02,Roe B Bottom,8,0.97,0.02,0.0207,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-12-02,Roe C Top,0.5,0.81,0.02,0.0174,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2024-12-02,Roe C Bottom,8,0.88,0.02,0.0273,5e-4,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),NA,Jason Eerkes
+2025-12-02,Greenburn A Top,0.5,0.784,0.03,0.044,0.002,ALS Environmental,NA,Zach Hummel
+2025-12-02,Greenburn A Bottom,6.5,0.783,0.03,0.0542,0.002,ALS Environmental,NA,Zach Hummel
+2025-12-02,Greenburn B Top,0.5,0.825,0.03,0.0428,0.002,ALS Environmental,NA,Zach Hummel
+2025-12-02,Greenburn B Bottom,6.5,0.786,0.03,0.0401,0.002,ALS Environmental,NA,Zach Hummel
+2025-12-02,Greenburn C Top,0.5,0.843,0.03,0.0459,0.002,ALS Environmental,NA,Zach Hummel
+2025-12-02,Greenburn C Bottom,6.5,0.786,0.03,0.0422,0.002,ALS Environmental,NA,Zach Hummel
+2025-12-01,Roe A Top,0.5,0.689,0.03,0.0256,0.002,ALS Environmental,NA,Zach Hummel
+2025-12-01,Roe A Bottom,8,1.25,0.03,0.0639,0.002,ALS Environmental,NA,Zach Hummel
+2025-12-01,Roe B Top,0.5,0.687,0.03,0.0249,0.002,ALS Environmental,NA,Zach Hummel
+2025-12-01,Roe B Bottom,8,0.725,0.03,0.0292,0.002,ALS Environmental,NA,Zach Hummel
+2025-12-01,Roe C Top,0.5,0.673,0.03,0.0259,0.002,ALS Environmental,NA,Zach Hummel
+2025-12-01,Roe C Bottom,8,1.1,0.03,0.0508,0.002,ALS Environmental,NA,Zach Hummel
