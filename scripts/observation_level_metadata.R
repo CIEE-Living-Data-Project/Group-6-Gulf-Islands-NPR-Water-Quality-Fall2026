@@ -1,6 +1,8 @@
-#observation level metadata
-#Written by: Haley Clifford
+
+#observation-level metadata ----
+#Written by: Haley Clifford, Jessica Smith, Jada Ripley
 #November 12, 2026
+
 #Required packages 
 library(renv)
 library(assertr)
@@ -8,12 +10,13 @@ library(stringdist)
 library(tidyverse)
 library(here)
 library(readxl)
+library(lubridate)
 library(readr)
-
-#renv::snapshot()
 
 #Use this to restore the renv lockfile
 renv::restore() 
+
+#renv::snapshot()
 #-------------------------------------------------------------------------------------------------------------------------#
 #Read in messy excel file
 grab_samples <-read_excel(
@@ -53,6 +56,7 @@ generate_monitoringlocation <- function(i_dataset, i_name) {
     #This one just keeps the lake name
     mutate(MonitoringLocationlake = ifelse(grepl("Greenburn", site), "Greenburn", 
                                            ifelse(grepl("Roe", site), "Roe", "error"))) %>%
+
     mutate(station = "station")
   
   #Now combines the strings from above to generate observation level metadata
@@ -89,15 +93,18 @@ full_dataset <- readr::read_csv(
 #Was having the most issues with secchi data so check it ran properly here
 secchi_check <- full_dataset %>%
   filter(grepl("SEC33", Observation_ID))
-#-------------------------------------------------------------------------------------------------------------------------#
+#______________________________________________________________________________________________________
+# Pivot Data -------------------------------------------------------------------------------------------------------------------------#
+
 #These are the 'Characteristic' columns that need to be pivoted
 columns2pivot <- c("Temperature (°C)", "DO (mg/L)", "SpCond (µS/cm)", "Average Secchi depth (m)", "Total N (mg/L)", "Total P (mg/L)")
 
 #Now pivot results columns so characteristic is beside the result 
 long_full_dataset <- pivot_longer(full_dataset, cols = c(`Temperature (°C)`, `DO (mg/L)`, `SpCond (µS/cm)`, `Average Secchi depth (m)`, `Total N (mg/L)`, `Total P (mg/L)`), 
-                                  names_to = "Characteristic", values_to = "ResultValue")
+                             names_to = "Characteristic", values_to = "ResultValue")
 
-#-------------------------------------------------------------------------------------------------------------------------#
+#______________________________________________________________________________________________________
+# Check pivot-------------------------------------------------------------------------------------------------------------------------#
 #Use checks to make sure that it pivoted properly
 #Check that the expected rows is equal to actual rows
 expected_rows <- nrow(full_dataset)*length(columns2pivot)
@@ -113,7 +120,7 @@ validation_check <- list(
       
       "VALID"
       
-    }, 
+      }, 
     error = function(e) {
       paste("ERROR: ", e$message)}
   ), 
@@ -123,9 +130,9 @@ validation_check <- list(
     {
       long_full_dataset %>%
         verify(setequal(full_dataset$Observation_ID, Observation_ID))
-      
-      "VALID"
-    },
+     
+       "VALID"
+       },
     error = function(e) {
       paste("ERROR: ", e$message)}
   ),
@@ -137,7 +144,7 @@ validation_check <- list(
         verify(setequal(unique(Characteristic), columns2pivot))
       
       "VALID"
-    },
+      },
     error = function(e) {
       paste("ERROR: ", e$message)} 
   ), 
@@ -147,10 +154,10 @@ validation_check <- list(
     {
       long_full_dataset %>%
         verify(
-          sum(is.na(full_dataset[columns2pivot])) == sum(is.na(ResultValue))
+      sum(is.na(full_dataset[columns2pivot])) == sum(is.na(ResultValue))
         )
       TRUE
-    },
+      },
     error = function(e) FALSE
   ),
   
@@ -191,7 +198,9 @@ validation_check <- list(
 )
 #Should return VALID or TRUE for all, if not there may be an error with the pivot
 
-#-------------------------------------------------------------------------------------------------------------------------#
+#______________________________________________________________________________________________________ 
+# Generate CharacteristicName -------------------------------------------------------------------------------------------------------------------------#
+
 #Now create characteristicname and apply the correct one to each  
 long_full_dataset <- long_full_dataset %>%
   mutate(CharacteristicName = ifelse(grepl("Secchi", Characteristic, ignore.case = TRUE), "Depth, Secchi disk depth", 
@@ -202,7 +211,9 @@ long_full_dataset <- long_full_dataset %>%
                                                                  ifelse(grepl("\\bP\\b|phosphorus", Characteristic, ignore.case = TRUE), "Total Phosphorus, mixed forms",
                                                                         "error")))))))
 
-#------------------------------------------------------------------------------------------------------------------------#
+#______________________________________________________________________________________________________
+# Remove NAs generated from pivot ------------------------------------------------------------------------------------------------------------------------#
+
 #Because of pivoting, there have been several rows added that do not need to be because they are just NA
 #Example: Secchi depth for YSI samples
 #We need to remove unecessary NAs
@@ -221,7 +232,10 @@ grab_data <- long_full_dataset %>%
 
 #Now rejoin these 3 datasets
 join_full_dataset <- sec_data %>% full_join(ysi_data) %>% full_join(grab_data)
-#------------------------------------------------------------------------------------------------------------------------#
+
+#______________________________________________________________________________________________________
+# Check Join------------------------------------------------------------------------------------------------------------------------#
+
 #Now have to perform checks again to make sure it worked
 #1st what are the expected rows? 
 #Calculate total rows for each dataset
@@ -269,7 +283,7 @@ validation_check2 <- list(
       join_full_dataset %>%
         verify(
           all.equal(sum(as.numeric(ResultValue), na.rm = TRUE),
-                    sum(as.numeric(total_sum), na.rm = TRUE))
+            sum(as.numeric(total_sum), na.rm = TRUE))
         )
       TRUE
     },
@@ -278,7 +292,10 @@ validation_check2 <- list(
 )
 
 #IF FALSE or ERROR pops up, there may have been an error joining the datasets
-#------------------------------------------------------------------------------------------------------------------------#
+
+#______________________________________________________________________________________________________
+# Generate ResultUnit and ResultValueType------------------------------------------------------------------------------------------------------------------------#
+
 #lookup table to attach result unit and resultvaluetype based on characteristicname
 result_lookup <- data.frame(
   CharacteristicName = c("Temperature, water", "Wind direction (direction from, expressed 0-360 deg)", "Wind velocity", "Depth, Secchi disk depth", "Cloud cover", "Dissolved oxygen (DO)", "Specific conductance", "Total Phosphorus, mixed forms", "Total Nitrogen, mixed forms"), 
@@ -295,7 +312,10 @@ join_full_dataset <- join_full_dataset %>%
 #Use this to see if there were any:
 error_check <- join_full_dataset %>%
   filter(CharacteristicName == "error")
-#------------------------------------------------------------------------------------------------------------------------#
+
+#______________________________________________________________________________________________________
+# ResultDetectionCondition ------------------------------------------------------------------------------------------------------------------------#
+
 #Now we need to add ResultDetectionCondition for NA values in ResultValue
 #First look at the NAs
 is_na <- join_full_dataset %>%
@@ -323,12 +343,17 @@ join_full_dataset <- join_full_dataset %>%
 #Now check it worked
 is_na <- join_full_dataset %>%
   filter(is.na(ResultValue)) 
-#------------------------------------------------------------------------------------------------------------------------#
+
+#______________________________________________________________________________________________________
+# Fix ResultUnit if Missing ResultValue ------------------------------------------------------------------------------------------------------------------------#
+
 #ResultUnit is only needed if ResultValue is populated - so remove all if ResultValue is NA
 join_full_dataset <- join_full_dataset %>%
   mutate(ResultUnit = ifelse(is.na(ResultValue), NA, ResultUnit))
 
-#------------------------------------------------------------------------------------------------------------------------#
+#______________________________________________________________________________________________________
+# Any P/N Below Detection? ------------------------------------------------------------------------------------------------------------------------#
+
 #The last step is to see if any P or N values are below detection limit
 join_full_dataset$`P method detection limit (mg/L)` <- gsub("5e-04", "0.0005", join_full_dataset$`P method detection limit (mg/L)`)
 
@@ -345,8 +370,9 @@ join_full_dataset <- join_full_dataset %>%
   mutate(ResultDetectionCondition = ifelse(below_limit %in% TRUE, "Below Detection/Quantification Limit", ResultDetectionCondition)
   ) %>% select(-c(below_limit))
 
+<<<<<<< HEAD
 #------------------------------------------------------------------------------------------------------------------------#
-# Adding information on the locations
+# Adding information on the locations ------------------------------------------------------------------------------------------------------------------------#
 
 # Reading in the csv with the location information for each lake
 locations <- read_csv(here("data/spatial-data/Locations.csv"))
@@ -372,9 +398,6 @@ join_full_dataset <- join_full_dataset %>%
 #------------------------------------------------------------------------------------------------------------------------#
 # Adding missing fields to the dataset
 join_full_dataset <- join_full_dataset %>%
-  
-# Filling out the Result Comments 
-  rename(ResultComment = Comments) %>%
 
 # Filling out Activity Information   
   # Activity Type
@@ -413,8 +436,77 @@ join_full_dataset <- join_full_dataset %>%
                                                   ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Probe/Sensor",
                                                          ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Water Bottle", NA))))
 
+#______________________________________________________________________________________________________
+# Change Comments to be ResultComment ------------------------------------------------------------------------------------------------------------------------#
+# Now just need to rename comments to be ResultComment
+join_full_dataset <- join_full_dataset %>%
+  rename(ResultComment = Comments)
+#______________________________________________________________________________________________________
+
+# Preparing lab-related fields for lab metadata (from cleaned and joined data) -----------------------------------------
+
+## Result Analytical Method ID --------------------------------------------------
+# We will need to pull the N method ID or P method ID depending on the lab analysis in question for a given row/observation
+# If CharacteristicName is "Total Phosphorus, mixed forms" or "Total Nitrogen, mixed forms", take the P_method_ID or N_method_ID respectively, and populate the ResultAnalyticalMethodID column. 
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(ResultAnalyticalMethodID = case_when(CharacteristicName == "Total Nitrogen, mixed forms" ~ `N Method ID`,
+                                                     CharacteristicName == "Total Phosphorus, mixed forms" ~ `P Method ID`,
+                                                     .default = "NA")) #default to NA if not a lab measurement
+
+# 2015 lab reports did not have N and P method IDs. However, since there is consistency in laboratory, analytes, detection limits, and documented methods in subsequent years, we will infer that the same methods were used and include the same method IDs for N and P results. 
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(ResultAnalyticalMethodID = case_when(CharacteristicName == "Total Nitrogen, mixed forms" & stringr::str_detect(`Date (YYYY-MM-DD)`, "2015") ~ "V0270D",
+                                                     CharacteristicName == "Total Phosphorus, mixed forms" & stringr::str_detect(`Date (YYYY-MM-DD)`, "2015") ~ "V0271W",                                                                 
+                                                     .default = ResultAnalyticalMethodID)) #default to what was previously in ResultAnalyticalMethodID column
+                
+# For the samples that were not analyzed (i.e. no phosphorus sample for Roe C Top from 2018-12-12), we will add the ResultAnalyticalMethodID for the appropriate analyte
+# If ResultValue is NA, for the CharacteristicName "Total Phosphorus, mixed forms" with a`Date (YYYY-MM-DD)` of "2018-12-10", then we will replace the NA from ResultAnalyticalMethodID with "V0271W"
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(ResultAnalyticalMethodID = case_when(is.na(ResultValue) & CharacteristicName == "Total Phosphorus, mixed forms" & stringr::str_detect(`Date (YYYY-MM-DD)`, "2018-12-10") ~ "V0271W",
+                .default = ResultAnalyticalMethodID))
+
+
+## Result Analytical Method Context --------------------------------------------
+# Let's create the ResultAnalyticalMethodContext column from the DataStream template and set it to ENV/CANADA for the PYLET lab results and to PROPRIETARY for the ALS Environmental lab results. Again, we are inferring that 2015 lab analyses done by PYLET used the same codes
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(ResultAnalyticalMethodContext = case_when(Lab == "Pacific and Yukon Laboratory for Environmental Testing (Environment Canada)" ~ "ENV/CANADA",
+                                                          Lab == "ALS Environmental" ~ "PROPRIETARY",
+                                                          .default = "NA")) #default to NA if not a lab measurement
+
+
+## Result Analytical Method Name -----------------------------------------------
+# Now, let's add the result analytical method name
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(ResultAnalyticalMethodName = case_when(Lab == "Pacific and Yukon Laboratory for Environmental Testing (Environment Canada)" & CharacteristicName == "Total Nitrogen, mixed forms" ~ "Modified from Std. Methods 4500-N A, B & C and QuikChem Method 10-107-04-4-A (nitrogen)",
+                                                       Lab == "Pacific and Yukon Laboratory for Environmental Testing (Environment Canada)" & CharacteristicName == "Total Phosphorus, mixed forms" ~ "Mod. from Std. Methods 4500-P (PHOSPHORUS) B, F (autoAscorbicAcidReduc), & H (FlowInjectAnalysis)",
+                                                       Lab == "ALS Environmental" & CharacteristicName == "Total Nitrogen, mixed forms" ~ "Total Nitrogen by Colourimetry",
+                                                       Lab == "ALS Environmental" & CharacteristicName == "Total Phosphorus, mixed forms" ~ "Total Phosphorus by Colourimetry (0.002 mg/L)",
+                                                       .default = "NA"))
+
+
+## Analysis Start Date ---------------------------------------------------------
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(AnalysisStartDate = `Date Received (YYYY-MM-DD)`)
+
+# In the 2025 lab report from ALS, the date received (aka date prepped) is the not the date the analysis started. Therefore, let's change the AnalysisStartDate to reflect the real analysis start date. 
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(AnalysisStartDate = dplyr::case_when(AnalysisStartDate == "2025-12-03" ~ "2025-12-04",
+                .default = AnalysisStartDate))
+
+## Laboratory Name -------------------------------------------------------------
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(LaboratoryName = Lab)
+
+
+## Laboratory Sample ID --------------------------------------------------------
+# add N_lab_ID and P_lab_ID
+# If characteristic name is "Total Nitrogen, mixed forms" or "Total Phosphorus, mixed forms", take the N_lab_ID or P_lab_ID, and populate the LaboratorySampleID column
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(LaboratorySampleID = case_when(CharacteristicName == "Total Nitrogen, mixed forms" ~ `N Lab ID`,
+                                                         CharacteristicName == "Total Phosphorus, mixed forms" ~ `P Lab ID`,
+                                                         .default = "NA")) #default to NA if not a lab measurement))
+
 #------------------------------------------------------------------------------------------------------------------------#
 # Putting the columns in the order of the DataStream Upload Template
 #join_full_dataset %>%
 #  select(DatasetName, Observation_ID, MonitoringLocationID, MonitoringLocationName, MonitoringLocationLatitude, MonitoringLocationLongitude, MonitoringLocationHorizontalCoordinateReferenceSystem, MonitoringLocationHorizontalAccuracyMeasure, MonitoringLocationHorizontalAccuracyUnit, MonitoringLocationType, ActivityType, ActivityMediaName, ActivityStartDate, ActivityStartTime, ActivityStartTimeZone, ActivityEndDate, ActivityEndTime, ActivityEndTimeZone, ActivityDepthHeightMeasure, ActivityDepthHeightUnit, SampleCollectionEquipmentName, CharacteristicName, MethodSpeciation, ResultsSampleFraction, ResultValue, ResultUnit, ResultValueType, ResultDetectionCondition, ResultDetectionQuantitationLimitMeasure, ResultDetectionQuantitationLimitUnit, ResultDetectionQuantitationLimitType, ResultStatusID, ResultComment, ResultAnalyticalMethodID, ResultAnalyticalMethodContext, ResultAnalyticalMethodName, AnalysisStartDate, AnalysisStartTime, AnalysisStartTimeZone, LaboratoryName, LaboratorySampleID)
-
