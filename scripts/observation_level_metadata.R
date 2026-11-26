@@ -345,6 +345,26 @@ join_full_dataset <- join_full_dataset %>%
   mutate(ResultDetectionCondition = ifelse(below_limit %in% TRUE, "Below Detection/Quantification Limit", ResultDetectionCondition)
   ) %>% select(-c(below_limit))
 
+#------------------------------------------------------------------------------------------------------------------------#
+# Adding information on the locations
+
+# Reading in the csv with the location information for each lake
+locations <- read_csv(here("data/spatial-data/Locations.csv"))
+
+# Incorporating the locations table values into the full dataset
+
+join_full_dataset <- join_full_dataset %>%
+  rename(MonitoringLocationName = Site) %>%
+  # Before joining, checking that there is a site listed for all rows
+  assert(not_na, MonitoringLocationName) %>%
+  # Renaming site to monitoring location
+  left_join((locations %>%
+               # Tidying field names and fixing typos
+               rename(MonitoringLocationName = `MonitoringLocationName (Site)`) %>%
+               rename(MonitoringLocationType = Montitoring)), 
+            by = "MonitoringLocationName") %>%
+  # Making sure that no rows were accidentally dropped after the join
+  verify(nrow(.) == sum(sec_rows, ysi_rows, grab_rows))
 
 #------------------------------------------------------------------------------------------------------------------------#
 # Adding missing fields to the dataset
