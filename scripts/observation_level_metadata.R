@@ -512,14 +512,23 @@ join_full_dataset <- join_full_dataset %>%
                                                          .default = "NA")) #default to NA if not a lab measurement))
 
 #______________________________________________________________________________________________________
-# Putting the columns in the order of the DataStream Upload Template
+
+## Removing unnecessary columns ------------------------------------------------
+#join_full_dataset <- join_full_dataset %>%
+#  select(-c(`Secchi Depth Disappeared (m)`, `Secchi Depth Reappeared (m)`, `Cloud cover (%)`, `Wind conditions`, `Date Received (YYYY-MM-DD)`, `N method detection limit (mg/L)`, `P method detection limit (mg/L)`, `N Lab ID`, `N Method ID`, `N Laboratory Method`, `P Lab ID`, `P Method ID`, `P Laboratory Method`, `Lab`, `Characteristic`))
+
+# Decided to keep the `N method detection limit (mg/L)`, `P method detection limit (mg/L)` to have the true values listed. Also kept the `Report File Name` and `Entered by` columns for now. 
+
+#______________________________________________________________________________________________________
+## Putting the columns in the order of the DataStream Upload Template-----------
+# this list includes a few columns that aren't necessary a fields in the DataStream Upload Template
 
 # Checking the number of fields in the data to make sure none are dropped
 col_total <- ncol(join_full_dataset)
 
 # MethodSpeciation, ResultStatusID, SampleFraction are not included for now since it is added in the crosswalks script
 #join_full_dataset %>%
-  #dplyr::select(DatasetName, Observation_ID, MonitoringLocationID, MonitoringLocationName, MonitoringLocationLatitude, MonitoringLocationLongitude, MonitoringLocationHorizontalCoordinateReferenceSystem, MonitoringLocationHorizontalAccuracyMeasure, MonitoringLocationHorizontalAccuracyUnit, MonitoringLocationType, ActivityType, ActivityMediaName, ActivityStartDate, ActivityStartTime, ActivityStartTimeZone, ActivityEndDate, ActivityEndTime, ActivityEndTimeZone, ActivityDepthHeightMeasure, ActivityDepthHeightUnit, SampleCollectionEquipmentName, CharacteristicName, MethodSpeciation, ResultsSampleFraction, ResultValue, ResultUnit, ResultValueType, ResultDetectionCondition, ResultDetectionQuantitationLimitMeasure, ResultDetectionQuantitationLimitUnit, ResultDetectionQuantitationLimitType, ResultStatusID, ResultComment, ResultAnalyticalMethodID, ResultAnalyticalMethodContext, ResultAnalyticalMethodName, AnalysisStartDate, AnalysisStartTime, AnalysisStartTimeZone, LaboratoryName, LaboratorySampleID) %>%
+  #dplyr::select(DatasetName, Observation_ID, MonitoringLocationID, MonitoringLocationName, MonitoringLocationLatitude, MonitoringLocationLongitude, MonitoringLocationHorizontalCoordinateReferenceSystem, MonitoringLocationHorizontalAccuracyMeasure, MonitoringLocationHorizontalAccuracyUnit, MonitoringLocationType, ActivityType, ActivityMediaName, ActivityStartDate, ActivityStartTime, ActivityStartTimeZone, ActivityEndDate, ActivityEndTime, ActivityEndTimeZone, ActivityDepthHeightMeasure, ActivityDepthHeightUnit, SampleCollectionEquipmentName, CharacteristicName, MethodSpeciation, ResultsSampleFraction, ResultValue, ResultUnit, ResultValueType, ResultDetectionCondition, ResultDetectionQuantitationLimitMeasure, ResultDetectionQuantitationLimitUnit, ResultDetectionQuantitationLimitType, ResultStatusID, ResultComment, ResultAnalyticalMethodID, ResultAnalyticalMethodContext, ResultAnalyticalMethodName, AnalysisStartDate, AnalysisStartTime, AnalysisStartTimeZone, LaboratoryName, LaboratorySampleID, `N method detection limit (mg/L)`, `P method detection limit (mg/L)`, `Report File Name`, `Entered by`) %>%
   #assertr::verify(ncol(.) == col_total)
 
 #______________________________________________________________________________________________________
