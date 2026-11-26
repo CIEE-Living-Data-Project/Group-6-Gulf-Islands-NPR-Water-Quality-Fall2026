@@ -97,6 +97,7 @@ Different types of data collection (i.e. YSI, Secchi, and grab samples) occasion
 
 *[We should add a brief statement describing whether sampling frequency or locations changed among years, and how measurements were not necessarily collected during the same sampling event (e.g., grab samples were not always collected with other sampling).]*
 
+
 **Lab Methods**
 
 From 2015 through 2024, grab samples were analyzed for total nitrogen (N) and total phosphorus (P) by Environment and Climate Change Canada's Pacific and Yukon Laboratory for Environmental Testing (PYLET), later referred to as the Vancouver-PY Lab for Environmental Testing. Total N was analyzed using digestion followed by colorimetric analysis (method V0270D), modified from Standard Methods 4500-N A, B, and C and QuikChem Method 10-107-04-4-A. Total P was analyzed using digestion followed by automated colorimetric analysis (method V0271W), modified from Standard Methods 4500-P B, F, and H. These methods were documented in laboratory reports from 2016–2024 and inferred for 2015 based on the consistency in laboratory, analytes, and detection limits. Analytical accuracy was assessed using laboratory-prepared quality control samples or certified reference materials, precision was assessed using replicate samples, and potential contamination was evaluated using laboratory blanks.
