@@ -352,7 +352,6 @@ join_full_dataset <- join_full_dataset %>%
 locations <- read_csv(here("data/spatial-data/Locations.csv"))
 
 # Incorporating the locations table values into the full dataset
-
 join_full_dataset <- join_full_dataset %>%
   rename(MonitoringLocationName = Site) %>%
   # Before joining, checking that there is a site listed for all rows
