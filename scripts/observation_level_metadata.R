@@ -354,7 +354,7 @@ locations <- read_csv(here("data/spatial-data/Locations.csv"))
 # Incorporating the locations table values into the full dataset
 join_full_dataset <- join_full_dataset %>%
   rename(MonitoringLocationName = Site) %>%
-  # Before joining, checking that there is a site listed for all rows
+  # Before joining, checking that there is a site listed for all rows so that no error occurs
   assert(not_na, MonitoringLocationName) %>%
   # Renaming site to monitoring location
   left_join((locations %>%
@@ -374,35 +374,34 @@ join_full_dataset <- join_full_dataset %>%
 
 # Filling out Activity Information   
   # Activity Type
-  ## Setting the type for YSI "YSI" samples
   ## Field Msr/Obs-Integrated Vertical Profile: "A discrete measurement collected in the field that represents an integrated portion or segment of a vertical track within the study area."
   mutate(ActivityType = ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Field Msr/Obs-Integrated Vertical Profile", 
-                               ## Setting the type for secchi disk "SEC" samples
                                ## Field Msr/Obs: "Discrete measurements collected by observations or using equipment other than portable loggers (e.g. YSI) in the field."
                                ifelse(str_detect(Observation_ID, "SEC") == TRUE, "Field Msr/Obs", 
-                                      ## Setting the type for grab "GRA" samples
                                       ## Sample-Integrated Vertical Profile: "A discrete sample that represents an integrated portion or segment of a vertical track within the study area."
                                       ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Sample-Integrated Vertical Profile", NA)))) %>%
+  # All the values for Activity Type should have parsed, so making sure there are no NAs
+  assert(not_na, ActivityType) %>%
   # Activity Media Type
   ## The media should be surface water for all the grab_samples, ysi_samples, and secchi_samples dataset
   mutate(ActivityMediaName = "Surface Water") %>%
-  # Activity Start Date
+  # Renaming ActivityStartDate
   rename(ActivityStartDate = `Date (YYYY-MM-DD)`) %>%
-  # Activity Start Time
+  # Renaming ActivityStartTime
   rename(ActivityStartTime = Time) %>%
-  # Activity Start Time Zone
+  # Setting ActivityStartTimeZone
   ## The time zone should be -07:00 for Gulf Islands National Park
   mutate(ActivityStartTimeZone = ifelse(!is.na(ActivityStartTime), "-07:00", NA)) %>%
-  # Activity End Date
+  # There is no specified ActivityEndDate
   mutate(ActivityEndDate = NA) %>%
-  # Activity End Time
+  # There is no specified ActivityEndTime
   mutate(ActivityEndTime = NA) %>%
-  # Activity End Time Zone
+  # Because there is no EndTime, there is no ActivityEndTimeZone
   mutate(ActivityEndTimeZone = NA) %>%
-  # Activity Depth Height Measure  
+  # RenamingActivityDepthHeightMeasure  
   ## Secchi depth is not included here, and is in its own category
   rename(ActivityDepthHeightMeasure = `Depth (m)`) %>%
-  # Activity Depth Height Unit
+  # Including ActivityDepthHeightUnit
   mutate(ActivityDepthHeightUnit = "m") %>%
 
 # Filling out Equipment Information 
@@ -413,5 +412,5 @@ join_full_dataset <- join_full_dataset %>%
 #------------------------------------------------------------------------------------------------------------------------#
 # Putting the columns in the order of the DataStream Upload Template
 #join_full_dataset %>%
-#  select(Observation_ID, Site, ActivityType, ActivityMediaName, ActivityStartDate, ActivityStartTime, ActivityStartTimeZone, ActivityEndDate, ActivityEndTime, ActivityEndTimeZone, ActivityDepthHeightMeasure, ActivityDepthHeightUnit, SampleCollectionEquipmentName, CharacteristicName, MethodSpeciation, ResultsSampleFraction)
+#  select(DatasetName, Observation_ID, MonitoringLocationID, MonitoringLocationName, MonitoringLocationLatitude, MonitoringLocationLongitude, MonitoringLocationHorizontalCoordinateReferenceSystem, MonitoringLocationHorizontalAccuracyMeasure, MonitoringLocationHorizontalAccuracyUnit, MonitoringLocationType, ActivityType, ActivityMediaName, ActivityStartDate, ActivityStartTime, ActivityStartTimeZone, ActivityEndDate, ActivityEndTime, ActivityEndTimeZone, ActivityDepthHeightMeasure, ActivityDepthHeightUnit, SampleCollectionEquipmentName, CharacteristicName, MethodSpeciation, ResultsSampleFraction, ResultValue, ResultUnit, ResultValueType, ResultDetectionCondition, ResultDetectionQuantitationLimitMeasure, ResultDetectionQuantitationLimitUnit, ResultDetectionQuantitationLimitType, ResultStatusID, ResultComment, ResultAnalyticalMethodID, ResultAnalyticalMethodContext, ResultAnalyticalMethodName, AnalysisStartDate, AnalysisStartTime, AnalysisStartTimeZone, LaboratoryName, LaboratorySampleID)
 
