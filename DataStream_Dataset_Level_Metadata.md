@@ -61,7 +61,7 @@ Choose one of the following options:
 
 Any additional considerations regarding the use of your data. Note that ODC-By and PDDL licenses include general disclaimers. (For full text see ODC-By Section 5 and PDDL Section 7 via license links). Limit of 3000 characters.
 
-### Abstract (Required) -- JESS
+### Abstract (Required)
 
 A concise description of your dataset including the purpose, nature, and scope of your monitoring efforts. Limit of 2000 characters.
 
@@ -85,17 +85,18 @@ Options:
 
 **Field Methods**
 
-All sampling occurred around mid-day, when possible, in Greenburn and Roe lakes in Gulf Islands National Park Reserve, British Columbia, Canada, at designated monitoring stations from 2015-2025. No sampling occurred in 2020.
+Two lakes in the Gulf Islands National Park Reserve — Roe Lake and Greenburn Lake — were monitored annually (biannually in 2015 and 2024) around mid-November to early-December, or once the lakes were determined to be unstratified (i.e. if there was a change of <1°C per meter for YSI temperature data). Each lake had three stations. Stations "A" were established in 2005 and were sampled since 2015. Stations "B" and "C" were randomly selected points added in Fall 2015. All sampling occurred around mid-day, when possible, in Greenburn and Roe lakes in Gulf Islands National Park Reserve, British Columbia, Canada, at designated monitoring stations from 2015-2025. No sampling occurred in 2020 or 2023.
 
-A Yellow Springs Instruments (YSI) sonde was used to collect data on physical and chemical parameters at all sampling locations. Measurements were recorded every 0.5 m along a vertical profile throughout the water column. Instruments varied among sampling years, including a YSI 600QS multiparameter sonde (2015, 2017–2018), a YSI Pro Plus handheld multiparameter meter (2019), a YSI Pro Plus meter equipped with a Quatro cable (2021–2022 and January 2024), and a YSI ProSolo handheld meter (December 2024–2025). 
+A Yellow Springs Instruments (YSI) sonde was used to collect data on physical and chemical parameters at all sampling locations. Conductivity, dissolved oxygen (DO), depth (from 2015–2017 & 2022–2023), and temperature (from 2024–2025) were calibrated in-lab on the sonde within 24 hours prior to fieldwork. On the day of sampling, the DO was calibrated again in-field and the sonde was allowed to stabilize for 5–10 minutes in the water prior to use. Measurements were recorded every 0.5 m along a vertical profile throughout the water column. Instruments varied among sampling years, including a YSI 600QS multiparameter sonde (2015–2018), a YSI Pro Plus handheld multiparameter meter (2019), a YSI Pro Plus meter equipped with a Quatro cable (2021–January 2024), and a YSI ProSolo handheld meter (December 2024–2025). 
 
-[Confirm which instruments were used in 2016 and 2023. Describe the general calibration procedures, including whether instruments were calibrated before each sampling event or field trip, and if/how procedures differed among instruments or years. Some calibration information is available in the original field notes.]
-
-Additional 50 mL (for total phosporus, P) and 250 mL (for total nitrogen, N) grab samples were collected for laboratory analysis at 0.5 m depth and 1 m from the bottom of each lake. Samples were collected either by hand or using a Van Dorn water sampler.
+Additional 50 mL (for total phosphorus, P) and 250 mL (for total nitrogen, N) grab samples were collected for laboratory analysis at 0.5 m depth and 1 m from the bottom of each lake. Samples were collected either by hand or using a Van Dorn water sampler.
 
 Secchi disc readings were taken on the shaded side of the boat using a Secchi disc attached to a calibrated cord. The depth at which the disc disappeared from view was recorded, followed by the depth at which the disc became visible again as it was slowly raised toward the surface. The mean of these two measurements was used to determine Secchi depth.
 
-[We should add a brief statement describing how frequently the two lakes were monitored (e.g., monthly, seasonally, or irregularly), whether sampling frequency or locations changed among years, and how measurements were not necessarily collected during the same sampling event (e.g., grab samples were not always collected with other sampling).]
+Different types of data collection (i.e. YSI, Secchi, and grab samples) occasionally occurred on different days if, for example, the lake was deemed to be stratified after collecting the YSI temperature data. In January 2024, only one station per lake was sampled.
+
+*[We should add a brief statement describing whether sampling frequency or locations changed among years, and how measurements were not necessarily collected during the same sampling event (e.g., grab samples were not always collected with other sampling).]*
+
 
 **Lab Methods**
 
@@ -103,7 +104,7 @@ From 2015 through 2024, grab samples were analyzed for total nitrogen (N) and to
 
 In 2025, grab samples were analyzed for total N and total P by ALS Environmental in Burnaby, British Columbia. Total N was analyzed using digestion followed by colorimetric determination with vanadium chloride reduction using a discrete analyzer (method E366; Chinchilla Scientific Nitrate Method, 2011). Total P was analyzed using heated persulfate digestion followed by colorimetric determination using a discrete analyzer (method E372-U; modified APHA 4500-P E). Analytical accuracy was assessed using quality control samples, and precision was assessed using duplicate samples.
 
-[If available, add details on sample preservation, storage conditions, and holding times prior to analysis, particularly where these differed between laboratories or sampling years. Document sample-specific deviations, such as exceeded holding times, in the observation-level metadata.]
+*[If available, add details on sample preservation, storage conditions, and holding times prior to analysis, particularly where these differed between laboratories or sampling years. Document sample-specific deviations, such as exceeded holding times, in the observation-level metadata.]*
 
 ### Data Processing
 
@@ -133,7 +134,7 @@ Example: Water Monitoring Association (2018). Green River Watershed Community-Ba
 ### Is this data already available online?
 
 - [ ] Yes
-- [ ] No
+- [x] No
 
 If “Yes” and the dataset is being cross-posted, provide the link to the original source of the data.
 

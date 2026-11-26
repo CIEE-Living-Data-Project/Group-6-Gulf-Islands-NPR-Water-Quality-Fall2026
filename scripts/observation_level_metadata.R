@@ -1,6 +1,8 @@
-#observation level metadata ----
-#Written by: Haley Clifford, Jessica Smith
+
+#observation-level metadata ----
+#Written by: Haley Clifford, Jessica Smith, Jada Ripley
 #November 12, 2026
+
 #Required packages 
 library(renv)
 library(assertr)
@@ -11,13 +13,10 @@ library(readxl)
 library(lubridate)
 library(readr)
 
-
 #Use this to restore the renv lockfile
 renv::restore() 
 
-
 #renv::snapshot()
-
 #-------------------------------------------------------------------------------------------------------------------------#
 #Read in messy excel file
 grab_samples <-read_excel(
@@ -56,7 +55,8 @@ generate_monitoringlocation <- function(i_dataset, i_name) {
                                              ifelse(grepl("Roe", site), "R", "error"))) %>%
     #This one just keeps the lake name
     mutate(MonitoringLocationlake = ifelse(grepl("Greenburn", site), "Greenburn", 
-                                             ifelse(grepl("Roe", site), "Roe", "error"))) %>%
+                                           ifelse(grepl("Roe", site), "Roe", "error"))) %>%
+
     mutate(station = "station")
   
   #Now combines the strings from above to generate observation level metadata
@@ -74,15 +74,14 @@ generate_monitoringlocation <- function(i_dataset, i_name) {
   #Creates an output name for the dataset that is then stored in the .GlobalEnv with that name
   outputname = paste0(i_name, "_updated_metadata")
   assign(outputname, i_dataset, envir = .GlobalEnv)
-  }
+}
 
 #-------------------------------------------------------------------------------------------------------------------------#
 #Now run this function for all messy datasets
 generate_monitoringlocation(grab_samples, "grab_samples")
 generate_monitoringlocation(secchi_samples, "secchi_samples")
 generate_monitoringlocation(ysi_samples, "ysi_samples")
-#______________________________________________________________________________________________________
-# Read in Cleaned Data -------------------------------------------------------------------------------------------------------------------------#
+#-------------------------------------------------------------------------------------------------------------------------#
 #Now read in cleaned dataset csv file
 #Ran into a bunch of problems with R assuming that the secchi data was supposed to be T/F
 #This code makes sure that is creates all columns as characters so as to keep all values
@@ -96,6 +95,7 @@ secchi_check <- full_dataset %>%
   filter(grepl("SEC33", Observation_ID))
 #______________________________________________________________________________________________________
 # Pivot Data -------------------------------------------------------------------------------------------------------------------------#
+
 #These are the 'Characteristic' columns that need to be pivoted
 columns2pivot <- c("Temperature (°C)", "DO (mg/L)", "SpCond (µS/cm)", "Average Secchi depth (m)", "Total N (mg/L)", "Total P (mg/L)")
 
@@ -200,6 +200,7 @@ validation_check <- list(
 
 #______________________________________________________________________________________________________ 
 # Generate CharacteristicName -------------------------------------------------------------------------------------------------------------------------#
+
 #Now create characteristicname and apply the correct one to each  
 long_full_dataset <- long_full_dataset %>%
   mutate(CharacteristicName = ifelse(grepl("Secchi", Characteristic, ignore.case = TRUE), "Depth, Secchi disk depth", 
@@ -212,6 +213,7 @@ long_full_dataset <- long_full_dataset %>%
 
 #______________________________________________________________________________________________________
 # Remove NAs generated from pivot ------------------------------------------------------------------------------------------------------------------------#
+
 #Because of pivoting, there have been several rows added that do not need to be because they are just NA
 #Example: Secchi depth for YSI samples
 #We need to remove unecessary NAs
@@ -233,6 +235,7 @@ join_full_dataset <- sec_data %>% full_join(ysi_data) %>% full_join(grab_data)
 
 #______________________________________________________________________________________________________
 # Check Join------------------------------------------------------------------------------------------------------------------------#
+
 #Now have to perform checks again to make sure it worked
 #1st what are the expected rows? 
 #Calculate total rows for each dataset
@@ -292,6 +295,7 @@ validation_check2 <- list(
 
 #______________________________________________________________________________________________________
 # Generate ResultUnit and ResultValueType------------------------------------------------------------------------------------------------------------------------#
+
 #lookup table to attach result unit and resultvaluetype based on characteristicname
 result_lookup <- data.frame(
   CharacteristicName = c("Temperature, water", "Wind direction (direction from, expressed 0-360 deg)", "Wind velocity", "Depth, Secchi disk depth", "Cloud cover", "Dissolved oxygen (DO)", "Specific conductance", "Total Phosphorus, mixed forms", "Total Nitrogen, mixed forms"), 
@@ -308,8 +312,10 @@ join_full_dataset <- join_full_dataset %>%
 #Use this to see if there were any:
 error_check <- join_full_dataset %>%
   filter(CharacteristicName == "error")
+
 #______________________________________________________________________________________________________
 # ResultDetectionCondition ------------------------------------------------------------------------------------------------------------------------#
+
 #Now we need to add ResultDetectionCondition for NA values in ResultValue
 #First look at the NAs
 is_na <- join_full_dataset %>%
@@ -337,14 +343,17 @@ join_full_dataset <- join_full_dataset %>%
 #Now check it worked
 is_na <- join_full_dataset %>%
   filter(is.na(ResultValue)) 
+
 #______________________________________________________________________________________________________
 # Fix ResultUnit if Missing ResultValue ------------------------------------------------------------------------------------------------------------------------#
+
 #ResultUnit is only needed if ResultValue is populated - so remove all if ResultValue is NA
 join_full_dataset <- join_full_dataset %>%
   mutate(ResultUnit = ifelse(is.na(ResultValue), NA, ResultUnit))
 
 #______________________________________________________________________________________________________
 # Any P/N Below Detection? ------------------------------------------------------------------------------------------------------------------------#
+
 #The last step is to see if any P or N values are below detection limit
 join_full_dataset$`P method detection limit (mg/L)` <- gsub("5e-04", "0.0005", join_full_dataset$`P method detection limit (mg/L)`)
 
@@ -361,9 +370,75 @@ join_full_dataset <- join_full_dataset %>%
   mutate(ResultDetectionCondition = ifelse(below_limit %in% TRUE, "Below Detection/Quantification Limit", ResultDetectionCondition)
   ) %>% select(-c(below_limit))
 
+<<<<<<< HEAD
+#------------------------------------------------------------------------------------------------------------------------#
+# Adding information on the locations ------------------------------------------------------------------------------------------------------------------------#
+
+# Reading in the csv with the location information for each lake
+locations <- read_csv(here("data/spatial-data/Locations.csv"))
+
+# Incorporating the locations table values into the full dataset
+join_full_dataset <- join_full_dataset %>%
+  rename(MonitoringLocationName = Site) %>%
+  # Before joining, checking that there is a site listed for all rows so that no error occurs
+  assert(not_na, MonitoringLocationName) %>%
+  # Renaming site to monitoring location
+  left_join((locations %>%
+               # Tidying field names and fixing typos
+               rename(MonitoringLocationName = `MonitoringLocationName (Site)`) %>%
+               rename(MonitoringLocationType = Montitoring)), 
+            by = "MonitoringLocationName") %>%
+  # Making sure that no rows were accidentally dropped after the join
+  verify(nrow(.) == sum(sec_rows, ysi_rows, grab_rows)) %>%
+  # Adding the accuracy information columns
+  mutate(MonitoringLocationHorizontalAccuracyMeasure = NA) %>%
+  mutate(MonitoringLocationHorizontalAccuracyUnit = NA)
+  
+
+#------------------------------------------------------------------------------------------------------------------------#
+# Adding missing fields to the dataset
+join_full_dataset <- join_full_dataset %>%
+
+# Filling out Activity Information   
+  # Activity Type
+  ## Field Msr/Obs-Integrated Vertical Profile: "A discrete measurement collected in the field that represents an integrated portion or segment of a vertical track within the study area."
+  mutate(ActivityType = ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Field Msr/Obs-Integrated Vertical Profile", 
+                               ## Field Msr/Obs: "Discrete measurements collected by observations or using equipment other than portable loggers (e.g. YSI) in the field."
+                               ifelse(str_detect(Observation_ID, "SEC") == TRUE, "Field Msr/Obs", 
+                                      ## Sample-Integrated Vertical Profile: "A discrete sample that represents an integrated portion or segment of a vertical track within the study area."
+                                      ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Sample-Integrated Vertical Profile", NA)))) %>%
+  # All the values for Activity Type should have parsed, so making sure there are no NAs
+  assert(not_na, ActivityType) %>%
+  # Activity Media Type
+  ## The media should be surface water for all the grab_samples, ysi_samples, and secchi_samples dataset
+  mutate(ActivityMediaName = "Surface Water") %>%
+  # Renaming ActivityStartDate
+  rename(ActivityStartDate = `Date (YYYY-MM-DD)`) %>%
+  # Renaming ActivityStartTime
+  rename(ActivityStartTime = Time) %>%
+  # Setting ActivityStartTimeZone
+  ## The time zone should be -07:00 for Gulf Islands National Park
+  mutate(ActivityStartTimeZone = ifelse(!is.na(ActivityStartTime), "-07:00", NA)) %>%
+  # There is no specified ActivityEndDate
+  mutate(ActivityEndDate = NA) %>%
+  # There is no specified ActivityEndTime
+  mutate(ActivityEndTime = NA) %>%
+  # Because there is no EndTime, there is no ActivityEndTimeZone
+  mutate(ActivityEndTimeZone = NA) %>%
+  # RenamingActivityDepthHeightMeasure  
+  ## Secchi depth is not included here, and is in its own category
+  rename(ActivityDepthHeightMeasure = `Depth (m)`) %>%
+  # Including ActivityDepthHeightUnit
+  mutate(ActivityDepthHeightUnit = "m") %>%
+
+# Filling out Equipment Information 
+    mutate(SampleCollectionEquipmentName = ifelse(str_detect(Observation_ID, "SEC") == TRUE, "Secchi Disk",
+                                                  ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Probe/Sensor",
+                                                         ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Water Bottle", NA))))
+
 #______________________________________________________________________________________________________
 # Change Comments to be ResultComment ------------------------------------------------------------------------------------------------------------------------#
-#Now just need to rename comments to be ResultComment
+# Now just need to rename comments to be ResultComment
 join_full_dataset <- join_full_dataset %>%
   rename(ResultComment = Comments)
 #______________________________________________________________________________________________________
@@ -431,10 +506,7 @@ join_full_dataset <- join_full_dataset %>%
                                                          CharacteristicName == "Total Phosphorus, mixed forms" ~ `P Lab ID`,
                                                          .default = "NA")) #default to NA if not a lab measurement))
 
-
-
-
-
-
-
-
+#------------------------------------------------------------------------------------------------------------------------#
+# Putting the columns in the order of the DataStream Upload Template
+#join_full_dataset %>%
+#  select(DatasetName, Observation_ID, MonitoringLocationID, MonitoringLocationName, MonitoringLocationLatitude, MonitoringLocationLongitude, MonitoringLocationHorizontalCoordinateReferenceSystem, MonitoringLocationHorizontalAccuracyMeasure, MonitoringLocationHorizontalAccuracyUnit, MonitoringLocationType, ActivityType, ActivityMediaName, ActivityStartDate, ActivityStartTime, ActivityStartTimeZone, ActivityEndDate, ActivityEndTime, ActivityEndTimeZone, ActivityDepthHeightMeasure, ActivityDepthHeightUnit, SampleCollectionEquipmentName, CharacteristicName, MethodSpeciation, ResultsSampleFraction, ResultValue, ResultUnit, ResultValueType, ResultDetectionCondition, ResultDetectionQuantitationLimitMeasure, ResultDetectionQuantitationLimitUnit, ResultDetectionQuantitationLimitType, ResultStatusID, ResultComment, ResultAnalyticalMethodID, ResultAnalyticalMethodContext, ResultAnalyticalMethodName, AnalysisStartDate, AnalysisStartTime, AnalysisStartTimeZone, LaboratoryName, LaboratorySampleID)
