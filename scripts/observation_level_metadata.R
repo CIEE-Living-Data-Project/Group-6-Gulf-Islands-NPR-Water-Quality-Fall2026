@@ -363,7 +363,11 @@ join_full_dataset <- join_full_dataset %>%
                rename(MonitoringLocationType = Montitoring)), 
             by = "MonitoringLocationName") %>%
   # Making sure that no rows were accidentally dropped after the join
-  verify(nrow(.) == sum(sec_rows, ysi_rows, grab_rows))
+  verify(nrow(.) == sum(sec_rows, ysi_rows, grab_rows)) %>%
+  # Adding the accuracy information columns
+  mutate(MonitoringLocationHorizontalAccuracyMeasure = NA) %>%
+  mutate(MonitoringLocationHorizontalAccuracyUnit = NA)
+  
 
 #------------------------------------------------------------------------------------------------------------------------#
 # Adding missing fields to the dataset
