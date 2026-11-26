@@ -1,5 +1,4 @@
-
-#observation-level metadata ----
+#Observation-level Metadata ----
 #Written by: Haley Clifford, Jessica Smith, Jada Ripley
 #November 12, 2026
 
@@ -17,7 +16,9 @@ library(readr)
 renv::restore() 
 
 #renv::snapshot()
-#-------------------------------------------------------------------------------------------------------------------------#
+#______________________________________________________________________________________________________
+# Reading the messy files ------------------------------------------------------------------------------------------------#
+
 #Read in messy excel file
 grab_samples <-read_excel(
   here('data', 'water-quality', 'GINPR Water Quality Data 2015-2025_CURRENT.xlsx'),
@@ -81,6 +82,7 @@ generate_monitoringlocation <- function(i_dataset, i_name) {
 generate_monitoringlocation(grab_samples, "grab_samples")
 generate_monitoringlocation(secchi_samples, "secchi_samples")
 generate_monitoringlocation(ysi_samples, "ysi_samples")
+
 #-------------------------------------------------------------------------------------------------------------------------#
 #Now read in cleaned dataset csv file
 #Ran into a bunch of problems with R assuming that the secchi data was supposed to be T/F
@@ -370,9 +372,8 @@ join_full_dataset <- join_full_dataset %>%
   mutate(ResultDetectionCondition = ifelse(below_limit %in% TRUE, "Below Detection/Quantification Limit", ResultDetectionCondition)
   ) %>% select(-c(below_limit))
 
-<<<<<<< HEAD
-#------------------------------------------------------------------------------------------------------------------------#
-# Adding information on the locations ------------------------------------------------------------------------------------------------------------------------#
+#______________________________________________________________________________________________________
+# Adding Location Information -------------------------------------------------------------------------------------------------------------------------#
 
 # Reading in the csv with the location information for each lake
 locations <- read_csv(here("data/spatial-data/Locations.csv"))
@@ -394,12 +395,16 @@ join_full_dataset <- join_full_dataset %>%
   mutate(MonitoringLocationHorizontalAccuracyMeasure = NA) %>%
   mutate(MonitoringLocationHorizontalAccuracyUnit = NA)
   
-
-#------------------------------------------------------------------------------------------------------------------------#
-# Adding missing fields to the dataset
+#______________________________________________________________________________________________________
+# Change Comments to be ResultComment ------------------------------------------------------------------------------------------------------------------------#
+# Now just need to rename comments to be ResultComment
 join_full_dataset <- join_full_dataset %>%
+  rename(ResultComment = Comments)
 
-# Filling out Activity Information   
+#______________________________________________________________________________________________________
+# Adding Activity and Equipment Info -------------------------------------------------------------------------------------------------------------------------#
+
+join_full_dataset <- join_full_dataset %>%
   # Activity Type
   ## Field Msr/Obs-Integrated Vertical Profile: "A discrete measurement collected in the field that represents an integrated portion or segment of a vertical track within the study area."
   mutate(ActivityType = ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Field Msr/Obs-Integrated Vertical Profile", 
@@ -411,38 +416,32 @@ join_full_dataset <- join_full_dataset %>%
   assert(not_na, ActivityType) %>%
   # Activity Media Type
   ## The media should be surface water for all the grab_samples, ysi_samples, and secchi_samples dataset
-  mutate(ActivityMediaName = "Surface Water") %>%
+  dplyr::mutate(ActivityMediaName = "Surface Water") %>%
   # Renaming ActivityStartDate
-  rename(ActivityStartDate = `Date (YYYY-MM-DD)`) %>%
+  dplyr::rename(ActivityStartDate = `Date (YYYY-MM-DD)`) %>%
   # Renaming ActivityStartTime
-  rename(ActivityStartTime = Time) %>%
+  dplyr::rename(ActivityStartTime = Time) %>%
   # Setting ActivityStartTimeZone
   ## The time zone should be -07:00 for Gulf Islands National Park
-  mutate(ActivityStartTimeZone = ifelse(!is.na(ActivityStartTime), "-07:00", NA)) %>%
+  dplyr::mutate(ActivityStartTimeZone = ifelse(!is.na(ActivityStartTime), "-07:00", NA)) %>%
   # There is no specified ActivityEndDate
-  mutate(ActivityEndDate = NA) %>%
+  dplyr::mutate(ActivityEndDate = NA) %>%
   # There is no specified ActivityEndTime
-  mutate(ActivityEndTime = NA) %>%
+  dplyr::mutate(ActivityEndTime = NA) %>%
   # Because there is no EndTime, there is no ActivityEndTimeZone
-  mutate(ActivityEndTimeZone = NA) %>%
+  dplyr::mutate(ActivityEndTimeZone = NA) %>%
   # RenamingActivityDepthHeightMeasure  
   ## Secchi depth is not included here, and is in its own category
-  rename(ActivityDepthHeightMeasure = `Depth (m)`) %>%
+  dplyr::rename(ActivityDepthHeightMeasure = `Depth (m)`) %>%
   # Including ActivityDepthHeightUnit
-  mutate(ActivityDepthHeightUnit = "m") %>%
+  dplyr::mutate(ActivityDepthHeightUnit = "m") %>%
 
 # Filling out Equipment Information 
-    mutate(SampleCollectionEquipmentName = ifelse(str_detect(Observation_ID, "SEC") == TRUE, "Secchi Disk",
-                                                  ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Probe/Sensor",
-                                                         ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Water Bottle", NA))))
+    dplyr::mutate(SampleCollectionEquipmentName = ifelse(str_detect(Observation_ID, "SEC") == TRUE, "Secchi Disk",
+                                                    ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Probe/Sensor",
+                                                       ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Water Bottle", NA))))
 
 #______________________________________________________________________________________________________
-# Change Comments to be ResultComment ------------------------------------------------------------------------------------------------------------------------#
-# Now just need to rename comments to be ResultComment
-join_full_dataset <- join_full_dataset %>%
-  rename(ResultComment = Comments)
-#______________________________________________________________________________________________________
-
 # Preparing lab-related fields for lab metadata (from cleaned and joined data) -----------------------------------------
 
 ## Result Analytical Method ID --------------------------------------------------
@@ -455,14 +454,14 @@ join_full_dataset <- join_full_dataset %>%
 
 # 2015 lab reports did not have N and P method IDs. However, since there is consistency in laboratory, analytes, detection limits, and documented methods in subsequent years, we will infer that the same methods were used and include the same method IDs for N and P results. 
 join_full_dataset <- join_full_dataset %>%
-  dplyr::mutate(ResultAnalyticalMethodID = case_when(CharacteristicName == "Total Nitrogen, mixed forms" & stringr::str_detect(`Date (YYYY-MM-DD)`, "2015") ~ "V0270D",
-                                                     CharacteristicName == "Total Phosphorus, mixed forms" & stringr::str_detect(`Date (YYYY-MM-DD)`, "2015") ~ "V0271W",                                                                 
+  dplyr::mutate(ResultAnalyticalMethodID = case_when(CharacteristicName == "Total Nitrogen, mixed forms" & stringr::str_detect(ActivityStartDate, "2015") ~ "V0270D",
+                                                     CharacteristicName == "Total Phosphorus, mixed forms" & stringr::str_detect(ActivityStartDate, "2015") ~ "V0271W",                                                                 
                                                      .default = ResultAnalyticalMethodID)) #default to what was previously in ResultAnalyticalMethodID column
                 
 # For the samples that were not analyzed (i.e. no phosphorus sample for Roe C Top from 2018-12-12), we will add the ResultAnalyticalMethodID for the appropriate analyte
 # If ResultValue is NA, for the CharacteristicName "Total Phosphorus, mixed forms" with a`Date (YYYY-MM-DD)` of "2018-12-10", then we will replace the NA from ResultAnalyticalMethodID with "V0271W"
 join_full_dataset <- join_full_dataset %>%
-  dplyr::mutate(ResultAnalyticalMethodID = case_when(is.na(ResultValue) & CharacteristicName == "Total Phosphorus, mixed forms" & stringr::str_detect(`Date (YYYY-MM-DD)`, "2018-12-10") ~ "V0271W",
+  dplyr::mutate(ResultAnalyticalMethodID = case_when(is.na(ResultValue) & CharacteristicName == "Total Phosphorus, mixed forms" & stringr::str_detect(ActivityStartDate, "2018-12-10") ~ "V0271W",
                 .default = ResultAnalyticalMethodID))
 
 
@@ -497,7 +496,6 @@ join_full_dataset <- join_full_dataset %>%
 join_full_dataset <- join_full_dataset %>%
   dplyr::mutate(LaboratoryName = Lab)
 
-
 ## Laboratory Sample ID --------------------------------------------------------
 # add N_lab_ID and P_lab_ID
 # If characteristic name is "Total Nitrogen, mixed forms" or "Total Phosphorus, mixed forms", take the N_lab_ID or P_lab_ID, and populate the LaboratorySampleID column
@@ -506,7 +504,13 @@ join_full_dataset <- join_full_dataset %>%
                                                          CharacteristicName == "Total Phosphorus, mixed forms" ~ `P Lab ID`,
                                                          .default = "NA")) #default to NA if not a lab measurement))
 
-#------------------------------------------------------------------------------------------------------------------------#
+#______________________________________________________________________________________________________
 # Putting the columns in the order of the DataStream Upload Template
+
+# Checking the number of fields in the data to make sure none are dropped
+col_total <- ncol(join_full_dataset)
+
+# This does not work yet because some of the dataset information is still for the raw data
 #join_full_dataset %>%
-#  select(DatasetName, Observation_ID, MonitoringLocationID, MonitoringLocationName, MonitoringLocationLatitude, MonitoringLocationLongitude, MonitoringLocationHorizontalCoordinateReferenceSystem, MonitoringLocationHorizontalAccuracyMeasure, MonitoringLocationHorizontalAccuracyUnit, MonitoringLocationType, ActivityType, ActivityMediaName, ActivityStartDate, ActivityStartTime, ActivityStartTimeZone, ActivityEndDate, ActivityEndTime, ActivityEndTimeZone, ActivityDepthHeightMeasure, ActivityDepthHeightUnit, SampleCollectionEquipmentName, CharacteristicName, MethodSpeciation, ResultsSampleFraction, ResultValue, ResultUnit, ResultValueType, ResultDetectionCondition, ResultDetectionQuantitationLimitMeasure, ResultDetectionQuantitationLimitUnit, ResultDetectionQuantitationLimitType, ResultStatusID, ResultComment, ResultAnalyticalMethodID, ResultAnalyticalMethodContext, ResultAnalyticalMethodName, AnalysisStartDate, AnalysisStartTime, AnalysisStartTimeZone, LaboratoryName, LaboratorySampleID)
+#  dplyr::select(DatasetName, Observation_ID, MonitoringLocationID, MonitoringLocationName, MonitoringLocationLatitude, MonitoringLocationLongitude, MonitoringLocationHorizontalCoordinateReferenceSystem, MonitoringLocationHorizontalAccuracyMeasure, MonitoringLocationHorizontalAccuracyUnit, MonitoringLocationType, ActivityType, ActivityMediaName, ActivityStartDate, ActivityStartTime, ActivityStartTimeZone, ActivityEndDate, ActivityEndTime, ActivityEndTimeZone, ActivityDepthHeightMeasure, ActivityDepthHeightUnit, SampleCollectionEquipmentName, CharacteristicName, MethodSpeciation, ResultsSampleFraction, ResultValue, ResultUnit, ResultValueType, ResultDetectionCondition, ResultDetectionQuantitationLimitMeasure, ResultDetectionQuantitationLimitUnit, ResultDetectionQuantitationLimitType, ResultStatusID, ResultComment, ResultAnalyticalMethodID, ResultAnalyticalMethodContext, ResultAnalyticalMethodName, AnalysisStartDate, AnalysisStartTime, AnalysisStartTimeZone, LaboratoryName, LaboratorySampleID) %>%
+#  assertr::verify(ncol(.) == col_total)
