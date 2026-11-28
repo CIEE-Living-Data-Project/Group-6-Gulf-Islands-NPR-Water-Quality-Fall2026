@@ -21,29 +21,15 @@ library(readxl)
 library(stringr)
 
 ## import the data ##
-grab_originals <-read_excel(
+grab_originals <-readxl::read_excel(
   here('data', 'water-quality', 'GINPR Water Quality Data 2015-2025_CURRENT.xlsx'),
   sheet = "Grab samples (Lab Analysis)")
 
-grab_reports <-read_csv('data/water-quality/Grab Sample Data for Validation  - Sheet1.csv')
-
-### what columns from grab_reports do I want to keep in the final dataset?? ###
-## `Date Received`
-# should format the name to match the standard ie `Date Received (YYYY-MM-DD)`
-## Comments
-# want to merge these with the existing comments in grab_originals and enter any comments commented directly in excel, too
-## N Lab ID, N Method ID,  N Laboratory Method,      P Lab ID,      P Method ID,  P Laboratory Method,  Report File Name
-#check these for typos and spaces
-
-#BIGBADPROBLEM: how the heck to combine the two datasets and make sure all the information is going to the proper row when dates differ between sets
-#could do this first via the date_site thing (seemed to work ok during the comparison step??) and then do cleaning once everything has been merged??
-#maybe a good place to paste in the cross referencing script, comment out all the assertr functions so it runs
+grab_reports <-readr::read_csv('data/water-quality/Grab Sample Data for Validation  - Sheet1.csv')
 
 ## initial inspection of the data ##
 dim(grab_originals) #shows the table dimensions: 124 rows and 10 columns
-head(grab_originals) 
 summary(grab_originals) 
-str(grab_originals)
 dim(grab_reports) #dimensions: 124 rows and 18 columns
 summary(grab_reports)
 
@@ -76,14 +62,14 @@ grab_reports <- grab_reports %>%
 ######ensuring row order is the same between spreadsheets#####
 #making a new column with date + site so that each row has a unique key
 grab_originals <- grab_originals %>% 
-  unite(col = "date_site", `Date (YYYY-MM-DD)`, Site, sep = "_", remove = FALSE)
+  tidyr::unite(col = "date_site", `Date (YYYY-MM-DD)`, Site, sep = "_", remove = FALSE)
 
 grab_reports <- grab_reports %>% 
-  unite(col = "date_site", `Date Sampled (YYYY-MM-DD)`, Site, sep = "_", remove = FALSE)
+  tidyr::unite(col = "date_site", `Date Sampled (YYYY-MM-DD)`, Site, sep = "_", remove = FALSE)
 
 #sorting the spreadsheets by date_site so that hopefully row orders match
-grab_originals <- arrange(grab_originals, date_site, .by_group = FALSE)
-grab_reports <- arrange(grab_reports, date_site, .by_group = FALSE)
+grab_originals <- dplyr::arrange(grab_originals, date_site, .by_group = FALSE)
+grab_reports <- dplyr::arrange(grab_reports, date_site, .by_group = FALSE)
 
 ### commented this part out in post so that these rows are preserved in the final data set.
 # #missing lab report information for the Roe Station samples from June 2015, filtering out these rows from both datasets to streamline verification. 
@@ -182,7 +168,7 @@ grab_originals %>%
 
 # #checking that none of the date recieved values are earlier than the date sampled values
 # grab_reports <- grab_reports%>%
-#   mutate(days_diff = as.numeric(`Date Received` - `Date Sampled (YYYY-MM-DD)`))
+#   dplyr::mutate(days_diff = as.numeric(`Date Received` - `Date Sampled (YYYY-MM-DD)`))
 # summary(grab_reports) #holy moly why is the lowest days_diff values -729?? That's not right
 # unique(grab_reports$days_diff) #-729 and -1 are both impossible
 # #the -729 value comes from the recieved date year being entered as 2019 instead of 2021 (went back to the original lab report just to confirm!)
@@ -201,7 +187,7 @@ grab_reports <- grab_reports %>%
 summary(grab_reports)
 
 unique_grab_reports <- grab_reports %>%
-  select( date_site, `Date Received`, `N Lab ID`, `N Method ID`, `N Laboratory Method`, 
+  dplyr::select( date_site, `Date Received`, `N Lab ID`, `N Method ID`, `N Laboratory Method`, 
           `P Lab ID`, `P Method ID`, `P Laboratory Method`, `Report File Name`)
 
 #combining unique_grab_reports and grab_originals
@@ -317,7 +303,7 @@ grab_data <- grab_data %>%
 #I'll make Top/Bottom it's own column called `Sample Level` and change site names to match the other subsets
 
 grab_data <- grab_data %>%
-  mutate(`Sample Level` = dplyr::case_when(
+  dplyr::mutate(`Sample Level` = dplyr::case_when(
       `Site` == "Greenburn A Bottom" ~ "Bottom",
       `Site` == "Greenburn A Top" ~ "Top",
       `Site` == "Greenburn B Bottom" ~ "Bottom",
@@ -338,7 +324,7 @@ grab_data <- grab_data %>%
     .after = Site)
 
 grab_data <- grab_data %>%
-  mutate(`Site` = dplyr::case_when(
+  dplyr::mutate(`Site` = dplyr::case_when(
     `Site` == "Greenburn A Bottom" ~ "Greenburn Station A",
     `Site` == "Greenburn A Top" ~ "Greenburn Station A",
     `Site` == "Greenburn B Bottom" ~ "Greenburn Station B",
@@ -358,15 +344,34 @@ grab_data <- grab_data %>%
 ##################################################
 
 grab_data %>%
-  count(Site) #looks fine
+  dplyr::count(Site) #looks fine
 grab_data %>%
-  count(`Sample Level`) #looks fine
+  dplyr::count(`Sample Level`) #looks fine
 grab_data %>%
-  count(Lab) #looks fine
+  dplyr::count(Lab) #looks fine
 grab_data %>%
-  count(`Entered by`) #looks fine
+  dplyr::count(`Entered by`) #looks fine
 grab_data %>%
-  count(Comments)#looks fine
+  dplyr::count(`N Lab ID`) %>%
+  print(n = 124) #looks fine
+grab_data %>%
+  dplyr::count(`N Method ID`) %>%
+  print(n = 124) #looks fine
+grab_data %>%
+  dplyr::count(`N Laboratory Method`)%>%
+  print(n = 124) #looks fine
+grab_data %>%
+  dplyr::count(`P Lab ID`) %>%
+  print(n = 124) #looks fine
+grab_data %>%
+  dplyr::count(`P Method ID`) %>%
+  print(n = 124) #looks fine
+grab_data %>%
+  dplyr::count(`P Laboratory Method`)%>%
+  print(n = 124) #looks fine
+grab_data %>%
+  dplyr::count(`Report File Name`)%>%
+  print(n = 124) #looks fine
 
 ##################################################
 #### identifying and correcting outliers      ####
@@ -381,22 +386,30 @@ hist(grab_data$`Total P (mg/L)`, nclass = 30) #crazy outlying 0.41 here, but I'm
 
 ###### final tasks #########
 
+##################################################
+#### reordering and renaming columns          ####
+##################################################
+
 #reorder columns
 grab_data <- grab_data %>%
-  relocate(`Date Received`, .after = `Date (YYYY-MM-DD)`)
+  dplyr::relocate(`Date Received`, .after = `Date (YYYY-MM-DD)`)
 grab_data <- grab_data %>%
-  relocate(`N Lab ID`, `N Method ID`, `N Laboratory Method`, `P Lab ID`, `P Method ID`, `P Laboratory Method`, .after = `P method detection limit (mg/L)`)
+  dplyr::relocate(`N Lab ID`, `N Method ID`, `N Laboratory Method`, `P Lab ID`, `P Method ID`, `P Laboratory Method`, .after = `P method detection limit (mg/L)`)
 grab_data <- grab_data %>%
-  relocate(`Comments`, .after = `Report File Name`)
+  dplyr::relocate(`Comments`, .after = `Report File Name`)
 
-## `Date Received`
-# should format the name to match the standard ie `Date Received (YYYY-MM-DD)`
+## `Date Received` and `Date (YYYY-MM-DD)`
+# should format the header names to complement each other ie `Date Sampled (YYYY-MM-DD)` and `Date Received (YYYY-MM-DD)`
 grab_data <- dplyr::rename(grab_data, `Date Received (YYYY-MM-DD)`= `Date Received`)
 
 grab_data <- dplyr::rename(grab_data, `Date Sampled (YYYY-MM-DD)`= `Date (YYYY-MM-DD)`)
 
-## Comments
-# want to merge these with the existing comments in grab_originals and enter any comments commented directly in excel, too
+
+##################################################
+####        Merging Comments                  ####
+##################################################
+
+# want to merge lab report comments with the existing comments from grab_originals and enter any comments commented directly in excel, too
 
 grab_data <- grab_data %>% 
   dplyr::mutate(`Grab Comments` = paste(Comments, grab_reports$Comments, sep = ". "))
@@ -408,43 +421,35 @@ grab_data <- grab_data %>%
   )
 
 grab_data <- grab_data %>% 
-  mutate(
+  dplyr::mutate(
     `Grab Comments` = dplyr::case_when(date_site == "2016-11-29_Roe B Bottom" ~ paste(`Grab Comments`, "MD:
 Did we get lake-bottom junk in the Total N sample? Can't find any notes to this effect but value is weirdly high.", sep = ". "), .default = `Grab Comments`))
 
+##################################################
+####Removing transient columns, adding obs ID ####
+##################################################
 
-## N Lab ID, N Method ID,  N Laboratory Method,      P Lab ID,      P Method ID,  P Laboratory Method,  Report File Name
-#check these for typos and spaces
-
-grab_data %>%
-  count(`N Lab ID`) %>%
-  print(n = 124) #looks fine
-grab_data %>%
-  count(`N Method ID`) %>%
-  print(n = 124) #looks fine
-grab_data %>%
-  count(`N Laboratory Method`)%>%
-  print(n = 124) #looks fine
-grab_data %>%
-  count(`P Lab ID`) %>%
-  print(n = 124) #looks fine
-grab_data %>%
-  count(`P Method ID`) %>%
-  print(n = 124) #looks fine
-grab_data %>%
-  count(`P Laboratory Method`)%>%
-  print(n = 124) #looks fine
-grab_data %>%
-  count(`Report File Name`)%>%
-  print(n = 124) #looks fine
-
+#note: date_site should be kept until this point, but not needed for the final dataset. Original comments column should now be redundant
 #delete date_site column and Comments column
 
 grab_data <- grab_data %>% 
   dplyr::select(-date_site, -Comments)
 
-#make a tidy csv
+#Adding Observation ID to give the the clean table a primary 
+#for the other data tables.Things will be named for "Grab" data GRA1, GRA2, GRA(#number of rows), etc 
+grab_data <- grab_data %>%
+  dplyr::mutate(
+    Observation_ID = paste0("GRA", dplyr::row_number()))
+
+grab_data <- grab_data %>%
+  dplyr::relocate(Observation_ID, .before = 1) #move to first row of table 
+
+
+##################################################
+####           Making tidy csv                ####
+##################################################
+
 getwd()
-write_csv(grab_data, file= "outputs/tidy_grab_samples.csv")
+readr::write_csv(grab_data, file= "outputs/tidy_grab_samples.csv")
 
 
