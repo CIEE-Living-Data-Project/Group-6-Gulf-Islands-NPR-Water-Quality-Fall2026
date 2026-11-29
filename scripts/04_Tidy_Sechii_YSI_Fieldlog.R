@@ -350,23 +350,12 @@ messy_fieldwork %>%
 
 # We can now look at observes
 unique(messy_fieldwork$Observers)
-#This observer information may not be used Datastream but
 #One way we could make this more tidy is to separate each observer out into their own columns 
-#where we use TRUE or FALSE to indicate if they were present for sampling
-messy_fieldwork <- messy_fieldwork %>%
-  dplyr::mutate(Observers_original = Observers) %>% #Keep observers row
-  tidyr::separate_rows(Observers, sep = ",\\s*") %>% #Separate initials
-  dplyr::mutate(Present = TRUE) %>%
-  tidyr::pivot_wider(names_from = Observers,values_from = Present, values_fill = FALSE) %>%
-  dplyr::rename(Observers = Observers_original) #Keep inial row 
+#where we use TRUE or FALSE to indicate if they were present for sampling however 
+#that will not be useful for data stream so this will be left as is, as we can see from the 
+#Unique options bellow initals are all reported in the same formatt so they do not need 
+#to be cleaned any further 
 
-messy_fieldwork <- messy_fieldwork %>%
-  dplyr::rename_with(
-    ~ paste0(.x, " (Observer)"),
-    where(is.logical)
-  )
-
-head(messy_fieldwork)
 
 #These abbreviated names would make it hard for someone to understand the table without a readme file
 #for now i will leave both the observers columns and the initials column as i dont know which one will be more 
