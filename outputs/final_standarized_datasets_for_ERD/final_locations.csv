@@ -1,0 +1,7 @@
+"Monitoring_location_ID","Lake_ID","Monitoring_location_site_name","Latitude","Longitude","Horizontal_coordinate_reference_system","Water_body_type"
+"RA","Roe","Roe Station A",48.782821,-123.30393,"WGS84","Lake/Pond"
+"RB","Roe","Roe Station B",48.782767,-123.30377,"WGS84","Lake/Pond"
+"RC","Roe","Roe Station C",48.782579,-123.30348,"WGS84","Lake/Pond"
+"GBA","Greenburn","Greenburn Station A",48.742535,-123.2071,"WGS84","Lake/Pond"
+"GBB","Greenburn","Greenburn Station B",48.742383,-123.20684,"WGS84","Lake/Pond"
+"GBC","Greenburn","Greenburn Station C",48.742411,-123.20645,"WGS84","Lake/Pond"

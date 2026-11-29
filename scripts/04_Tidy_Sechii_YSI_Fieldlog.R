@@ -530,8 +530,7 @@ assertr::assert(messy_YSI, assertr::not_na,
                 Site, `Date (YYYY-MM-DD)`, Observation_ID) # All include date and site, and Obervation_ID
 
 messy_YSI %>%
-  assertr::verify(
-    Site %in% c( "Greenburn Station A", "Greenburn Station B", "Greenburn Station C",
+  assertr::verify(Site %in% c( "Greenburn Station A", "Greenburn Station B", "Greenburn Station C",
                  "Roe Station A", "Roe Station B", "Roe Station C"))
 
 #all site names are still correct
@@ -551,7 +550,7 @@ date_comparison <- dplyr::bind_rows(
     dplyr::transmute(Date = as.Date(`Date (YYYY-MM-DD)`), Secchi = TRUE),
   messy_fieldwork %>%
     dplyr::transmute(Date = as.Date(`Date (YYYY-MM-DD)`), Fieldwork = TRUE),
-  grab %>%
+  Grab %>%
     dplyr::transmute(Date = as.Date(`Date Sampled (YYYY-MM-DD)`), Grab = TRUE)
 ) %>%
   dplyr::group_by(Date) %>%
@@ -576,5 +575,5 @@ date_comparison %>%
 
 write.csv(messy_YSI, here::here("outputs", "cleaned_YSI.csv"), row.names = FALSE) 
 write.csv(messy_secchi, here::here("outputs", "cleaned_secchi.csv"), row.names = FALSE)
-write.csv(messy_secchi, here::here("outputs", "cleaned_secchi.csv"), row.names = FALSE)
+write.csv(messy_fieldwork, here::here("outputs", "cleaned_fieldwork.csv"), row.names = FALSE)
 #renv::snapshot()
