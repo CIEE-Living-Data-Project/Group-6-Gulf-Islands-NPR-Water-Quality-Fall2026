@@ -1,0 +1,1004 @@
+"Observation_ID","Monitoring_location_ID","Date_ymd","Depth_m","Temperature_C","DO_mg_L","SpCond_uS_cm","Original_comments","Comments"
+"YSI1","GBA","2015-06-08",0,24.5,NA,226,NA,NA
+"YSI2","GBA","2015-06-08",0.5,22.99,NA,218,NA,NA
+"YSI3","GBA","2015-06-08",1,22.26,NA,214,NA,NA
+"YSI4","GBA","2015-06-08",1.5,21.62,NA,210,NA,NA
+"YSI5","GBA","2015-06-08",2,20.99,NA,208,NA,NA
+"YSI6","GBA","2015-06-08",2.5,20.47,NA,206,NA,NA
+"YSI7","GBA","2015-06-08",3,18.46,NA,198,NA,NA
+"YSI8","GBA","2015-06-08",3.5,15.76,NA,188,NA,NA
+"YSI9","GBA","2015-06-08",4,13.01,NA,176,NA,NA
+"YSI10","GBA","2015-06-08",4.5,11.34,NA,173,NA,NA
+"YSI11","GBA","2015-06-08",5,10,NA,170,NA,NA
+"YSI12","GBA","2015-06-08",5.5,8.85,NA,166,NA,NA
+"YSI13","GBA","2015-06-08",6,8,NA,167,NA,NA
+"YSI14","GBA","2015-06-08",6.5,7.47,NA,176,NA,NA
+"YSI15","GBA","2015-06-08",7,7.13,NA,191,NA,NA
+"YSI16","GBA","2015-06-08",7.5,7.11,NA,200,NA,NA
+"YSI17","RA","2015-06-15",0,23.18,10.05,152,NA,NA
+"YSI18","RA","2015-06-15",0.5,22.39,10.24,150,NA,NA
+"YSI19","RA","2015-06-15",1,22.1,9.73,149,NA,NA
+"YSI20","RA","2015-06-15",1.5,21.35,6.98,147,NA,NA
+"YSI21","RA","2015-06-15",2,18.53,5.82,134,NA,NA
+"YSI22","RA","2015-06-15",2.5,14.35,0.53,122,NA,NA
+"YSI23","RA","2015-06-15",3,11.42,0.22,116,NA,NA
+"YSI24","RA","2015-06-15",3.5,9.79,0.18,110,NA,NA
+"YSI25","RA","2015-06-15",4,8.18,0.14,105,NA,NA
+"YSI26","RA","2015-06-15",4.5,7.3,0.13,103,NA,NA
+"YSI27","RA","2015-06-15",5,6.66,0.11,101,NA,NA
+"YSI28","RA","2015-06-15",5.5,6.17,0.1,100,NA,NA
+"YSI29","RA","2015-06-15",6,5.87,0.1,102,NA,NA
+"YSI30","RA","2015-06-15",6.5,5.69,0.09,103,NA,NA
+"YSI31","RA","2015-06-15",7,5.58,0.08,110,NA,NA
+"YSI32","RA","2015-06-15",7.5,5.54,0.08,113,NA,NA
+"YSI33","RA","2015-06-15",8,NA,NA,NA,NA,NA
+"YSI34","RA","2015-06-15",8.5,NA,NA,NA,NA,NA
+"YSI35","RA","2015-06-15",9,NA,NA,NA,NA,NA
+"YSI36","GBA","2015-11-30",0,4.52,9.38,244,"Not sure why June 2015 SpCond data was to two decimal points and Nov/Dec data was to three decimal points. MD","Not sure why June 2015 SpCond data was to two decimal points and Nov/Dec data was to three decimal points. MD"
+"YSI37","GBA","2015-11-30",0.5,4.51,9.35,244,NA,NA
+"YSI38","GBA","2015-11-30",1,4.52,9.34,243,NA,NA
+"YSI39","GBA","2015-11-30",1.5,4.49,9.33,244,NA,NA
+"YSI40","GBA","2015-11-30",2,4.48,9.31,244,NA,NA
+"YSI41","GBA","2015-11-30",2.5,4.47,9.3,244,NA,NA
+"YSI42","GBA","2015-11-30",3,4.47,9.28,244,NA,NA
+"YSI43","GBA","2015-11-30",3.5,4.46,9.27,244,NA,NA
+"YSI44","GBA","2015-11-30",4,4.45,9.25,244,NA,NA
+"YSI45","GBA","2015-11-30",4.5,4.45,9.24,243,NA,NA
+"YSI46","GBA","2015-11-30",5,4.45,9.22,243,NA,NA
+"YSI47","GBA","2015-11-30",5.5,4.44,9.21,244,NA,NA
+"YSI48","GBA","2015-11-30",6,4.44,9.2,244,NA,NA
+"YSI49","GBA","2015-11-30",6.5,4.44,9.2,244,NA,NA
+"YSI50","GBA","2015-11-30",7,4.44,9.17,244,NA,NA
+"YSI51","GBB","2015-11-30",0,4.44,10.9,244,NA,NA
+"YSI52","GBB","2015-11-30",0.5,4.42,10.33,244,NA,NA
+"YSI53","GBB","2015-11-30",1,4.42,9.83,244,NA,NA
+"YSI54","GBB","2015-11-30",1.5,4.41,9.62,244,NA,NA
+"YSI55","GBB","2015-11-30",2,4.42,9.5,244,NA,NA
+"YSI56","GBB","2015-11-30",2.5,4.41,9.45,244,NA,NA
+"YSI57","GBB","2015-11-30",3,4.41,9.38,244,NA,NA
+"YSI58","GBB","2015-11-30",3.5,4.42,9.3,244,NA,NA
+"YSI59","GBB","2015-11-30",4,4.42,9.23,244,NA,NA
+"YSI60","GBB","2015-11-30",4.5,4.42,9.21,244,NA,NA
+"YSI61","GBB","2015-11-30",5,4.42,9.19,244,NA,NA
+"YSI62","GBB","2015-11-30",5.5,4.42,9.15,244,NA,NA
+"YSI63","GBB","2015-11-30",6,4.42,9.1,244,NA,NA
+"YSI64","GBB","2015-11-30",6.5,4.42,9.07,244,NA,NA
+"YSI65","GBB","2015-11-30",7,4.42,9.05,244,NA,NA
+"YSI66","GBC","2015-11-30",0,4.47,10.54,244,NA,NA
+"YSI67","GBC","2015-11-30",0.5,4.45,10.06,244,NA,NA
+"YSI68","GBC","2015-11-30",1,4.43,9.8,244,NA,NA
+"YSI69","GBC","2015-11-30",1.5,4.44,9.62,244,NA,NA
+"YSI70","GBC","2015-11-30",2,4.43,9.5,244,NA,NA
+"YSI71","GBC","2015-11-30",2.5,4.43,9.41,244,NA,NA
+"YSI72","GBC","2015-11-30",3,4.42,9.3,244,NA,NA
+"YSI73","GBC","2015-11-30",3.5,4.43,9.22,244,NA,NA
+"YSI74","GBC","2015-11-30",4,4.43,9.2,244,NA,NA
+"YSI75","GBC","2015-11-30",4.5,4.43,9.22,244,NA,NA
+"YSI76","GBC","2015-11-30",5,4.43,9.24,244,NA,NA
+"YSI77","GBC","2015-11-30",5.5,4.43,9.23,244,NA,NA
+"YSI78","GBC","2015-11-30",6,4.42,9.16,244,NA,NA
+"YSI79","GBC","2015-11-30",6.5,4.42,9.1,244,NA,NA
+"YSI80","GBC","2015-11-30",7,4.42,9.05,244,NA,NA
+"YSI81","RA","2015-12-07",0,6.19,5.47,163,NA,NA
+"YSI82","RA","2015-12-07",0.5,6.17,5.43,163,NA,NA
+"YSI83","RA","2015-12-07",1,6.17,5.43,163,NA,NA
+"YSI84","RA","2015-12-07",1.5,6.16,5.42,163,NA,NA
+"YSI85","RA","2015-12-07",2,6.16,5.39,163,NA,NA
+"YSI86","RA","2015-12-07",2.5,6.15,5.36,163,NA,NA
+"YSI87","RA","2015-12-07",3,6.13,5.34,163,NA,NA
+"YSI88","RA","2015-12-07",3.5,6.05,5.29,163,NA,NA
+"YSI89","RA","2015-12-07",4,6.02,5.15,163,NA,NA
+"YSI90","RA","2015-12-07",4.5,5.98,4.9,163,NA,NA
+"YSI91","RA","2015-12-07",5,5.95,4.72,163,NA,NA
+"YSI92","RA","2015-12-07",5.5,5.93,4.56,163,NA,NA
+"YSI93","RA","2015-12-07",6,5.91,4.41,163,NA,NA
+"YSI94","RA","2015-12-07",6.5,5.65,4.29,164,NA,NA
+"YSI95","RA","2015-12-07",7,5.55,3.79,164,NA,NA
+"YSI96","RA","2015-12-07",7.5,5.45,2.4,165,NA,NA
+"YSI97","RA","2015-12-07",8,5.41,1.56,165,NA,NA
+"YSI98","RA","2015-12-07",8.5,5.35,1.34,165,NA,NA
+"YSI99","RA","2015-12-07",9,5.33,0.7,166,NA,NA
+"YSI100","RB","2015-12-07",0,6.2,5.55,162,NA,NA
+"YSI101","RB","2015-12-07",0.5,6.19,5.55,163,NA,NA
+"YSI102","RB","2015-12-07",1,6.18,5.56,163,NA,NA
+"YSI103","RB","2015-12-07",1.5,6.16,5.52,163,NA,NA
+"YSI104","RB","2015-12-07",2,6.16,5.53,163,NA,NA
+"YSI105","RB","2015-12-07",2.5,6.13,5.55,163,NA,NA
+"YSI106","RB","2015-12-07",3,6.09,5.43,163,NA,NA
+"YSI107","RB","2015-12-07",3.5,6.06,5.33,163,NA,NA
+"YSI108","RB","2015-12-07",4,6.03,5.11,163,NA,NA
+"YSI109","RB","2015-12-07",4.5,5.93,4.82,163,NA,NA
+"YSI110","RB","2015-12-07",5,5.93,4.5,163,NA,NA
+"YSI111","RB","2015-12-07",5.5,5.92,4.27,163,NA,NA
+"YSI112","RB","2015-12-07",6,5.86,4.15,164,NA,NA
+"YSI113","RB","2015-12-07",6.5,5.72,3.75,164,NA,NA
+"YSI114","RB","2015-12-07",7,5.54,2.13,165,NA,NA
+"YSI115","RB","2015-12-07",7.5,5.45,1.29,165,NA,NA
+"YSI116","RB","2015-12-07",8,5.42,1.03,165,NA,NA
+"YSI117","RB","2015-12-07",8.5,5.36,0.98,165,NA,NA
+"YSI118","RB","2015-12-07",9,5.34,0.46,165,NA,NA
+"YSI119","RC","2015-12-07",0,6.21,5.42,163,NA,NA
+"YSI120","RC","2015-12-07",0.5,6.18,5.4,163,NA,NA
+"YSI121","RC","2015-12-07",1,6.15,5.33,163,NA,NA
+"YSI122","RC","2015-12-07",1.5,6.15,5.27,163,NA,NA
+"YSI123","RC","2015-12-07",2,6.13,5.25,163,NA,NA
+"YSI124","RC","2015-12-07",2.5,6.08,5.16,163,NA,NA
+"YSI125","RC","2015-12-07",3,6.08,4.95,163,NA,NA
+"YSI126","RC","2015-12-07",3.5,6.07,5.89,163,NA,NA
+"YSI127","RC","2015-12-07",4,6.02,4.87,163,NA,NA
+"YSI128","RC","2015-12-07",4.5,5.92,4.77,163,NA,NA
+"YSI129","RC","2015-12-07",5,5.9,4.36,163,NA,NA
+"YSI130","RC","2015-12-07",5.5,5.87,4.1,164,NA,NA
+"YSI131","RC","2015-12-07",6,5.85,3.81,164,NA,NA
+"YSI132","RC","2015-12-07",6.5,5.66,2.9,164,NA,NA
+"YSI133","RC","2015-12-07",7,5.62,2.5,164,NA,NA
+"YSI134","RC","2015-12-07",7.5,5.42,1.05,164,NA,NA
+"YSI135","RC","2015-12-07",8,5.39,0.71,165,NA,NA
+"YSI136","RC","2015-12-07",8.5,5.32,0.27,165,NA,NA
+"YSI137","RC","2015-12-07",9,5.29,0.2,165,NA,NA
+"YSI138","GBA","2016-11-21",0,9.21,7.19,164,NA,NA
+"YSI139","GBA","2016-11-21",0.5,8.99,7.22,164,NA,NA
+"YSI140","GBA","2016-11-21",1,8.89,7.08,163,NA,NA
+"YSI141","GBA","2016-11-21",1.5,8.88,6.95,163,NA,NA
+"YSI142","GBA","2016-11-21",2,8.87,6.88,163,NA,NA
+"YSI143","GBA","2016-11-21",2.5,8.87,6.84,163,NA,NA
+"YSI144","GBA","2016-11-21",3,8.86,6.8,163,NA,NA
+"YSI145","GBA","2016-11-21",3.5,8.86,6.77,163,NA,NA
+"YSI146","GBA","2016-11-21",4,8.86,6.75,163,NA,NA
+"YSI147","GBA","2016-11-21",4.5,8.85,6.71,163,NA,NA
+"YSI148","GBA","2016-11-21",5,8.85,6.53,163,NA,NA
+"YSI149","GBA","2016-11-21",5.5,8.85,6.43,163,NA,NA
+"YSI150","GBA","2016-11-21",6,8.85,6.48,163,NA,NA
+"YSI151","GBA","2016-11-21",6.5,8.84,6.45,163,NA,NA
+"YSI152","GBA","2016-11-21",7,8.83,6.22,163,NA,NA
+"YSI153","GBB","2016-11-23",0,8.52,7.6,163,NA,NA
+"YSI154","GBB","2016-11-23",0.5,8.5,10.25,160,NA,NA
+"YSI155","GBB","2016-11-23",1,8.52,8.4,160,NA,NA
+"YSI156","GBB","2016-11-23",1.5,8.52,7.91,162,NA,NA
+"YSI157","GBB","2016-11-23",2,8.52,7.73,162,NA,NA
+"YSI158","GBB","2016-11-23",2.5,8.51,7.67,162,NA,NA
+"YSI159","GBB","2016-11-23",3,8.52,7.62,162,NA,NA
+"YSI160","GBB","2016-11-23",3.5,8.52,7.61,162,NA,NA
+"YSI161","GBB","2016-11-23",4,8.51,7.61,162,NA,NA
+"YSI162","GBB","2016-11-23",4.5,8.51,7.6,162,NA,NA
+"YSI163","GBB","2016-11-23",5,8.51,7.59,162,NA,NA
+"YSI164","GBB","2016-11-23",5.5,8.51,7.58,162,NA,NA
+"YSI165","GBB","2016-11-23",6,8.51,7.59,162,NA,NA
+"YSI166","GBB","2016-11-23",6.5,8.51,7.59,162,NA,NA
+"YSI167","GBB","2016-11-23",7,8.6,7.58,163,NA,NA
+"YSI168","GBC","2016-11-23",0,8.57,8.57,163,NA,NA
+"YSI169","GBC","2016-11-23",0.5,8.56,8.02,162,NA,NA
+"YSI170","GBC","2016-11-23",1,8.54,7.8,162,NA,NA
+"YSI171","GBC","2016-11-23",1.5,8.53,7.75,161,NA,NA
+"YSI172","GBC","2016-11-23",2,8.52,7.66,161,NA,NA
+"YSI173","GBC","2016-11-23",2.5,8.52,7.62,161,NA,NA
+"YSI174","GBC","2016-11-23",3,8.52,7.54,161,NA,NA
+"YSI175","GBC","2016-11-23",3.5,8.52,7.5,161,NA,NA
+"YSI176","GBC","2016-11-23",4,8.51,7.49,161,NA,NA
+"YSI177","GBC","2016-11-23",4.5,8.51,7.48,161,NA,NA
+"YSI178","GBC","2016-11-23",5,8.51,7.46,161,NA,NA
+"YSI179","GBC","2016-11-23",5.5,8.51,7.44,161,NA,NA
+"YSI180","GBC","2016-11-23",6,8.49,7.35,161,NA,NA
+"YSI181","GBC","2016-11-23",6.5,8.48,7.33,161,NA,NA
+"YSI182","GBC","2016-11-23",7,8.49,7.26,161,NA,NA
+"YSI183","RA","2016-11-29",0,7.67,7.66,99,NA,NA
+"YSI184","RA","2016-11-29",0.5,7.65,8.16,102,NA,NA
+"YSI185","RA","2016-11-29",1,7.58,5.84,102,NA,NA
+"YSI186","RA","2016-11-29",1.5,7.56,5.76,102,NA,NA
+"YSI187","RA","2016-11-29",2,7.55,5.72,102,NA,NA
+"YSI188","RA","2016-11-29",2.5,7.54,5.66,102,NA,NA
+"YSI189","RA","2016-11-29",3,7.54,5.66,102,NA,NA
+"YSI190","RA","2016-11-29",3.5,7.53,5.63,102,NA,NA
+"YSI191","RA","2016-11-29",4,7.53,5.6,102,NA,NA
+"YSI192","RA","2016-11-29",4.5,7.52,5.57,102,NA,NA
+"YSI193","RA","2016-11-29",5,7.52,5.56,102,NA,NA
+"YSI194","RA","2016-11-29",5.5,7.52,5.55,102,NA,NA
+"YSI195","RA","2016-11-29",6,7.52,5.35,102,NA,NA
+"YSI196","RA","2016-11-29",6.5,7.48,5.24,102,NA,NA
+"YSI197","RA","2016-11-29",7,7.45,4.94,103,NA,NA
+"YSI198","RA","2016-11-29",7.5,7.31,3.14,108,NA,NA
+"YSI199","RA","2016-11-29",8,6.82,0.72,135,NA,NA
+"YSI200","RA","2016-11-29",8.5,6.76,0.44,142,NA,NA
+"YSI201","RA","2016-11-29",9,6.76,0.28,159,NA,NA
+"YSI202","RB","2016-11-29",0,7.73,6.87,103,NA,NA
+"YSI203","RB","2016-11-29",0.5,7.7,6.26,103,NA,NA
+"YSI204","RB","2016-11-29",1,7.67,5.96,103,NA,NA
+"YSI205","RB","2016-11-29",1.5,7.58,5.76,102,NA,NA
+"YSI206","RB","2016-11-29",2,7.56,5.71,102,NA,NA
+"YSI207","RB","2016-11-29",2.5,7.55,5.67,102,NA,NA
+"YSI208","RB","2016-11-29",3,7.55,5.64,102,NA,NA
+"YSI209","RB","2016-11-29",3.5,7.54,5.64,102,NA,NA
+"YSI210","RB","2016-11-29",4,7.54,5.61,102,NA,NA
+"YSI211","RB","2016-11-29",4.5,7.54,5.58,102,NA,NA
+"YSI212","RB","2016-11-29",5,7.53,5.56,102,NA,NA
+"YSI213","RB","2016-11-29",5.5,7.53,5.56,102,NA,NA
+"YSI214","RB","2016-11-29",6,7.53,5.59,102,NA,NA
+"YSI215","RB","2016-11-29",6.5,7.49,5.57,102,NA,NA
+"YSI216","RB","2016-11-29",7,7.44,5.16,103,NA,NA
+"YSI217","RB","2016-11-29",7.5,7.3,1.39,115,NA,NA
+"YSI218","RB","2016-11-29",8,6.92,0.69,132,NA,NA
+"YSI219","RB","2016-11-29",8.5,6.57,0.48,142,NA,NA
+"YSI220","RB","2016-11-29",9,6.43,0.35,152,NA,NA
+"YSI221","RC","2016-12-07",0,5.57,4.53,99,NA,NA
+"YSI222","RC","2016-12-07",0.5,5.59,4.28,99,NA,NA
+"YSI223","RC","2016-12-07",1,5.59,4.21,99,NA,NA
+"YSI224","RC","2016-12-07",1.5,5.6,4.16,99,NA,NA
+"YSI225","RC","2016-12-07",2,5.6,4.11,99,NA,NA
+"YSI226","RC","2016-12-07",2.5,5.6,4.04,99,NA,NA
+"YSI227","RC","2016-12-07",3,5.6,4.02,99,NA,NA
+"YSI228","RC","2016-12-07",3.5,5.6,4.02,99,NA,NA
+"YSI229","RC","2016-12-07",4,5.59,4.01,99,NA,NA
+"YSI230","RC","2016-12-07",4.5,5.59,4,99,NA,NA
+"YSI231","RC","2016-12-07",5,5.58,4,99,NA,NA
+"YSI232","RC","2016-12-07",5.5,5.58,3.99,99,NA,NA
+"YSI233","RC","2016-12-07",6,5.56,3.97,99,NA,NA
+"YSI234","RC","2016-12-07",6.5,5.54,3.94,99,NA,NA
+"YSI235","RC","2016-12-07",7,5.54,3.9,99,NA,NA
+"YSI236","RC","2016-12-07",7.5,5.51,3.89,99,NA,NA
+"YSI237","RC","2016-12-07",8,5.51,3.87,99,NA,NA
+"YSI238","RC","2016-12-07",8.5,5.53,3.85,104,NA,NA
+"YSI239","RC","2016-12-07",9,5.56,3.73,107,NA,NA
+"YSI240","RC","2016-12-07",9.5,5.74,3.5,117,NA,NA
+"YSI241","GBA","2017-11-28",0,6.79,9.87,162,NA,NA
+"YSI242","GBA","2017-11-28",0.5,6.8,9.61,162,NA,NA
+"YSI243","GBA","2017-11-28",1,6.79,9.57,162,NA,NA
+"YSI244","GBA","2017-11-28",1.5,6.79,9.53,162,NA,NA
+"YSI245","GBA","2017-11-28",2,6.79,9.55,162,NA,NA
+"YSI246","GBA","2017-11-28",2.5,6.79,9.52,162,NA,NA
+"YSI247","GBA","2017-11-28",3,6.78,9.47,162,NA,NA
+"YSI248","GBA","2017-11-28",3.5,6.76,9.4,162,NA,NA
+"YSI249","GBA","2017-11-28",4,6.77,9.25,162,NA,NA
+"YSI250","GBA","2017-11-28",4.5,6.76,9.26,162,NA,NA
+"YSI251","GBA","2017-11-28",5,6.76,9.24,162,NA,NA
+"YSI252","GBA","2017-11-28",5.5,6.75,9.2,162,NA,NA
+"YSI253","GBA","2017-11-28",6,6.69,9.13,164,NA,NA
+"YSI254","GBB","2017-11-28",0,6.79,10.53,159,NA,NA
+"YSI255","GBB","2017-11-28",0.5,6.8,10.14,159,NA,NA
+"YSI256","GBB","2017-11-28",1,6.8,9.96,159,NA,NA
+"YSI257","GBB","2017-11-28",1.5,6.8,9.81,159,NA,NA
+"YSI258","GBB","2017-11-28",2,6.8,9.69,159,NA,NA
+"YSI259","GBB","2017-11-28",2.5,6.8,9.64,159,NA,NA
+"YSI260","GBB","2017-11-28",3,6.79,9.61,159,NA,NA
+"YSI261","GBB","2017-11-28",3.5,6.78,9.54,159,NA,NA
+"YSI262","GBB","2017-11-28",4,6.79,9.33,159,NA,NA
+"YSI263","GBB","2017-11-28",4.5,6.79,9.32,159,NA,NA
+"YSI264","GBB","2017-11-28",5,6.79,9.32,159,NA,NA
+"YSI265","GBB","2017-11-28",5.5,6.77,9.31,159,NA,NA
+"YSI266","GBC","2017-11-28",0,6.79,10.33,159,NA,NA
+"YSI267","GBC","2017-11-28",0.5,6.8,9.89,159,NA,NA
+"YSI268","GBC","2017-11-28",1,6.8,9.83,159,NA,NA
+"YSI269","GBC","2017-11-28",1.5,6.8,9.76,159,NA,NA
+"YSI270","GBC","2017-11-28",2,6.79,9.67,159,NA,NA
+"YSI271","GBC","2017-11-28",2.5,6.79,9.59,159,NA,NA
+"YSI272","GBC","2017-11-28",3,6.79,9.59,159,NA,NA
+"YSI273","GBC","2017-11-28",3.5,6.79,9.56,159,NA,NA
+"YSI274","GBC","2017-11-28",4,6.79,9.55,159,NA,NA
+"YSI275","GBC","2017-11-28",4.5,6.78,9.52,159,NA,NA
+"YSI276","GBC","2017-11-28",5,6.78,9.51,159,NA,NA
+"YSI277","GBC","2017-11-28",5.5,6.75,9.37,159,NA,NA
+"YSI278","RA","2017-11-29",0,6.7,9.52,103,NA,NA
+"YSI279","RA","2017-11-29",0.5,6.7,9.08,103,NA,NA
+"YSI280","RA","2017-11-29",1,6.7,9.7,103,NA,NA
+"YSI281","RA","2017-11-29",1.5,6.7,9.5,103,NA,NA
+"YSI282","RA","2017-11-29",2,6.7,9.43,103,NA,NA
+"YSI283","RA","2017-11-29",2.5,6.69,9.42,103,NA,NA
+"YSI284","RA","2017-11-29",3,6.7,9.41,103,NA,NA
+"YSI285","RA","2017-11-29",3.5,6.69,9.39,103,NA,NA
+"YSI286","RA","2017-11-29",4,6.69,9.38,103,NA,NA
+"YSI287","RA","2017-11-29",4.5,6.69,9.37,103,NA,NA
+"YSI288","RA","2017-11-29",5,6.69,9.37,103,NA,NA
+"YSI289","RA","2017-11-29",5.5,6.67,9.35,103,NA,NA
+"YSI290","RA","2017-11-29",6,6.58,8.16,105,NA,NA
+"YSI291","RA","2017-11-29",6.5,6.55,7.21,105,NA,NA
+"YSI292","RA","2017-11-29",7,6.53,6.22,105,NA,NA
+"YSI293","RA","2017-11-29",7.5,6.45,3.35,111,NA,NA
+"YSI294","RA","2017-11-29",8,6.34,2.29,121,NA,NA
+"YSI295","RA","2017-11-29",8.5,6.27,1.55,126,NA,NA
+"YSI296","RA","2017-11-29",9,6.17,1.22,136,NA,NA
+"YSI297","RB","2017-11-29",0,6.7,9.81,102,NA,NA
+"YSI298","RB","2017-11-29",0.5,6.7,9.78,102,NA,NA
+"YSI299","RB","2017-11-29",1,6.7,9.73,102,NA,NA
+"YSI300","RB","2017-11-29",1.5,6.7,9.66,102,NA,NA
+"YSI301","RB","2017-11-29",2,6.7,9.62,102,NA,NA
+"YSI302","RB","2017-11-29",2.5,6.69,9.6,102,NA,NA
+"YSI303","RB","2017-11-29",3,6.69,9.57,102,NA,NA
+"YSI304","RB","2017-11-29",3.5,6.69,9.55,102,NA,NA
+"YSI305","RB","2017-11-29",4,6.69,9.54,102,NA,NA
+"YSI306","RB","2017-11-29",4.5,6.69,9.51,102,NA,NA
+"YSI307","RB","2017-11-29",5,6.68,9.46,102,NA,NA
+"YSI308","RB","2017-11-29",5.5,6.67,9.21,103,NA,NA
+"YSI309","RB","2017-11-29",6,6.67,9.12,103,NA,NA
+"YSI310","RB","2017-11-29",6.5,6.55,8.82,104,NA,NA
+"YSI311","RB","2017-11-29",7,6.53,7.62,105,NA,NA
+"YSI312","RB","2017-11-29",7.5,6.44,3.39,111,NA,NA
+"YSI313","RB","2017-11-29",8,6.35,2.02,119,NA,NA
+"YSI314","RB","2017-11-29",8.5,6.31,1.17,123,NA,NA
+"YSI315","RB","2017-11-29",9,6.17,0.96,133,NA,NA
+"YSI316","RC","2017-11-29",0,6.72,9.82,103,NA,NA
+"YSI317","RC","2017-11-29",0.5,6.72,9.77,103,NA,NA
+"YSI318","RC","2017-11-29",1,6.71,9.74,103,NA,NA
+"YSI319","RC","2017-11-29",1.5,6.7,9.6,102,NA,NA
+"YSI320","RC","2017-11-29",2,6.7,9.54,102,NA,NA
+"YSI321","RC","2017-11-29",2.5,6.69,9.41,102,NA,NA
+"YSI322","RC","2017-11-29",3,6.68,9.36,102,NA,NA
+"YSI323","RC","2017-11-29",3.5,6.68,9.31,102,NA,NA
+"YSI324","RC","2017-11-29",4,6.68,9.28,102,NA,NA
+"YSI325","RC","2017-11-29",4.5,6.67,9.26,102,NA,NA
+"YSI326","RC","2017-11-29",5,6.67,9.26,102,NA,NA
+"YSI327","RC","2017-11-29",5.5,6.67,9.27,103,NA,NA
+"YSI328","RC","2017-11-29",6,6.62,9.21,104,NA,NA
+"YSI329","RC","2017-11-29",6.5,6.59,8.32,104,NA,NA
+"YSI330","RC","2017-11-29",7,6.54,7.23,105,NA,NA
+"YSI331","RC","2017-11-29",7.5,6.44,4.82,110,NA,NA
+"YSI332","RC","2017-11-29",8,6.36,3.54,118,NA,NA
+"YSI333","RC","2017-11-29",8.5,6.27,1.95,125,NA,NA
+"YSI334","RC","2017-11-29",9,6.19,1.46,138,NA,NA
+"YSI335","GBA","2018-11-19",0,8.13,5.48,179,NA,NA
+"YSI336","GBA","2018-11-19",0.5,7.88,5.15,178,NA,NA
+"YSI337","GBA","2018-11-19",1,7.75,4.75,177,NA,NA
+"YSI338","GBA","2018-11-19",1.5,7.74,4.62,177,NA,NA
+"YSI339","GBA","2018-11-19",2,7.74,4.5,177,NA,NA
+"YSI340","GBA","2018-11-19",2.5,7.73,4.42,177,NA,NA
+"YSI341","GBA","2018-11-19",3,7.73,4.36,177,NA,NA
+"YSI342","GBA","2018-11-19",3.5,7.73,4.3,177,NA,NA
+"YSI343","GBA","2018-11-19",4,7.71,4.25,177,NA,NA
+"YSI344","GBA","2018-11-19",4.5,7.66,4.15,177,NA,NA
+"YSI345","GBA","2018-11-19",5,7.65,4,177,NA,NA
+"YSI346","GBA","2018-11-19",5.5,7.61,4.06,177,NA,NA
+"YSI347","GBA","2018-11-19",6,7.48,4.34,176,NA,NA
+"YSI348","GBA","2018-11-19",6.5,7.45,4,176,NA,NA
+"YSI349","GBA","2018-11-19",7,7.58,2.01,211,"Hit bottom at 7m","Hit bottom at 7m"
+"YSI350","GBB","2018-11-19",0,8.25,5.44,179,NA,NA
+"YSI351","GBB","2018-11-19",0.5,8.16,5.31,178,NA,NA
+"YSI352","GBB","2018-11-19",1,7.8,5.03,176,NA,NA
+"YSI353","GBB","2018-11-19",1.5,7.74,4.74,176,NA,NA
+"YSI354","GBB","2018-11-19",2,7.72,4.65,176,NA,NA
+"YSI355","GBB","2018-11-19",2.5,7.71,4.6,176,NA,NA
+"YSI356","GBB","2018-11-19",3,7.7,4.59,176,NA,NA
+"YSI357","GBB","2018-11-19",3.5,7.69,4.55,176,NA,NA
+"YSI358","GBB","2018-11-19",4,7.68,4.52,176,NA,NA
+"YSI359","GBB","2018-11-19",4.5,7.61,4.53,176,NA,NA
+"YSI360","GBB","2018-11-19",5,7.53,4.57,175,NA,NA
+"YSI361","GBB","2018-11-19",5.5,8.21,1.29,175,"Hit bottom","Hit bottom"
+"YSI362","GBC","2018-11-19",0,8.61,7.31,181,NA,NA
+"YSI363","GBC","2018-11-19",0.5,7.94,5.75,178,NA,NA
+"YSI364","GBC","2018-11-19",1,7.76,5.01,177,NA,NA
+"YSI365","GBC","2018-11-19",1.5,7.73,4.67,177,NA,NA
+"YSI366","GBC","2018-11-19",2,7.72,4.4,177,NA,NA
+"YSI367","GBC","2018-11-19",2.5,7.71,4.37,176,NA,NA
+"YSI368","GBC","2018-11-19",3,7.7,4.41,176,NA,NA
+"YSI369","GBC","2018-11-19",3.5,7.68,4.48,176,NA,NA
+"YSI370","GBC","2018-11-19",4,7.66,4.5,176,NA,NA
+"YSI371","GBC","2018-11-19",4.5,7.99,3.38,183,"Hit bottom","Hit bottom"
+"YSI372","RA","2018-12-10",0,5.53,15.56,111,"DO is jumping around within 1.00mg/L. Decided not to record as sonde was showing DO%ages well over 100%.","DO is jumping around within 1.00mg/L. Decided not to record as sonde was showing DO%ages well over 100%."
+"YSI373","RA","2018-12-10",0.5,5.42,16.39,110,"DO is jumping around within 1.00mg/L. Decided not to record as sonde was showing DO%ages well over 100%.","DO is jumping around within 1.00mg/L. Decided not to record as sonde was showing DO%ages well over 100%."
+"YSI374","RA","2018-12-10",1,5.37,NA,110,NA,NA
+"YSI375","RA","2018-12-10",1.5,5.34,NA,110,NA,NA
+"YSI376","RA","2018-12-10",2,5.34,NA,110,NA,NA
+"YSI377","RA","2018-12-10",2.5,5.34,NA,110,NA,NA
+"YSI378","RA","2018-12-10",3,5.33,NA,110,NA,NA
+"YSI379","RA","2018-12-10",3.5,5.33,NA,110,NA,NA
+"YSI380","RA","2018-12-10",4,5.34,NA,110,NA,NA
+"YSI381","RA","2018-12-10",4.5,5.34,NA,110,NA,NA
+"YSI382","RA","2018-12-10",5,5.34,NA,110,NA,NA
+"YSI383","RA","2018-12-10",5.5,5.33,NA,110,NA,NA
+"YSI384","RA","2018-12-10",6,5.24,NA,110,NA,NA
+"YSI385","RA","2018-12-10",6.5,5.22,NA,110,NA,NA
+"YSI386","RA","2018-12-10",7,5.2,NA,110,NA,NA
+"YSI387","RA","2018-12-10",7.5,5.18,NA,110,NA,NA
+"YSI388","RA","2018-12-10",8,5.18,NA,110,NA,NA
+"YSI389","RA","2018-12-10",8.5,5.23,NA,115,NA,NA
+"YSI390","RA","2018-12-10",9,5.57,NA,182,NA,NA
+"YSI391","RA","2018-12-11",9.5,5.67,NA,252,"Approx bottom","Approx bottom"
+"YSI392","RB","2018-12-10",0,5.6,NA,111,NA,NA
+"YSI393","RB","2018-12-10",0.5,5.47,NA,110,NA,NA
+"YSI394","RB","2018-12-10",1,5.37,10.68,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI395","RB","2018-12-10",1.5,5.35,10.46,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI396","RB","2018-12-10",2,5.34,10.22,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI397","RB","2018-12-10",2.5,5.33,10.21,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI398","RB","2018-12-10",3,5.32,9.81,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI399","RB","2018-12-10",3.5,5.31,9.73,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI400","RB","2018-12-10",4,5.29,9.66,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI401","RB","2018-12-10",4.5,5.28,9.52,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI402","RB","2018-12-10",5,5.28,9.36,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI403","RB","2018-12-10",5.5,5.25,9.24,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI404","RB","2018-12-10",6,5.24,8.83,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI405","RB","2018-12-10",6.5,5.22,8.7,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI406","RB","2018-12-10",7,5.22,8.24,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI407","RB","2018-12-10",7.5,5.21,8.14,109,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI408","RB","2018-12-10",8,5.18,7.84,110,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI409","RB","2018-12-10",8.5,5.23,7.02,121,"At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt!","At station B, Do values were more stable and less than 100% therefore they were recorded. Take these values with a grain of salt"
+"YSI410","RB","2018-12-10",9,5.44,7.67,169,"Bottom.","Bottom."
+"YSI411","RC","2018-12-10",0,5.62,12.09,110,NA,NA
+"YSI412","RC","2018-12-10",0.5,5.49,10.71,109,NA,NA
+"YSI413","RC","2018-12-10",1,5.46,9.92,109,NA,NA
+"YSI414","RC","2018-12-10",1.5,5.35,9.07,109,NA,NA
+"YSI415","RC","2018-12-10",2,5.34,8.56,109,NA,NA
+"YSI416","RC","2018-12-10",2.5,5.34,8.35,109,NA,NA
+"YSI417","RC","2018-12-10",3,5.29,7.64,109,NA,NA
+"YSI418","RC","2018-12-10",3.5,5.28,7.45,109,NA,NA
+"YSI419","RC","2018-12-10",4,5.28,7.37,109,NA,NA
+"YSI420","RC","2018-12-10",4.5,5.28,7.21,109,NA,NA
+"YSI421","RC","2018-12-10",5,5.27,7.1,109,NA,NA
+"YSI422","RC","2018-12-10",5.5,5.25,6.97,109,NA,NA
+"YSI423","RC","2018-12-10",6,5.24,6.8,109,NA,NA
+"YSI424","RC","2018-12-10",6.5,5.24,6.59,109,NA,NA
+"YSI425","RC","2018-12-10",7,5.21,6.34,109,NA,NA
+"YSI426","RC","2018-12-10",7.5,5.2,6.08,109,NA,NA
+"YSI427","RC","2018-12-10",8,5.18,5.88,109,NA,NA
+"YSI428","RC","2018-12-10",8.5,5.24,5.5,123,"Bottom.","Bottom."
+"YSI429","RA","2019-12-02",0,4.7,4.7,162.1,NA,NA
+"YSI430","RA","2019-12-02",0.5,4.7,4.78,162.2,NA,NA
+"YSI431","RA","2019-12-02",1,4.7,4.62,162.1,NA,NA
+"YSI432","RA","2019-12-02",1.5,4.7,4.6,162.2,NA,NA
+"YSI433","RA","2019-12-02",2,4.6,4.62,162.2,NA,NA
+"YSI434","RA","2019-12-02",2.5,4.6,4.54,162.1,NA,NA
+"YSI435","RA","2019-12-02",3,4.6,4.56,162.1,NA,NA
+"YSI436","RA","2019-12-02",3.5,4.6,4.6,162.2,NA,NA
+"YSI437","RA","2019-12-02",4,4.6,4.44,162.2,NA,NA
+"YSI438","RA","2019-12-02",4.5,4.6,4.59,162.2,NA,NA
+"YSI439","RA","2019-12-02",5,4.6,4.47,162.2,NA,NA
+"YSI440","RA","2019-12-02",5.5,4.6,4.52,162.2,NA,NA
+"YSI441","RA","2019-12-02",6,4.6,4.56,162.2,NA,NA
+"YSI442","RA","2019-12-02",6.5,4.6,4.61,162.2,NA,NA
+"YSI443","RA","2019-12-02",7,4.6,4.55,162.2,NA,NA
+"YSI444","RA","2019-12-02",7.5,4.6,4.55,162.3,NA,NA
+"YSI445","RA","2019-12-02",8,4.6,4.5,162.3,NA,NA
+"YSI446","RA","2019-12-02",8.5,4.6,4.55,162.3,NA,NA
+"YSI447","RA","2019-12-02",9,4.5,4.2,164,NA,NA
+"YSI448","RB","2019-12-02",0,4.7,4.58,162.1,NA,NA
+"YSI449","RB","2019-12-02",0.5,4.7,4.58,162.2,NA,NA
+"YSI450","RB","2019-12-02",1,4.7,4.71,162.1,NA,NA
+"YSI451","RB","2019-12-02",1.5,4.7,4.66,162.1,NA,NA
+"YSI452","RB","2019-12-02",2,4.7,4.7,162.1,NA,NA
+"YSI453","RB","2019-12-02",2.5,4.6,4.65,162.1,NA,NA
+"YSI454","RB","2019-12-02",3,4.6,4.55,162.1,NA,NA
+"YSI455","RB","2019-12-02",3.5,4.6,4.53,162.2,NA,NA
+"YSI456","RB","2019-12-02",4,4.6,4.5,162.2,NA,NA
+"YSI457","RB","2019-12-02",4.5,4.6,4.48,162.1,NA,NA
+"YSI458","RB","2019-12-02",5,4.6,4.45,162.2,NA,NA
+"YSI459","RB","2019-12-02",5.5,4.6,4.54,162.2,NA,NA
+"YSI460","RB","2019-12-02",6,4.6,4.4,162.3,NA,NA
+"YSI461","RB","2019-12-02",6.5,4.6,4.37,162.4,NA,NA
+"YSI462","RB","2019-12-02",7,4.6,4.32,162.4,NA,NA
+"YSI463","RB","2019-12-02",7.5,4.6,4.1,162.4,NA,NA
+"YSI464","RB","2019-12-02",8,4.6,3.92,162.6,NA,NA
+"YSI465","RB","2019-12-02",8.5,4.5,4.04,163.1,NA,NA
+"YSI466","RB","2019-12-02",9,NA,NA,NA,"Didn't record at 9m","Didn't record at 9m"
+"YSI467","RC","2019-12-02",0,4.7,4.68,162,NA,NA
+"YSI468","RC","2019-12-02",0.5,4.7,4.6,162,NA,NA
+"YSI469","RC","2019-12-02",1,4.7,4.67,162,NA,NA
+"YSI470","RC","2019-12-02",1.5,4.7,4.57,162.1,NA,NA
+"YSI471","RC","2019-12-02",2,4.7,4.62,162.1,NA,NA
+"YSI472","RC","2019-12-02",2.5,4.7,4.59,162,NA,NA
+"YSI473","RC","2019-12-02",3,4.7,4.6,162.1,NA,NA
+"YSI474","RC","2019-12-02",3.5,4.7,4.75,162.1,NA,NA
+"YSI475","RC","2019-12-02",4,4.6,4.53,162.1,NA,NA
+"YSI476","RC","2019-12-02",4.5,4.6,4.6,162.1,NA,NA
+"YSI477","RC","2019-12-02",5,4.6,4.49,162.1,NA,NA
+"YSI478","RC","2019-12-02",5.5,4.6,4.58,162.1,NA,NA
+"YSI479","RC","2019-12-02",6,4.6,4.51,162.1,NA,NA
+"YSI480","RC","2019-12-02",6.5,4.6,4.61,162.1,NA,NA
+"YSI481","RC","2019-12-02",7,4.6,4.62,162.1,NA,NA
+"YSI482","RC","2019-12-02",7.5,4.6,4.59,162.1,NA,NA
+"YSI483","RC","2019-12-02",8,4.6,4.5,162.1,NA,NA
+"YSI484","RC","2019-12-02",8.5,4.6,3.5,163,NA,NA
+"YSI485","RC","2019-12-02",9,4.6,1.6,209.4,"Didn't feel sonde hit bottom. DO mg/L value ""1.60 and dropping""","Didn't feel sonde hit bottom. DO mg/L value ""1.60 and dropping"""
+"YSI486","GBA","2019-12-03",0,3.9,8.7,244,NA,NA
+"YSI487","GBA","2019-12-03",0.5,3.9,8.55,244,NA,NA
+"YSI488","GBA","2019-12-03",1,3.9,8.51,244,NA,NA
+"YSI489","GBA","2019-12-03",1.5,3.8,8.53,244.2,NA,NA
+"YSI490","GBA","2019-12-03",2,3.8,8.45,244.1,NA,NA
+"YSI491","GBA","2019-12-03",2.5,3.9,8.57,244.1,NA,NA
+"YSI492","GBA","2019-12-03",3,3.8,8.53,244,NA,NA
+"YSI493","GBA","2019-12-03",3.5,3.8,8.42,244.3,NA,NA
+"YSI494","GBA","2019-12-03",4,3.8,8.27,244.3,NA,NA
+"YSI495","GBA","2019-12-03",4.5,3.9,7.95,244.4,NA,NA
+"YSI496","GBA","2019-12-03",5,3.9,8.03,244.2,NA,NA
+"YSI497","GBA","2019-12-03",5.5,3.8,8.06,244.3,NA,NA
+"YSI498","GBA","2019-12-03",6,3.9,7.77,244.5,NA,NA
+"YSI499","GBA","2019-12-03",6.5,3.9,2.3,283.8,NA,NA
+"YSI500","GBA","2019-12-03",7,4.9,0.53,287.7,"""Hit bottom at 8m"". On the first try at Greenburn Station A there was a 1.0 degree celsius difference between 6.0m and 7.0m (3.9 degrees to 4.9 degrees) Tried measuring at these depths again and got similar values. Decided to carry on with sampling and the two other profiles (Stations B and C) were well within the threshold of not more than 1 degree celsius temperature change over a 1m distance.","""Hit bottom at 8m"". On the first try at Greenburn Station A there was a 1.0 degree Celsius difference between 6.0m and 7.0m (3.9 degrees to 4.9 degrees) Tried measuring at these depths again and got similar values. Decided to carry on with sampling and the two other profiles (Stations B and C) were well within the threshold of not more than 1 degree Celsius temperature change over a 1m distance."
+"YSI501","GBB","2019-12-03",0,3.9,8.82,243.8,NA,NA
+"YSI502","GBB","2019-12-03",0.5,3.9,8.68,244,NA,NA
+"YSI503","GBB","2019-12-03",1,3.9,8.63,244,NA,NA
+"YSI504","GBB","2019-12-03",1.5,3.9,8.5,243.9,NA,NA
+"YSI505","GBB","2019-12-03",2,3.9,8.43,244.1,NA,NA
+"YSI506","GBB","2019-12-03",2.5,3.9,8.14,244.2,NA,NA
+"YSI507","GBB","2019-12-03",3,3.9,7.89,244.2,NA,NA
+"YSI508","GBB","2019-12-03",3.5,3.9,7.9,244.4,NA,NA
+"YSI509","GBB","2019-12-03",4,3.9,8.26,244.3,NA,NA
+"YSI510","GBB","2019-12-03",4.5,3.9,7.5,244.8,NA,NA
+"YSI511","GBB","2019-12-03",5,3.9,7.33,244.9,NA,NA
+"YSI512","GBB","2019-12-03",5.5,3.9,7.44,245.2,NA,NA
+"YSI513","GBB","2019-12-03",6,3.9,7.24,245.2,NA,NA
+"YSI514","GBB","2019-12-03",6.5,4.1,5.41,246,NA,NA
+"YSI515","GBB","2019-12-03",7,4.4,4.86,284.1,"* MD 2019-12-04: We didn't ""feel"" bottom on this profile but looking at conductivity and DO and temperature values I would guess that the sonde hit bottom at around 7m","* MD 2019-12-04: We didn't ""feel"" bottom on this profile but looking at conductivity and DO and temperature values I would guess that the sonde hit bottom at around 7m"
+"YSI516","GBB","2019-12-03",7.5,4.5,4.72,284.1,"* MD 2019-12-04: We didn't ""feel"" bottom on this profile but looking at conductivity and DO and temperature values I would guess that the sonde hit bottom at around 7m","* MD 2019-12-04: We didn't ""feel"" bottom on this profile but looking at conductivity and DO and temperature values I would guess that the sonde hit bottom at around 7m"
+"YSI517","GBB","2019-12-03",8,4.6,4.6,283.8,"* MD 2019-12-04: We didn't ""feel"" bottom on this profile but looking at conductivity and DO and temperature values I would guess that the sonde hit bottom at around 7m","* MD 2019-12-04: We didn't ""feel"" bottom on this profile but looking at conductivity and DO and temperature values I would guess that the sonde hit bottom at around 7m"
+"YSI518","GBB","2019-12-03",8.5,4.6,4.5,283.9,"* MD 2019-12-04: We didn't ""feel"" bottom on this profile but looking at conductivity and DO and temperature values I would guess that the sonde hit bottom at around 7m","* MD 2019-12-04: We didn't ""feel"" bottom on this profile but looking at conductivity and DO and temperature values I would guess that the sonde hit bottom at around 7m"
+"YSI519","GBB","2019-12-03",9,4.6,4.38,283.8,"9m is the end of the cord. * MD 2019-12-04: We didn't ""feel"" bottom on this profile but looking at conductivity and DO and temperature values I would guess that the sonde hit bottom at around 7m","9m is the end of the cord. * MD 2019-12-04: We didn't ""feel"" bottom on this profile but looking at conductivity and DO and temperature values I would guess that the sonde hit bottom at around 7m"
+"YSI520","GBC","2019-12-03",0,3.9,8.46,243.7,NA,NA
+"YSI521","GBC","2019-12-03",0.5,3.9,8.39,244.1,NA,NA
+"YSI522","GBC","2019-12-03",1,3.9,8.35,244.1,NA,NA
+"YSI523","GBC","2019-12-03",1.5,3.9,8.4,244.1,NA,NA
+"YSI524","GBC","2019-12-03",2,3.9,8.26,244,NA,NA
+"YSI525","GBC","2019-12-03",2.5,3.9,7.94,244.5,NA,NA
+"YSI526","GBC","2019-12-03",3,3.9,7.91,244.6,NA,NA
+"YSI527","GBC","2019-12-03",3.5,3.9,7.65,244.6,NA,NA
+"YSI528","GBC","2019-12-03",4,3.9,7.67,244.9,NA,NA
+"YSI529","GBC","2019-12-03",4.5,3.9,7.59,244.9,NA,NA
+"YSI530","GBC","2019-12-03",5,3.9,7.51,244.9,NA,NA
+"YSI531","GBC","2019-12-03",5.5,3.9,7.45,245,NA,NA
+"YSI532","GBC","2019-12-03",6,3.9,7.52,244.8,NA,NA
+"YSI533","GBC","2019-12-03",6.5,4,6.62,246.1,NA,NA
+"YSI534","GBC","2019-12-03",7,4,3.88,257.8,NA,NA
+"YSI535","RA","2018-11-20",0,8.29,6.37,126,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI536","RA","2018-11-20",0.5,7.95,6.41,125,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI537","RA","2018-11-20",1,7.85,6.33,124,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI538","RA","2018-11-20",1.5,7.8,6.05,124,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI539","RA","2018-11-20",2,7.8,5.98,124,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI540","RA","2018-11-20",2.5,7.79,5.87,124,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI541","RA","2018-11-20",3,7.79,5.8,124,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI542","RA","2018-11-20",3.5,7.78,5.76,124,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI543","RA","2018-11-20",4,7.78,5.72,124,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI544","RA","2018-11-20",4.5,7.76,5.68,124,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI545","RA","2018-11-20",5,7.74,5.61,124,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI546","RA","2018-11-20",5.5,7.68,5.19,124,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI547","RA","2018-11-20",6,7.52,4.35,125,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI548","RA","2018-11-20",6.5,7.18,0.81,133,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI549","RA","2018-11-20",7,6.33,0.37,139,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI550","RA","2018-11-20",7.5,5.97,0.22,151,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI551","RA","2018-11-20",8,5.74,0.19,170,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI552","RA","2018-11-20",8.5,5.67,0.17,184,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI553","RA","2018-11-20",9,5.62,0.16,197,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI554","RA","2018-11-20",9.5,5.61,0.17,216,"""9.54m = max depth"" Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","""9.54m = max depth"" Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI555","RC","2018-11-20",0,8.13,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI556","RC","2018-11-20",0.5,7.88,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI557","RC","2018-11-20",1,7.82,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI558","RC","2018-11-20",1.5,NA,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI559","RC","2018-11-20",2,7.79,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI560","RC","2018-11-20",2.5,NA,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI561","RC","2018-11-20",3,7.78,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI562","RC","2018-11-20",3.5,NA,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI563","RC","2018-11-20",4,7.78,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI564","RC","2018-11-20",4.5,NA,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI565","RC","2018-11-20",5,7.73,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI566","RC","2018-11-20",5.5,NA,NA,NA,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI567","RC","2018-11-20",6,7.59,5.06,125,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI568","RC","2018-11-20",6.5,7.19,0.82,132,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI569","RC","2018-11-20",7,6.39,0.41,139,"Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI570","RC","2018-11-20",7.5,6.09,0.29,153,"""Hit bottom at 7.8m"" Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C.","""Hit bottom at 7.8m"" Lake determined to be still stratified based on temperature values between 6.0m and 7.5m (>1 degree C change over 1m). Therefore sampling was not continued and lake was resampled later in 2018. Complete chemistry profile taken at Station A and partial profile taken at station C."
+"YSI571","RA","2021-12-13",0,5.1,1.92,144.3,NA,NA
+"YSI572","RA","2021-12-13",0.5,5,0.73,144.6,NA,NA
+"YSI573","RA","2021-12-13",1,5,1.35,144.4,NA,NA
+"YSI574","RA","2021-12-13",1.5,5,1.53,144.6,NA,NA
+"YSI575","RA","2021-12-13",2,5,1.12,144.6,NA,NA
+"YSI576","RA","2021-12-13",2.5,5,1.07,144.4,NA,NA
+"YSI577","RA","2021-12-13",3,5,0.21,144.4,NA,NA
+"YSI578","RA","2021-12-13",3.5,5,0.1,144.4,NA,NA
+"YSI579","RA","2021-12-13",4,5,0.07,144.4,NA,NA
+"YSI580","RA","2021-12-13",4.5,5,0.06,144.4,NA,NA
+"YSI581","RA","2021-12-13",5,5,0.2,144.6,NA,NA
+"YSI582","RA","2021-12-13",5.5,5,0.12,144.4,NA,NA
+"YSI583","RA","2021-12-13",6,5,0.03,144.7,NA,NA
+"YSI584","RA","2021-12-13",6.5,5.1,0.08,146.9,NA,NA
+"YSI585","RA","2021-12-13",7,5.2,0.13,147.4,NA,NA
+"YSI586","RB","2021-12-13",0,5.1,5.45,144,NA,NA
+"YSI587","RB","2021-12-13",0.5,5.1,5.26,144.3,NA,NA
+"YSI588","RB","2021-12-13",1,5.1,5.02,144.2,NA,NA
+"YSI589","RB","2021-12-13",1.5,5.1,4.88,144.3,NA,NA
+"YSI590","RB","2021-12-13",2,5.1,4.8,144.3,NA,NA
+"YSI591","RB","2021-12-13",2.5,5.1,4.77,144.3,NA,NA
+"YSI592","RB","2021-12-13",3,5.1,4.7,144.3,NA,NA
+"YSI593","RB","2021-12-13",3.5,5.1,0.63,144.3,"bottom?","bottom?"
+"YSI594","RB","2021-12-13",4,5,4.32,144.3,NA,NA
+"YSI595","RB","2021-12-13",4.5,5,4.44,144.4,NA,NA
+"YSI596","RB","2021-12-13",5,5,4.43,144.4,NA,NA
+"YSI597","RB","2021-12-13",5.5,5,4.47,144.4,NA,NA
+"YSI598","RB","2021-12-13",6,5,4.52,144.3,NA,NA
+"YSI599","RB","2021-12-13",6.5,5,4.13,144.4,NA,NA
+"YSI600","RB","2021-12-13",7,5,4.28,144.3,NA,NA
+"YSI601","RB","2021-12-13",7.5,5,0.34,144.4,"bottom","bottom"
+"YSI602","RC","2021-12-13",0,5.1,0.44,144.3,NA,NA
+"YSI603","RC","2021-12-13",0.5,5,0.24,144.2,NA,NA
+"YSI604","RC","2021-12-13",1,5.1,0.19,144.4,NA,NA
+"YSI605","RC","2021-12-13",1.5,5,4.88,144.6,NA,NA
+"YSI606","RC","2021-12-13",2,5,4.77,144,NA,NA
+"YSI607","RC","2021-12-13",2.5,5,4.72,144.2,NA,NA
+"YSI608","RC","2021-12-13",3,5,4.73,144.3,NA,NA
+"YSI609","RC","2021-12-13",3.5,5,4.54,144.3,NA,NA
+"YSI610","RC","2021-12-13",4,5,4.52,144.3,NA,NA
+"YSI611","RC","2021-12-13",4.5,5,4.54,144.3,NA,NA
+"YSI612","RC","2021-12-13",5,5,4.51,144.2,NA,NA
+"YSI613","RC","2021-12-13",5.5,5,4.47,144.2,NA,NA
+"YSI614","RC","2021-12-13",6,5,4.49,144.4,NA,NA
+"YSI615","RC","2021-12-13",6.5,5,4.43,144.3,NA,NA
+"YSI616","RC","2021-12-13",7,5,4.34,144.3,NA,NA
+"YSI617","RC","2021-12-13",7.5,5,4.32,144.4,NA,NA
+"YSI618","RC","2021-12-13",8,5,4.33,144.4,NA,NA
+"YSI619","RC","2021-12-13",8.5,5,4.37,144.5,NA,NA
+"YSI620","RC","2021-12-13",9,5,4.3,146.7,"Likely touched bottom here, confirmed by 9.5 readings","Likely touched bottom here, confirmed by 9.5 readings"
+"YSI621","RC","2021-12-13",9.5,5,3.4,159.2,NA,NA
+"YSI622","GBA","2021-12-14",0,4.7,8.66,215,NA,NA
+"YSI623","GBA","2021-12-14",0.5,4.7,8.56,215,NA,NA
+"YSI624","GBA","2021-12-14",1,4.7,8.43,215,NA,NA
+"YSI625","GBA","2021-12-14",1.5,4.7,8.6,215.1,NA,NA
+"YSI626","GBA","2021-12-14",2,4.7,8.45,215,NA,NA
+"YSI627","GBA","2021-12-14",2.5,4.7,8.54,215,NA,NA
+"YSI628","GBA","2021-12-14",3,4.7,8.56,215.1,NA,NA
+"YSI629","GBA","2021-12-14",3.5,4.7,8.33,215.1,NA,NA
+"YSI630","GBA","2021-12-14",4,4.7,8.43,215,NA,NA
+"YSI631","GBA","2021-12-14",4.5,4.7,8.46,215.1,NA,NA
+"YSI632","GBA","2021-12-14",5,4.7,8.42,214.8,NA,NA
+"YSI633","GBA","2021-12-14",5.5,4.8,7.92,214.5,"bottom","bottom"
+"YSI634","GBB","2021-12-14",0,4.8,9.11,215.1,NA,NA
+"YSI635","GBB","2021-12-14",0.5,4.7,8.83,215.2,NA,NA
+"YSI636","GBB","2021-12-14",1,4.8,8.7,215.2,NA,NA
+"YSI637","GBB","2021-12-14",1.5,4.7,8.22,215.2,NA,NA
+"YSI638","GBB","2021-12-14",2,4.7,8.15,215.1,NA,NA
+"YSI639","GBB","2021-12-14",2.5,4.7,8.28,215.1,NA,NA
+"YSI640","GBB","2021-12-14",3,4.7,8.29,215.2,NA,NA
+"YSI641","GBB","2021-12-14",3.5,4.7,8.33,215.2,NA,NA
+"YSI642","GBB","2021-12-14",4,4.7,8.23,215.2,NA,NA
+"YSI643","GBB","2021-12-14",4.5,4.7,8.25,215.2,NA,NA
+"YSI644","GBB","2021-12-14",5,4.7,7.79,215.3,NA,NA
+"YSI645","GBB","2021-12-14",5.5,4.7,7.94,215.3,NA,NA
+"YSI646","GBB","2021-12-14",6,4.7,8.19,215.2,NA,NA
+"YSI647","GBB","2021-12-14",6.5,4.7,7.98,215.3,NA,NA
+"YSI648","GBB","2021-12-14",7,4.7,7.98,215.3,NA,NA
+"YSI649","GBC","2021-12-14",0,4.8,8.27,215.2,NA,NA
+"YSI650","GBC","2021-12-14",0.5,4.8,8.36,215.1,NA,NA
+"YSI651","GBC","2021-12-14",1,4.8,8.2,215.1,NA,NA
+"YSI652","GBC","2021-12-14",1.5,4.8,8.2,215.2,NA,NA
+"YSI653","GBC","2021-12-14",2,4.7,8.35,215.3,NA,NA
+"YSI654","GBC","2021-12-14",2.5,4.7,8.41,215.3,NA,NA
+"YSI655","GBC","2021-12-14",3,4.7,8.22,215.3,NA,NA
+"YSI656","GBC","2021-12-14",3.5,4.7,8.4,215.3,NA,NA
+"YSI657","GBC","2021-12-14",4,4.7,8.33,215.3,NA,NA
+"YSI658","GBC","2021-12-14",4.5,4.7,8.42,215.3,NA,NA
+"YSI659","GBC","2021-12-14",5,4.7,8.35,215.3,NA,NA
+"YSI660","GBC","2021-12-14",5.5,4.7,8.4,215.3,NA,NA
+"YSI661","GBC","2021-12-14",6,4.7,8.18,215.3,NA,NA
+"YSI662","GBC","2021-12-14",6.5,4.7,8.3,215.3,NA,NA
+"YSI663","GBC","2021-12-14",7,4.7,8.24,215.3,NA,NA
+"YSI664","GBC","2021-12-14",7.5,4.7,8.01,215.4,NA,NA
+"YSI665","GBC","2021-12-14",8,4.8,7.62,231.5,NA,NA
+"YSI666","RA","2022-11-28",0,5.3,3.68,147,NA,NA
+"YSI667","RA","2022-11-28",0.5,5.3,3.49,147,NA,NA
+"YSI668","RA","2022-11-28",1,5.4,3.43,147,NA,NA
+"YSI669","RA","2022-11-28",1.5,5.4,3.4,147.1,NA,NA
+"YSI670","RA","2022-11-28",2,5.4,3.4,147,NA,NA
+"YSI671","RA","2022-11-28",2.5,5.4,3.32,147.2,NA,NA
+"YSI672","RA","2022-11-28",3,5.4,3.22,147.3,NA,NA
+"YSI673","RA","2022-11-28",3.5,5.3,3.2,147.2,NA,NA
+"YSI674","RA","2022-11-28",4,5.4,3.22,147.1,NA,NA
+"YSI675","RA","2022-11-28",4.5,5.3,3.1,147.2,NA,NA
+"YSI676","RA","2022-11-28",5,5.3,3.22,147.2,NA,NA
+"YSI677","RA","2022-11-28",5.5,5.3,3.24,147.1,NA,NA
+"YSI678","RA","2022-11-28",6,5.3,3.3,147.1,NA,NA
+"YSI679","RA","2022-11-28",6.5,5.3,3.42,147.2,NA,NA
+"YSI680","RA","2022-11-28",7,5.3,3.25,147.4,NA,NA
+"YSI681","RA","2022-11-28",7.5,5.3,3,148.2,NA,NA
+"YSI682","RA","2022-11-28",8,5.2,3.15,148.1,NA,NA
+"YSI683","RA","2022-11-28",8.5,5.2,3.12,147.8,NA,NA
+"YSI684","RA","2022-11-28",9,5.2,2.85,152.6,"Bottom","Bottom"
+"YSI685","RA","2022-11-28",9.5,5.4,0.18,201.1,"Due to values collected for data @ 9.5 it is speculated that data was collected either the lake bottom or sonde was covered wiith excessive plant growth at the bottom.  The data at this depth should not be taken into account.","Due to values collected for data @ 9.5 it is speculated that data was collected either the lake bottom or sonde was covered with excessive plant growth at the bottom.  The data at this depth should not be taken into account."
+"YSI686","RB","2022-11-28",0,5.3,3.98,147.4,"Start time 1400hrs and surveyed from top to bottom","Start time 1400hrs and surveyed from top to bottom"
+"YSI687","RB","2022-11-28",0.5,5.3,3.84,147.4,NA,NA
+"YSI688","RB","2022-11-28",1,5.3,3.51,147.3,NA,NA
+"YSI689","RB","2022-11-28",1.5,5.4,3.55,147.3,NA,NA
+"YSI690","RB","2022-11-28",2,5.3,3.53,147.3,NA,NA
+"YSI691","RB","2022-11-28",2.5,5.4,3.51,147.2,NA,NA
+"YSI692","RB","2022-11-28",3,5.4,3.41,147.2,NA,NA
+"YSI693","RB","2022-11-28",3.5,5.4,3.39,147.2,NA,NA
+"YSI694","RB","2022-11-28",4,5.4,3.3,147.2,NA,NA
+"YSI695","RB","2022-11-28",4.5,5.3,3.33,147.2,NA,NA
+"YSI696","RB","2022-11-28",5,5.3,3.36,147.2,NA,NA
+"YSI697","RB","2022-11-28",5.5,5.3,3.38,147.2,NA,NA
+"YSI698","RB","2022-11-28",6,5.3,3.22,147.5,NA,NA
+"YSI699","RB","2022-11-28",6.5,5.3,3.26,147.5,NA,NA
+"YSI700","RB","2022-11-28",7,5.2,3.2,147.8,NA,NA
+"YSI701","RB","2022-11-28",7.5,5.2,3.15,147.7,NA,NA
+"YSI702","RB","2022-11-28",8,5.2,3.11,149.4,NA,NA
+"YSI703","RB","2022-11-28",8.5,5.2,2.94,150.2,NA,NA
+"YSI704","RB","2022-11-28",9,5.2,2.85,150.7,"bottom","bottom"
+"YSI705","RC","2022-11-28",0,5.2,3.79,147.1,"Start time: 1458hrs and surveyed from top to bottom.  YSI battery froze dud to cold weatherr and was inoperable.  Warmed inside jacket and continued monitoring.","Start time: 1458hrs and surveyed from top to bottom.  YSI battery froze dud to cold weather and was inoperable.  Warmed inside jacket and continued monitoring."
+"YSI706","RC","2022-11-28",0.5,5.3,3.72,147.1,NA,NA
+"YSI707","RC","2022-11-28",1,5.3,3.78,147.1,NA,NA
+"YSI708","RC","2022-11-28",1.5,5.4,3.51,147.1,NA,NA
+"YSI709","RC","2022-11-28",2,5.3,3.41,147,NA,NA
+"YSI710","RC","2022-11-28",2.5,5.3,3.47,147,NA,NA
+"YSI711","RC","2022-11-28",3,5.3,3.42,147,NA,NA
+"YSI712","RC","2022-11-28",3.5,5.3,3.36,147.1,NA,NA
+"YSI713","RC","2022-11-28",4,5.3,3.36,147.1,NA,NA
+"YSI714","RC","2022-11-28",4.5,5.3,3.41,147,NA,NA
+"YSI715","RC","2022-11-28",5,5.3,3.3,147,NA,NA
+"YSI716","RC","2022-11-28",5.5,5.3,3.29,147,NA,NA
+"YSI717","RC","2022-11-28",6,5.3,3.29,147,NA,NA
+"YSI718","RC","2022-11-28",6.5,5.3,3.3,147.1,NA,NA
+"YSI719","RC","2022-11-28",7,5.3,3.09,148.1,NA,NA
+"YSI720","RC","2022-11-28",7.5,5.2,3.03,148.3,NA,NA
+"YSI721","RC","2022-11-28",8,5.2,2.93,148.7,NA,NA
+"YSI722","RC","2022-11-28",8.5,5.2,3.05,148.8,NA,NA
+"YSI723","RC","2022-11-28",9,5.2,2.44,153.1,"bottom","bottom"
+"YSI724","GBA","2022-12-12",0,3.8,10.1,220.8,"Start time 1138hrs and surveyed from top to bottom","Start time 1138hrs and surveyed from top to bottom"
+"YSI725","GBA","2022-12-12",0.5,3.7,9.6,220.3,NA,NA
+"YSI726","GBA","2022-12-12",1,3.7,9.46,220.3,NA,NA
+"YSI727","GBA","2022-12-12",1.5,3.7,9.55,220.3,NA,NA
+"YSI728","GBA","2022-12-12",2,3.7,9.57,220.2,NA,NA
+"YSI729","GBA","2022-12-12",2.5,3.7,9.55,220.2,NA,NA
+"YSI730","GBA","2022-12-12",3,3.7,9.33,220.2,NA,NA
+"YSI731","GBA","2022-12-12",3.5,3.7,9.47,220.2,NA,NA
+"YSI732","GBA","2022-12-12",4,3.7,9.44,220.2,NA,NA
+"YSI733","GBA","2022-12-12",4.5,3.7,9.68,220.2,NA,NA
+"YSI734","GBA","2022-12-12",5,3.7,9.44,220.2,NA,NA
+"YSI735","GBA","2022-12-12",5.5,3.7,9.52,220.2,NA,NA
+"YSI736","GBA","2022-12-12",6,3.7,9.42,220.2,NA,NA
+"YSI737","GBA","2022-12-12",6.5,3.7,9.36,220.2,"Bottom","Bottom"
+"YSI738","GBB","2022-12-12",0,3.7,10.23,219.8,"Start time 1221hrs and surveyed from top to bottom","Start time 1221hrs and surveyed from top to bottom"
+"YSI739","GBB","2022-12-12",0.5,3.7,10.24,219.9,NA,NA
+"YSI740","GBB","2022-12-12",1,3.7,9.83,219.9,NA,NA
+"YSI741","GBB","2022-12-12",1.5,3.7,9.84,219.9,NA,NA
+"YSI742","GBB","2022-12-12",2,3.7,9.74,219.9,NA,NA
+"YSI743","GBB","2022-12-12",2.5,3.7,9.83,219.9,NA,NA
+"YSI744","GBB","2022-12-12",3,3.7,9.86,219.8,NA,NA
+"YSI745","GBB","2022-12-12",3.5,3.7,9.75,219.9,NA,NA
+"YSI746","GBB","2022-12-12",4,3.7,9.77,220,NA,NA
+"YSI747","GBB","2022-12-12",4.5,3.7,9.65,219.9,NA,NA
+"YSI748","GBB","2022-12-12",5,3.7,9.59,219.9,NA,NA
+"YSI749","GBB","2022-12-12",5.5,3.7,9.6,219.9,NA,NA
+"YSI750","GBB","2022-12-12",6,3.7,9.68,219.9,NA,NA
+"YSI751","GBB","2022-12-12",6.5,3.7,9.54,219.9,"Bottom","Bottom"
+"YSI752","GBC","2022-12-12",0,3.7,10.5,219.8,"Start time 1221hrs and surveyed from top to bottom","Start time 1221hrs and surveyed from top to bottom"
+"YSI753","GBC","2022-12-12",0.5,3.7,10.03,219.7,NA,NA
+"YSI754","GBC","2022-12-12",1,3.7,9.8,219.7,NA,NA
+"YSI755","GBC","2022-12-12",1.5,3.7,9.76,219.7,NA,NA
+"YSI756","GBC","2022-12-12",2,3.7,9.74,219.7,NA,NA
+"YSI757","GBC","2022-12-12",2.5,3.7,9.71,219.8,NA,NA
+"YSI758","GBC","2022-12-12",3,3.7,9.64,219.8,NA,NA
+"YSI759","GBC","2022-12-12",3.5,3.7,9.7,219.7,NA,NA
+"YSI760","GBC","2022-12-12",4,3.7,9.72,219.8,NA,NA
+"YSI761","GBC","2022-12-12",4.5,3.6,9.76,219.8,NA,NA
+"YSI762","GBC","2022-12-12",5,3.6,9.66,219.8,NA,NA
+"YSI763","GBC","2022-12-12",5.5,3.6,9.7,219.8,NA,NA
+"YSI764","GBC","2022-12-12",6,3.6,9.72,219.8,NA,NA
+"YSI765","GBC","2022-12-12",6.5,3.6,9.32,219.8,"Bottom","Bottom"
+"YSI766","RC","2024-01-30",0,6.1,8.41,93.1,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI767","RC","2024-01-30",0.5,6,8.4,93,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI768","RC","2024-01-30",1,5.3,7.92,91.7,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI769","RC","2024-01-30",1.5,5.1,8,91.3,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI770","RC","2024-01-30",2,4.9,8.09,90.6,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI771","RC","2024-01-30",2.5,4.7,7.82,90.6,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI772","RC","2024-01-30",3,4.4,7.9,90.2,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI773","RC","2024-01-30",3.5,4,7.77,89.6,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI774","RC","2024-01-30",4,3.9,7.59,89.6,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI775","RC","2024-01-30",4.5,3.9,7.32,89.8,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI776","RC","2024-01-30",5,3.8,7.14,90.1,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI777","RC","2024-01-30",5.5,3.8,6.46,90.7,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI778","RC","2024-01-30",6,3.7,5.86,91.6,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI779","RC","2024-01-30",6.5,3.7,5.21,92,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI780","RC","2024-01-30",7,3.7,3.81,93.6,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI781","RC","2024-01-30",7.5,3.7,2.13,96.9,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI782","RC","2024-01-30",8,3.7,1.68,98.1,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI783","RC","2024-01-30",8.5,3.7,1.45,99.3,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI784","RC","2024-01-30",9,3.7,1.95,99.4,"YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time.","YSI data was collected the day after water samples collected due to technical issues on Jan 29. YSI data only collected at station C due to limited time."
+"YSI785","GBA","2024-01-30",0,4.8,12.9,133.2,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI786","GBA","2024-01-30",0.5,4.7,12.85,132.7,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI787","GBA","2024-01-30",1,4.5,12.8,132,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI788","GBA","2024-01-30",1.5,4.4,12.5,131.8,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI789","GBA","2024-01-30",2,4.3,12.25,131.5,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI790","GBA","2024-01-30",2.5,4.1,12.55,130.9,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI791","GBA","2024-01-30",3,4,12.2,130.3,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI792","GBA","2024-01-30",3.5,3.7,11.8,130,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI793","GBA","2024-01-30",4,3.5,11.15,130.3,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI794","GBA","2024-01-30",4.5,3.4,10.45,131.3,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI795","GBA","2024-01-30",5,3.2,7.28,135.5,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI796","GBA","2024-01-30",5.5,3.3,4.6,140,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI797","GBA","2024-01-30",6,3.4,2.25,142.4,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI798","GBA","2024-01-30",6.5,3.5,1.61,145.4,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI799","GBA","2024-01-30",7,3.7,1.7,151,"YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30","YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30"
+"YSI800","RA","2024-12-02",0,6.7,NA,NA,"Only collected DO(%) and Temp (°C) readings as there were calibration/technical issues with the YSI ProSolo. Cannot convert to DO (mg/L) without the SpCond value!","Only collected DO(%) and Temp (°C) readings as there were calibration/technical issues with the YSI ProSolo. Cannot convert to DO (mg/L) without the SpCond value"
+"YSI801","RA","2024-12-02",0.5,6.7,NA,NA,NA,NA
+"YSI802","RA","2024-12-02",1,6.6,NA,NA,NA,NA
+"YSI803","RA","2024-12-02",1.5,6.6,NA,NA,NA,NA
+"YSI804","RA","2024-12-02",2,6.6,NA,NA,NA,NA
+"YSI805","RA","2024-12-02",2.5,6.6,NA,NA,NA,NA
+"YSI806","RA","2024-12-02",3,6.6,NA,NA,NA,NA
+"YSI807","RA","2024-12-02",3.5,6.6,NA,NA,NA,NA
+"YSI808","RA","2024-12-02",4,6.6,NA,NA,NA,NA
+"YSI809","RA","2024-12-02",4.5,6.6,NA,NA,NA,NA
+"YSI810","RA","2024-12-02",5,6.6,NA,NA,NA,NA
+"YSI811","RA","2024-12-02",5.5,6.5,NA,NA,NA,NA
+"YSI812","RA","2024-12-02",6,6.5,NA,NA,NA,NA
+"YSI813","RA","2024-12-02",6.5,6.5,NA,NA,NA,NA
+"YSI814","RA","2024-12-02",7,6.5,NA,NA,NA,NA
+"YSI815","RA","2024-12-02",7.5,6.5,NA,NA,NA,NA
+"YSI816","RA","2024-12-02",8,6.5,NA,NA,NA,NA
+"YSI817","RA","2024-12-02",8.5,6.5,NA,NA,NA,NA
+"YSI818","RA","2024-12-02",9,6.3,NA,NA,"Appears to be a bottom stratified layer as there was a significant drop in DO (%) at 8.75m (1.6 %). Must be near the bottom where decomposition is occuring. Probe was clean when brought up.","Appears to be a bottom stratified layer as there was a significant drop in DO (%) at 8.75m (1.6 %). Must be near the bottom where decomposition is occuring. Probe was clean when brought up."
+"YSI819","RB","2024-12-02",0,6.7,NA,NA,NA,NA
+"YSI820","RB","2024-12-02",0.5,6.8,NA,NA,NA,NA
+"YSI821","RB","2024-12-02",1,6.7,NA,NA,NA,NA
+"YSI822","RB","2024-12-02",1.5,6.6,NA,NA,NA,NA
+"YSI823","RB","2024-12-02",2,6.6,NA,NA,NA,NA
+"YSI824","RB","2024-12-02",2.5,6.6,NA,NA,NA,NA
+"YSI825","RB","2024-12-02",3,6.6,NA,NA,NA,NA
+"YSI826","RB","2024-12-02",3.5,6.6,NA,NA,NA,NA
+"YSI827","RB","2024-12-02",4,6.6,NA,NA,NA,NA
+"YSI828","RB","2024-12-02",4.5,6.5,NA,NA,NA,NA
+"YSI829","RB","2024-12-02",5,6.5,NA,NA,NA,NA
+"YSI830","RB","2024-12-02",5.5,6.5,NA,NA,NA,NA
+"YSI831","RB","2024-12-02",6,6.5,NA,NA,NA,NA
+"YSI832","RB","2024-12-02",6.5,6.5,NA,NA,NA,NA
+"YSI833","RB","2024-12-02",7,6.5,NA,NA,NA,NA
+"YSI834","RB","2024-12-02",7.5,6.5,NA,NA,NA,NA
+"YSI835","RB","2024-12-02",8,6.5,NA,NA,NA,NA
+"YSI836","RB","2024-12-02",8.5,6.5,NA,NA,NA,NA
+"YSI837","RB","2024-12-02",9,6.3,NA,NA,NA,NA
+"YSI838","RC","2024-12-02",0,6.7,NA,NA,NA,NA
+"YSI839","RC","2024-12-02",0.5,6.7,NA,NA,NA,NA
+"YSI840","RC","2024-12-02",1,6.7,NA,NA,NA,NA
+"YSI841","RC","2024-12-02",1.5,6.6,NA,NA,NA,NA
+"YSI842","RC","2024-12-02",2,6.6,NA,NA,NA,NA
+"YSI843","RC","2024-12-02",2.5,6.6,NA,NA,NA,NA
+"YSI844","RC","2024-12-02",3,6.6,NA,NA,NA,NA
+"YSI845","RC","2024-12-02",3.5,6.6,NA,NA,NA,NA
+"YSI846","RC","2024-12-02",4,6.6,NA,NA,NA,NA
+"YSI847","RC","2024-12-02",4.5,6.6,NA,NA,NA,NA
+"YSI848","RC","2024-12-02",5,6.6,NA,NA,NA,NA
+"YSI849","RC","2024-12-02",5.5,6.6,NA,NA,NA,NA
+"YSI850","RC","2024-12-02",6,6.5,NA,NA,NA,NA
+"YSI851","RC","2024-12-02",6.5,6.5,NA,NA,NA,NA
+"YSI852","RC","2024-12-02",7,6.5,NA,NA,NA,NA
+"YSI853","RC","2024-12-02",7.5,6.5,NA,NA,NA,NA
+"YSI854","RC","2024-12-02",8,6.5,NA,NA,NA,NA
+"YSI855","RC","2024-12-02",8.5,6.5,NA,NA,NA,NA
+"YSI856","RC","2024-12-02",9,6.5,NA,NA,NA,NA
+"YSI857","GBA","2024-12-03",0,6.3,NA,NA,"Only collected DO(%) and Temp (°C) readings as there were calibration/technical issues with the YSI ProSolo. Cannot convert to DO (mg/L) without the SpCond value!","Only collected DO(%) and Temp (°C) readings as there were calibration/technical issues with the YSI ProSolo. Cannot convert to DO (mg/L) without the SpCond value"
+"YSI858","GBA","2024-12-03",0.5,6.3,NA,NA,NA,NA
+"YSI859","GBA","2024-12-03",1,6.3,NA,NA,NA,NA
+"YSI860","GBA","2024-12-03",1.5,6.3,NA,NA,NA,NA
+"YSI861","GBA","2024-12-03",2,6.3,NA,NA,NA,NA
+"YSI862","GBA","2024-12-03",2.5,6.2,NA,NA,NA,NA
+"YSI863","GBA","2024-12-03",3,6.2,NA,NA,NA,NA
+"YSI864","GBA","2024-12-03",3.5,6.2,NA,NA,NA,NA
+"YSI865","GBA","2024-12-03",4,6.2,NA,NA,NA,NA
+"YSI866","GBA","2024-12-03",4.5,6.2,NA,NA,NA,NA
+"YSI867","GBA","2024-12-03",5,6.2,NA,NA,NA,NA
+"YSI868","GBA","2024-12-03",5.5,6.2,NA,NA,NA,NA
+"YSI869","GBA","2024-12-03",6,6.1,NA,NA,NA,NA
+"YSI870","GBA","2024-12-03",6.5,6.1,NA,NA,NA,NA
+"YSI871","GBA","2024-12-03",7,6.1,NA,NA,NA,NA
+"YSI872","GBB","2024-12-03",0,6.2,NA,NA,NA,NA
+"YSI873","GBB","2024-12-03",0.5,6.2,NA,NA,NA,NA
+"YSI874","GBB","2024-12-03",1,6.2,NA,NA,NA,NA
+"YSI875","GBB","2024-12-03",1.5,6.2,NA,NA,NA,NA
+"YSI876","GBB","2024-12-03",2,6.2,NA,NA,NA,NA
+"YSI877","GBB","2024-12-03",2.5,6.2,NA,NA,NA,NA
+"YSI878","GBB","2024-12-03",3,6.2,NA,NA,NA,NA
+"YSI879","GBB","2024-12-03",3.5,6.2,NA,NA,NA,NA
+"YSI880","GBB","2024-12-03",4,6.2,NA,NA,NA,NA
+"YSI881","GBB","2024-12-03",4.5,6.2,NA,NA,NA,NA
+"YSI882","GBB","2024-12-03",5,6.2,NA,NA,NA,NA
+"YSI883","GBB","2024-12-03",5.5,6.2,NA,NA,NA,NA
+"YSI884","GBB","2024-12-03",6,6.2,NA,NA,NA,NA
+"YSI885","GBB","2024-12-03",6.5,6.2,NA,NA,NA,NA
+"YSI886","GBB","2024-12-03",7,6.1,NA,NA,NA,NA
+"YSI887","GBC","2024-12-03",0,6.2,NA,NA,NA,NA
+"YSI888","GBC","2024-12-03",0.5,6.2,NA,NA,NA,NA
+"YSI889","GBC","2024-12-03",1,6.2,NA,NA,NA,NA
+"YSI890","GBC","2024-12-03",1.5,6.2,NA,NA,NA,NA
+"YSI891","GBC","2024-12-03",2,6.2,NA,NA,NA,NA
+"YSI892","GBC","2024-12-03",2.5,6.2,NA,NA,NA,NA
+"YSI893","GBC","2024-12-03",3,6.2,NA,NA,NA,NA
+"YSI894","GBC","2024-12-03",3.5,6.2,NA,NA,NA,NA
+"YSI895","GBC","2024-12-03",4,6.2,NA,NA,NA,NA
+"YSI896","GBC","2024-12-03",4.5,6.2,NA,NA,NA,NA
+"YSI897","GBC","2024-12-03",5,6.2,NA,NA,NA,NA
+"YSI898","GBC","2024-12-03",5.5,6.2,NA,NA,NA,NA
+"YSI899","GBC","2024-12-03",6,6.2,NA,NA,NA,NA
+"YSI900","GBC","2024-12-03",6.5,6.1,NA,NA,NA,NA
+"YSI901","GBC","2024-12-03",7,6.1,NA,NA,NA,NA
+"YSI902","RA","2025-12-01",0,7.3,6.04,146.3,NA,NA
+"YSI903","RA","2025-12-01",0.5,7.3,6.01,146.3,NA,NA
+"YSI904","RA","2025-12-01",1,7.3,5.98,146.5,NA,NA
+"YSI905","RA","2025-12-01",1.5,7.3,5.94,146,NA,NA
+"YSI906","RA","2025-12-01",2,7.2,5.89,145.6,NA,NA
+"YSI907","RA","2025-12-01",2.5,7.2,5.86,146,NA,NA
+"YSI908","RA","2025-12-01",3,7.2,5.83,145.5,NA,NA
+"YSI909","RA","2025-12-01",3.5,7.2,5.81,146,NA,NA
+"YSI910","RA","2025-12-01",4,7.2,5.79,145,NA,NA
+"YSI911","RA","2025-12-01",4.5,7.2,5.77,143.5,NA,NA
+"YSI912","RA","2025-12-01",5,7.2,5.72,147.5,NA,NA
+"YSI913","RA","2025-12-01",5.5,7.2,5.64,145,NA,NA
+"YSI914","RA","2025-12-01",6,7.2,5.63,146.5,NA,NA
+"YSI915","RA","2025-12-01",6.5,7.2,5.63,146.5,NA,NA
+"YSI916","RA","2025-12-01",7,7.1,5.63,146.5,NA,NA
+"YSI917","RA","2025-12-01",7.5,7.1,5.6,147,NA,NA
+"YSI918","RA","2025-12-01",8,6.9,0.52,157,NA,NA
+"YSI919","RA","2025-12-01",8.5,6.5,0.35,212,NA,NA
+"YSI920","RA","2025-12-01",9,6.4,0.24,227.5,NA,NA
+"YSI921","RB","2025-12-01",0,7.3,6.62,142,NA,NA
+"YSI922","RB","2025-12-01",0.5,7.3,6.23,146,NA,NA
+"YSI923","RB","2025-12-01",1,7.3,6.12,146.5,NA,NA
+"YSI924","RB","2025-12-01",1.5,7.3,6.03,145.3,NA,NA
+"YSI925","RB","2025-12-01",2,7.3,5.92,148,NA,NA
+"YSI926","RB","2025-12-01",2.5,7.3,5.86,141,NA,NA
+"YSI927","RB","2025-12-01",3,7.2,5.81,145.8,NA,NA
+"YSI928","RB","2025-12-01",3.5,7.2,5.75,150,NA,NA
+"YSI929","RB","2025-12-01",4,7.2,5.7,146.7,NA,NA
+"YSI930","RB","2025-12-01",4.5,7.2,5.68,143.9,NA,NA
+"YSI931","RB","2025-12-01",5,7.2,5.64,145.7,NA,NA
+"YSI932","RB","2025-12-01",5.5,7.2,5.6,155,NA,NA
+"YSI933","RB","2025-12-01",6,7.2,5.55,147.1,NA,NA
+"YSI934","RB","2025-12-01",6.5,7.2,5.5,151.2,NA,NA
+"YSI935","RB","2025-12-01",7,7.1,4.97,148.1,NA,NA
+"YSI936","RB","2025-12-01",7.5,7.1,5.3,144.4,NA,NA
+"YSI937","RB","2025-12-01",8,6.8,1.06,147.4,NA,NA
+"YSI938","RB","2025-12-01",8.5,6.7,0.45,204.4,NA,NA
+"YSI939","RB","2025-12-01",9,6.4,0.33,226.6,NA,NA
+"YSI940","RC","2025-12-01",0,7.5,6.25,144.2,NA,NA
+"YSI941","RC","2025-12-01",0.5,7.4,6.19,164,NA,NA
+"YSI942","RC","2025-12-01",1,7.4,6.11,147.1,NA,NA
+"YSI943","RC","2025-12-01",1.5,7.3,6.02,146.1,NA,NA
+"YSI944","RC","2025-12-01",2,7.3,5.95,145.8,NA,NA
+"YSI945","RC","2025-12-01",2.5,7.3,5.9,145.8,NA,NA
+"YSI946","RC","2025-12-01",3,7.3,5.88,145.4,NA,NA
+"YSI947","RC","2025-12-01",3.5,7.3,5.87,145.8,NA,NA
+"YSI948","RC","2025-12-01",4,7.2,5.86,145.8,NA,NA
+"YSI949","RC","2025-12-01",4.5,7.2,5.85,145.7,NA,NA
+"YSI950","RC","2025-12-01",5,7.2,5.81,145.9,NA,NA
+"YSI951","RC","2025-12-01",5.5,7.2,5.79,146.2,NA,NA
+"YSI952","RC","2025-12-01",6,7.2,5.72,146.8,NA,NA
+"YSI953","RC","2025-12-01",6.5,7.2,5.32,147.5,NA,NA
+"YSI954","RC","2025-12-01",7,7.1,5.2,148,NA,NA
+"YSI955","RC","2025-12-01",7.5,7.1,5.18,146.9,NA,NA
+"YSI956","RC","2025-12-01",8,6.8,0.71,180.2,NA,NA
+"YSI957","RC","2025-12-01",8.5,6.7,0.61,213,NA,NA
+"YSI958","RC","2025-12-01",9,6.3,0.47,231.8,"YSI @ 35% battery starting at station A; recommend charging overnight (& double checking battery level and unit is off after day 1)","YSI @ 35% battery starting at station A; recommend charging overnight (& double checking battery level and unit is off after day 1)"
+"YSI959","GBA","2025-12-02",0,6.9,8.35,220.2,NA,NA
+"YSI960","GBA","2025-12-02",0.5,6.9,8.34,220.3,NA,NA
+"YSI961","GBA","2025-12-02",1,6.9,8.34,220.5,NA,NA
+"YSI962","GBA","2025-12-02",1.5,6.9,8.3,220.7,NA,NA
+"YSI963","GBA","2025-12-02",2,6.9,8.2,220.8,NA,NA
+"YSI964","GBA","2025-12-02",2.5,6.8,8.11,220.8,NA,NA
+"YSI965","GBA","2025-12-02",3,6.8,8.08,220.9,NA,NA
+"YSI966","GBA","2025-12-02",3.5,6.8,8.06,221,NA,NA
+"YSI967","GBA","2025-12-02",4,6.8,8.04,221.1,NA,NA
+"YSI968","GBA","2025-12-02",4.5,6.8,8.02,221.2,NA,NA
+"YSI969","GBA","2025-12-02",5,6.8,7.95,221.3,NA,NA
+"YSI970","GBA","2025-12-02",5.5,6.8,7.95,221.2,NA,NA
+"YSI971","GBA","2025-12-02",6,6.8,7.78,221.3,NA,NA
+"YSI972","GBA","2025-12-02",6.5,6.8,7.57,222.3,NA,NA
+"YSI973","GBA","2025-12-02",7,6.7,6.99,221.5,NA,NA
+"YSI974","GBB","2025-12-02",0,6.9,8.4,221.5,"Heard chorus frogs <3 -> also heard them at Roe yesterday ! <3. YSI DO reading was not stabilizing @ 7m, restarted it and was better afterwards.","Heard chorus frogs <3 -> also heard them at Roe yesterday  <3. YSI DO reading was not stabilizing @ 7m, restarted it and was better afterwards."
+"YSI975","GBB","2025-12-02",0.5,6.9,8.34,224,NA,NA
+"YSI976","GBB","2025-12-02",1,6.8,8.17,221.6,NA,NA
+"YSI977","GBB","2025-12-02",1.5,6.8,8.02,221.3,NA,NA
+"YSI978","GBB","2025-12-02",2,6.8,7.94,221.8,NA,NA
+"YSI979","GBB","2025-12-02",2.5,6.8,7.91,221.7,NA,NA
+"YSI980","GBB","2025-12-02",3,6.8,7.89,221.7,NA,NA
+"YSI981","GBB","2025-12-02",3.5,6.8,7.85,221.7,NA,NA
+"YSI982","GBB","2025-12-02",4,6.8,7.77,221.9,NA,NA
+"YSI983","GBB","2025-12-02",4.5,6.8,7.76,221.8,NA,NA
+"YSI984","GBB","2025-12-02",5,6.8,7.75,221.7,NA,NA
+"YSI985","GBB","2025-12-02",5.5,6.8,7.73,222.1,NA,NA
+"YSI986","GBB","2025-12-02",6,6.8,7.66,221.6,NA,NA
+"YSI987","GBB","2025-12-02",6.5,6.8,7.18,221.4,NA,NA
+"YSI988","GBB","2025-12-02",7,6.7,3.42,222.2,NA,NA
+"YSI989","GBC","2025-12-02",0,6.9,8.23,221.3,"Cold !","Cold "
+"YSI990","GBC","2025-12-02",0.5,6.9,8.25,221.7,NA,NA
+"YSI991","GBC","2025-12-02",1,6.9,8.12,221.7,NA,NA
+"YSI992","GBC","2025-12-02",1.5,6.8,8.04,221.7,NA,NA
+"YSI993","GBC","2025-12-02",2,6.8,8.02,222.1,NA,NA
+"YSI994","GBC","2025-12-02",2.5,6.8,7.95,221.4,NA,NA
+"YSI995","GBC","2025-12-02",3,6.8,7.93,220.5,NA,NA
+"YSI996","GBC","2025-12-02",3.5,6.8,7.88,221.4,NA,NA
+"YSI997","GBC","2025-12-02",4,6.8,7.81,221.8,NA,NA
+"YSI998","GBC","2025-12-02",4.5,6.8,7.81,221.5,NA,NA
+"YSI999","GBC","2025-12-02",5,6.8,7.78,221.4,NA,NA
+"YSI1000","GBC","2025-12-02",5.5,6.8,7.71,222.7,NA,NA
+"YSI1001","GBC","2025-12-02",6,6.8,7.7,221.7,NA,NA
+"YSI1002","GBC","2025-12-02",6.5,6.8,7.64,221.9,NA,NA
+"YSI1003","GBC","2025-12-02",7,6.9,0.12,220.9,NA,NA
