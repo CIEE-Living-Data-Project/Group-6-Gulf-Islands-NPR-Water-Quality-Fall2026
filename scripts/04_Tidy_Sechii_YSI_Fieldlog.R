@@ -51,7 +51,8 @@ station_lookup <- tibble::tribble(
 messy_secchi <- messy_secchi %>%
   dplyr::left_join(station_lookup, by = "Site") %>%
   dplyr::mutate(Site = dplyr::coalesce(Site_corrected, Site)) %>%
-  dplyr::select(-Site_corrected)
+  dplyr::select(-Site_corrected) 
+
 
 # Check the resulting station names
 unique(messy_secchi$Site)
@@ -67,10 +68,12 @@ messy_secchi <- messy_secchi %>%
 messy_secchi %>%
   assertr::verify(is.na(Time) | !is.na(lubridate::hms(Time))) #ensure in lubridate hms format
 
-colnames(messy_secchi)
 
 # Average Secchi depth should be the average of disappeared and reappeared columns
 # We can recalculated the average and ensure this is true 
+
+colnames(messy_secchi)
+
 messy_secchi <- messy_secchi %>%
   dplyr::mutate(Average_Recalc = rowMeans(cbind(`Secchi Depth Disappeared (m)`, 
                           `Secchi Depth Reappeared (m)`),na.rm = FALSE ))
