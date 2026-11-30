@@ -428,9 +428,10 @@ join_full_dataset <- join_full_dataset %>%
   dplyr::rename(ActivityStartDate = `Date (YYYY-MM-DD)`) %>%
   # Renaming ActivityStartTime
   dplyr::rename(ActivityStartTime = Time) %>%
+  dplyr::mutate(ActivityStartTime = hms(ActivityStartTime)) %>%
   # Setting ActivityStartTimeZone
   ## The time zone should be -07:00 for Gulf Islands National Park
-  dplyr::mutate(ActivityStartTimeZone = ifelse(!is.na(ActivityStartTime), "-07:00", NA)) %>%
+  dplyr::mutate(ActivityStartTimeZone = ifelse((month(ActivityStartDate) == 11 | month(ActivityStartDate) == 12 | month(ActivityStartDate) == 1 | month(ActivityStartDate) == 2), "-08:00", ifelse(!is.na(ActivityStartTime), "-07:00", NA))) %>%
   # There is no specified ActivityEndDate
   dplyr::mutate(ActivityEndDate = NA) %>%
   # There is no specified ActivityEndTime
