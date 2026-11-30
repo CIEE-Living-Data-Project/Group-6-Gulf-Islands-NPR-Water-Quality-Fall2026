@@ -73,25 +73,6 @@ secchi %>%
 
 #Before we change names for grab let's just check unique station names 
 unique(grab$Site)
-#we know from information provided in 2015 there was only one station (A)
-#show for Greenburn Station and Roe Station we know that these are referring to A
-#When i cleaned the YSI, Sechii, and Fiedlog I updated it there i will do the same for grab 
-#samples 
-
-# Define corrections for inconsistent station names`
-site_lookup <- tibble::tribble(
-  ~Site,                ~Site_corrected,
-  "Greenburn Station",  "Greenburn Station A",
-  "Roe Station",        "Roe Station A",)
-
-# Apply corrections, keeping names that are already standardized and replace with correct name
-grab <- grab %>%
-  dplyr::left_join(site_lookup, by = "Site") %>%
-  dplyr::mutate(Site = dplyr::coalesce(Site_corrected, Site)) %>%
-  dplyr::select(-Site_corrected)
-
-# Check the resulting station names
-unique(grab$Site)
 
 #now we can add monitoring ID
 grab <-grab %>%
