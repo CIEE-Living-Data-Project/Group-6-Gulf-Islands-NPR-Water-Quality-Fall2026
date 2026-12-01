@@ -51,7 +51,8 @@ station_lookup <- tibble::tribble(
 messy_secchi <- messy_secchi %>%
   dplyr::left_join(station_lookup, by = "Site") %>%
   dplyr::mutate(Site = dplyr::coalesce(Site_corrected, Site)) %>%
-  dplyr::select(-Site_corrected)
+  dplyr::select(-Site_corrected) 
+
 
 # Check the resulting station names
 unique(messy_secchi$Site)
@@ -67,10 +68,12 @@ messy_secchi <- messy_secchi %>%
 messy_secchi %>%
   assertr::verify(is.na(Time) | !is.na(lubridate::hms(Time))) #ensure in lubridate hms format
 
-colnames(messy_secchi)
 
 # Average Secchi depth should be the average of disappeared and reappeared columns
 # We can recalculated the average and ensure this is true 
+
+colnames(messy_secchi)
+
 messy_secchi <- messy_secchi %>%
   dplyr::mutate(Average_Recalc = rowMeans(cbind(`Secchi Depth Disappeared (m)`, 
                           `Secchi Depth Reappeared (m)`),na.rm = FALSE ))
@@ -314,12 +317,16 @@ messy_fieldwork %>%
 #lets take a quick look at the Stations names in Secchi data:
 unique(messy_fieldwork$Site) 
 
-# To make things consistent woth how data is presented in the other tables, we need to separate out
-#Station A, B, C and each of these site names. So for example if "Station row" is just
-#recorded we will copy the rows and make 3 for Station A, B and C with the identical data. 
+# This format is challenging because it doesn't indicate for each station if they are referring to 
+#A, B or C. Originally I wanted to make a row for each station. So for example if "Station row" is just
+#recorded we will copy the row and make 3 rows for Station A, B and C with the identical data. However, 
+# this is not better as it would be an assumption that they are referring to all 3 stations 
+#when that might not necessarily be true. Instead we will maintain the structure of this data set 
+#so each date is its own row. and make a new column that indicates the body of water, 
+#that way we done need the specific station. 
 
 #We know that for the first two dates in 2015, there was only one Station, station A
-#for Roe and Greenburn (this is dates 2015-06-08 and 2015-06-15)
+#for Roe and Greenburn (this is dates 2015-06-08 and 2015-06-15) so that one we can update
 messy_fieldwork <- messy_fieldwork %>%
   dplyr::mutate(Site = dplyr::if_else(
       lubridate::ymd(`Date (YYYY-MM-DD)`) %in% lubridate::ymd(c("2015-06-08", "2015-06-15")),
@@ -327,60 +334,49 @@ messy_fieldwork <- messy_fieldwork %>%
 
 head(messy_fieldwork) 
 
-#For Site "Green Station B and C" we want to duplicate and make a separate row for B and C 
-#With identical information
+#We can make a new column called Lake_ID which indicates either Roe or Greenburn lake
 messy_fieldwork <- messy_fieldwork %>%
-  dplyr::mutate(Site = stringr::str_replace(Site, " B and C", " B,Greenburn Station C")) %>%
-  tidyr::separate_rows(Site, sep = ",")
+  dplyr::mutate(Lake_ID = case_when(
+    stringr::str_detect(Site, "Greenburn") ~ "Greenburn",
+    stringr::str_detect(Site, "Roe") ~ "Roe"
+  )) %>%
+  dplyr::rename(Site_original = Site) %>%
+  dplyr::relocate(Lake_ID, .before = Site_original)
 
-unique(messy_fieldwork$Site) # Now all thats left is to make three rows A, B and C for each remaining 
-#stations
-messy_fieldwork <- messy_fieldwork %>%
-  dplyr::mutate(
-  Site = stringr::str_replace(
-  Site, "^(Greenburn Station|Roe Station)$","\\1 A,\\1 B,\\1 C")) %>% #take any "Roe Station" or "Greenburn Station"
-  tidyr::separate_rows(Site, sep = ",")
 
 messy_fieldwork %>%
   assertr::verify(
-    Site %in% c( "Greenburn Station A", "Greenburn Station B", "Greenburn Station C",
-      "Roe Station A", "Roe Station B", "Roe Station C"))
+    Lake_ID %in% c( "Greenburn", "Roe"))
 # We can now move on
 
 
 # We can now look at observes
 unique(messy_fieldwork$Observers)
-#This observer information may not be used Datastream but
 #One way we could make this more tidy is to separate each observer out into their own columns 
-#where we use TRUE or FALSE to indicate if they were present for sampling
-messy_fieldwork <- messy_fieldwork %>%
-  dplyr::mutate(Observers_original = Observers) %>% #Keep observers row
-  tidyr::separate_rows(Observers, sep = ",\\s*") %>% #Separate initials
-  dplyr::mutate(Present = TRUE) %>%
-  tidyr::pivot_wider(names_from = Observers,values_from = Present, values_fill = FALSE) %>%
-  dplyr::rename(Observers = Observers_original) #Keep inial row 
-head(messy_fieldwork)
-
-#These abbreviated names would make it hard for someone to understand the table without a readme file
-#for now i will leave both the observers columns and the initials column as i dont know which one will be more 
-#useful down the road. 
+#where we use TRUE or FALSE to indicate if they were present for sampling however 
+#that will not be useful for data stream so this will be left as is, as we can see from the 
+#Unique options bellow initals are all reported in the same formatt so they do not need 
+#to be cleaned any further 
 
 unique(messy_fieldwork$Notes) #for now I am not sure if there is any good way tidy the comments and i will leave 
 #them as is for now
 
 # We can do some final checks before exporting 
 
+### Adding Field Log ID 
+# Do give the the clean table a primary Key. Things will be named FEL1, FEL2, FEL(#number of rows), etc 
+messy_fieldwork <- messy_fieldwork %>%
+  dplyr::mutate(
+    Fieldlog_ID = paste0("FEL", dplyr::row_number()))
+
+messy_fieldwork <- messy_fieldwork %>%
+  dplyr::relocate(Fieldlog_ID, .before = 1) #move to first row of table 
+#there are no blatantly obvious outliers so I wont touch the data
+
 ## Final Fieldwork Assertions 
 
 assertr::assert(messy_secchi, assertr::not_na,
                 Site, `Date (YYYY-MM-DD)`, Observation_ID) # All include date and site, and Obervation_ID
-
-messy_fieldwork %>%
-  assertr::verify(
-    Site %in% c( "Greenburn Station A", "Greenburn Station B", "Greenburn Station C",
-                 "Roe Station A", "Roe Station B", "Roe Station C"))
-#all site names are still correct
-
 
 
 ## Cleaning YSI data ##
@@ -537,8 +533,7 @@ assertr::assert(messy_YSI, assertr::not_na,
                 Site, `Date (YYYY-MM-DD)`, Observation_ID) # All include date and site, and Obervation_ID
 
 messy_YSI %>%
-  assertr::verify(
-    Site %in% c( "Greenburn Station A", "Greenburn Station B", "Greenburn Station C",
+  assertr::verify(Site %in% c( "Greenburn Station A", "Greenburn Station B", "Greenburn Station C",
                  "Roe Station A", "Roe Station B", "Roe Station C"))
 
 #all site names are still correct
@@ -546,38 +541,42 @@ messy_YSI %>%
 
 ### Date Discrepancies Between Datasets ###
 
-# Compare Site and Date combinations across all three datasets, we want to see if the 
-#distinct date and sites match up because in theory all this data should be collected on the same 
-#days 
-site_date_comparison <- dplyr::bind_rows(
+# we want to see if the distinct date and sites match up because in theory all this data should be collected on the same 
+#days. 
+
+Grab <- read.csv( here::here('outputs', 'tidy_grab_samples.csv'), check.names = FALSE)
+
+date_comparison <- dplyr::bind_rows(
   messy_YSI %>%
-    dplyr::distinct(Site, `Date (YYYY-MM-DD)`) %>%
-    dplyr::mutate(YSI = TRUE),
+    dplyr::transmute(Date = as.Date(`Date (YYYY-MM-DD)`), YSI = TRUE),
   messy_secchi %>%
-    dplyr::distinct(Site, `Date (YYYY-MM-DD)`) %>%
-    dplyr::mutate(Secchi = TRUE),
+    dplyr::transmute(Date = as.Date(`Date (YYYY-MM-DD)`), Secchi = TRUE),
   messy_fieldwork %>%
-    dplyr::distinct(Site, `Date (YYYY-MM-DD)`) %>%
-    dplyr::mutate(Fieldwork = TRUE)
+    dplyr::transmute(Date = as.Date(`Date (YYYY-MM-DD)`), Fieldwork = TRUE),
+  Grab %>%
+    dplyr::transmute(Date = as.Date(`Date Sampled (YYYY-MM-DD)`), Grab = TRUE)
 ) %>%
-  dplyr::group_by(Site, `Date (YYYY-MM-DD)`) %>%
+  dplyr::group_by(Date) %>%
   dplyr::summarise(
-    YSI = any(YSI, na.rm = TRUE),
-    Secchi = any(Secchi, na.rm = TRUE),
-    Fieldwork = any(Fieldwork, na.rm = TRUE),
+    dplyr::across(everything(), ~ any(.x, na.rm = TRUE)),
     .groups = "drop"
   )
 
-# Show combinations missing from at least one dataset
-site_date_comparison %>%
-  dplyr::filter(!YSI | !Secchi | !Fieldwork) %>%
-  dplyr::arrange(`Date (YYYY-MM-DD)`)
-#Not sure how to resolve at the moment 
-#resolved grad sample dates might be helpful here 
+# Show dates missing from at least one dataset
+date_comparison %>%
+  dplyr::filter(!YSI | !Secchi | !Fieldwork | !Grab) %>%
+  dplyr::arrange(Date)
+
+# Most of these discrepancies cannot be resolved. some seem to be explained by notes in 
+#comments where some sampling took place on some days and could not be done on others.
+#without any further information we will leave these dates as is and not try to 
+#assume errors were made in recording dates but it should be noted that some dates
+#are not in every data set. This is important to thinking about how to structure the ERD.
+
 
 #Export all files 
 
 write.csv(messy_YSI, here::here("outputs", "cleaned_YSI.csv"), row.names = FALSE) 
 write.csv(messy_secchi, here::here("outputs", "cleaned_secchi.csv"), row.names = FALSE)
-write.csv(messy_secchi, here::here("outputs", "cleaned_secchi.csv"), row.names = FALSE)
+write.csv(messy_fieldwork, here::here("outputs", "cleaned_fieldwork.csv"), row.names = FALSE)
 #renv::snapshot()

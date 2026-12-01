@@ -26,17 +26,6 @@ grab <- grab %>%
     Comments = `Grab Comments`,
     `Date (YYYY-MM-DD)` = `Date Sampled (YYYY-MM-DD)` ) 
 
-### Adding Observation ID 
-# Do give the the clean table a primary Key we will make it different from the primary keys 
-#for the other data tables.Things will be named for "Grab" data GRA1, GRA2, GRA(#number of rows), etc 
-grab <- grab %>%
-  dplyr::mutate(
-    Observation_ID = paste0("GRA", dplyr::row_number()))
-
-grab <- grab %>%
-  dplyr::relocate(Observation_ID, .before = 1) #move to first row of table 
-#there are no blatantly obvious outliers so I wont touch the data
-
 
 #Lets save the number of rows, when we merge the two tables we should get the combination of 
 #both 
