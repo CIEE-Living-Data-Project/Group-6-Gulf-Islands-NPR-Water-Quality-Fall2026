@@ -413,12 +413,9 @@ join_full_dataset <- join_full_dataset %>%
 
 join_full_dataset <- join_full_dataset %>%
   # Activity Type
-  ## Field Msr/Obs-Integrated Vertical Profile: "A discrete measurement collected in the field that represents an integrated portion or segment of a vertical track within the study area."
-  dplyr::mutate(ActivityType = ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Field Msr/Obs-Integrated Vertical Profile", 
-                               ## Field Msr/Obs: "Discrete measurements collected by observations or using equipment other than portable loggers (e.g. YSI) in the field."
+  dplyr::mutate(ActivityType = ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Field Msr/Obs-Portable Data Logger", 
                                   ifelse(str_detect(Observation_ID, "SEC") == TRUE, "Field Msr/Obs", 
-                                      ## Sample-Integrated Vertical Profile: "A discrete sample that represents an integrated portion or segment of a vertical track within the study area."
-                                      ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Sample-Integrated Vertical Profile", NA)))) %>%
+                                      ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Sample-Routine", NA)))) %>%
   # All the values for Activity Type should have parsed, so making sure there are no NAs
   assertr::assert(not_na, ActivityType) %>%
   # Activity Media Type
@@ -427,10 +424,21 @@ join_full_dataset <- join_full_dataset %>%
   # Renaming ActivityStartDate
   dplyr::rename(ActivityStartDate = `Date (YYYY-MM-DD)`) %>%
   # Renaming ActivityStartTime
-  dplyr::rename(ActivityStartTime = Time) %>%
+  dplyr::rename(ActivityStartTime = Time)
+
+# Checking the number of NAs in the time for a assertr check
+verify_starttime_na <- join_full_dataset %>%
+  filter(is.na(ActivityStartTime)) %>%
+  nrow()
+
+join_full_dataset <- join_full_dataset %>%
+  # Changing the time to lubridate format
+  dplyr::mutate(ActivityStartTime = hms(ActivityStartTime)) %>%
+  # Making sure that the conversion did not drop any times
+  assertr::verify(sum(is.na(ActivityStartTime)) == verify_starttime_na) %>%
   # Setting ActivityStartTimeZone
-  ## The time zone should be -07:00 for Gulf Islands National Park
-  dplyr::mutate(ActivityStartTimeZone = ifelse(!is.na(ActivityStartTime), "-07:00", NA)) %>%
+  ## The time zone should be -07:00 or -08:00 for Gulf Islands National Park
+  dplyr::mutate(ActivityStartTimeZone = ifelse((month(ActivityStartDate) == 11 | month(ActivityStartDate) == 12 | month(ActivityStartDate) == 1 | month(ActivityStartDate) == 2), "-08:00", ifelse(!is.na(ActivityStartTime), "-07:00", NA))) %>%
   # There is no specified ActivityEndDate
   dplyr::mutate(ActivityEndDate = NA) %>%
   # There is no specified ActivityEndTime
@@ -441,12 +449,12 @@ join_full_dataset <- join_full_dataset %>%
   ## Secchi depth is not included here, and is in its own category
   dplyr::rename(ActivityDepthHeightMeasure = `Depth (m)`) %>%
   # Including ActivityDepthHeightUnit
-  dplyr::mutate(ActivityDepthHeightUnit = "m") %>%
+  dplyr::mutate(ActivityDepthHeightUnit = ifelse(!is.na(ActivityDepthHeightMeasure), "m", NA)) %>%
 
 # Filling out Equipment Information 
     dplyr::mutate(SampleCollectionEquipmentName = ifelse(str_detect(Observation_ID, "SEC") == TRUE, "Secchi Disk",
                                                     ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Probe/Sensor",
-                                                       ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Water Bottle", NA))))
+                                                       ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Van Dorn Bottle", NA))))
 
 #______________________________________________________________________________________________________
 # Preparing lab-related fields for lab metadata (from cleaned and joined data) -----------------------------------------
