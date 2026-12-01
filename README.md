@@ -194,7 +194,10 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
   - `03_Tidy_Grab_Samples.R` — *fill information*
   - `04_Tidy_Sechii_YSI_Fieldlog.R` — *fill information*
   - `05_Combining_3_datasets.R` — *fill information*
-  - `06_observation_level_metadata.R` — *fill information*
+  - `06_observation_level_metadata.R` — Imports cleaned dataset and generates metadata following Datastream's upload format. DataStream requires that characteristic metadata is entered alongside each result. This script generates the metadata following DataStream's allowed characteristics. 
+  First, the script imports the full cleaned dataset. Then a function is generated which takes in i_dataset, being the dataset you want to generate the metadata for, and i_name, which is used to generate a name in your Global Environment to store your data. This function is then run on the full cleaned dataset, generating Dataset Name, MonitoringLocationID, and MonitoringLocationName. Next, the dataset is pivoted into long format, the format DataStream expects. A validation check using the assertr package and verify function are used to ensure that the pivot worked correctly. 
+  Then CharacteristicName is generated. Because of how the pivot works, it will create several NA values, the data is separated back into separate datasets being YSI, Grab samples, and Secchi, the NA values are filtered out, and these datasets are rejoined. Another check ensures that this join worked properly. ResultUnit and ResultValueType are generated based on CharacteristicName using a lookup table, which is then joined with the full dataset. ResultDetectionCondition is then generated for values that were unable to be measured or values that were not reported. If ResultDetectionCondition is generated, ResultUnit is removed. 
+  Phosphorus and Nitrogen Results are compared to their respective detection limits set by the laboratory that analyzed the samples. If any are below detection, ResultDetectionQuantitationLimitMeasure, ResultDetectionQuantitationLimitUnit, and ResultDetectionQuantitationLimitType are all generated. 
   - `07_EDM_tables_consistent_naming_format.R` — *fill information*
   - `08_prepare-datastream-crosswalks.R` — *fill information*
   - `09_format-datastream.R` — *fill information*
