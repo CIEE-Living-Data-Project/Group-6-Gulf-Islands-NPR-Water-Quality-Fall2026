@@ -29,7 +29,6 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 │   ├── spatial-data/
 │   │   ├── Greenburn and Roe Lake Maps.qgz
 │   │   ├── Locations.csv
-│   │   ├── Locations.xlsx
 │   │   └── station-coordinates-screenshot.png
 │   │
 │   └── water-quality/
@@ -73,10 +72,9 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 │           └── GINPR Water Quality Monitoring Protocol 2025_v1_ZH.docx
 │
 ├── metadata/
-│   ├── gulf-islands-project-metadata.Rmd
 │   ├── protocol-summaries/
 │   │   └── Gulf Islands metadata.xlsx
-│   └── DataStream_Dataset_Level_Metadata.md
+│   ├── DataStream_Dataset_Level_Metadata.md
 │
 ├── outputs/
 │   ├── cleaned_all_data.csv
@@ -123,7 +121,6 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 │
 ├── .gitignore
 ├── .Rprofile
-├── DataStream_Dataset_Level_Metadata.md
 ├── GINPR_Entity_Relationship_Diagram.pdf
 ├── Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026.Rproj
 ├── README.md
