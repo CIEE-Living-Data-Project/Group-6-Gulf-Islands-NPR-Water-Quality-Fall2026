@@ -336,9 +336,7 @@ grab_data <- grab_data |>
 
 grab_data |>
   dplyr::count(Site) #looks fine
-<<<<<<< HEAD:scripts/Tidy_Grab_Samples.R
-grab_data |>
-=======
+
 #we know from information provided in 2015 there was only one station (A)
 #so for Greenburn Station and Roe Station we know that these are referring to A
 #We can correct that here 
@@ -350,16 +348,15 @@ site_lookup <- tibble::tribble(
   "Roe Station",        "Roe Station A",)
 
 # Apply corrections, keeping names that are already standardized and replace with correct name
-grab_data <- grab_data %>%
-  dplyr::left_join(site_lookup, by = "Site") %>%
-  dplyr::mutate(Site = dplyr::coalesce(Site_corrected, Site)) %>%
+grab_data <- grab_data |>
+  dplyr::left_join(site_lookup, by = "Site") |>
+  dplyr::mutate(Site = dplyr::coalesce(Site_corrected, Site)) |>
   dplyr::select(-Site_corrected)
-grab_data %>%
+grab_data |>
   dplyr::count(Site) 
 
 
-grab_data %>%
->>>>>>> ef95f47ac5562cccac9f4df6357504ab2cf29218:scripts/03_Tidy_Grab_Samples.R
+grab_data |>
   dplyr::count(`Sample Level`) #looks fine
 grab_data |>
   dplyr::count(Lab) #looks fine
