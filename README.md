@@ -150,27 +150,27 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 
 - `docs/` — Supporting documentation  including laboratory reports and monitoring protocols
   - `lab-reports/`
-    - `2025_ALS_Lab Analysis Deliverable (VA25D2281_0_XLR).xlsx` — *fill information*
-    - `Final Greenburn Lake V24B002_1 Detailed 2024 03 13 1138.pdf` — *fill information*
-    - `Final Roe Lake V24B001_1 Detailed 2024 03 13 1137.pdf` — *fill information*
-    - `Greenburn & Roe - Summary 2017 12 20.pdf` — *fill information*
-    - `Greenburn Station Water Quality 2015 2.PDF` — *fill information*
-    - `Greenburn Station Water Quality 2015.PDF` — *fill information*
-    - `Greenburn Station Water Quality 2016.pdf` — *fill information*
-    - `Greenburn Station Water Quality Lab Report 2016.xls` — *fill information*
-    - `GreenburnV19L010_1 Summary 2019 12 18 1550.pdf` — *fill information*
-    - `RESULTS V24L026_1 Detailed 2024 12 18 1548.pdf` — *fill information*
-    - `Roe Station Water Quality 2015 (2).PDF` — *fill information*
-    - `Roe Station Water Quality 2016 Part 1.pdf` — *fill information*
-    - `Roe Station Water Quality 2016 Part 2.pdf` — *fill information*
-    - `Roe Station Water Quality Lab Report 2015.xls` — *fill information*
-    - `RoeV19L011_1 Summary 2019 12 18 1551.pdf` — *fill information*
-    - `V18K038_1 Summary 2018 12 06 1534.pdf` — *fill information*
-    - `V18L021_1 Summary 2018 12 19 1652.pdf` — *fill information*
-    - `V21L048_1 Summary 2022 01 11 1720.pdf` — *fill information*
-    - `V21L052_1 Summary 2022 01 26 1721.pdf` — *fill information*
-    - `V22L005_2 Summary 2023 01 04 1602 ROE.pdf` — *fill information*
-    - `V22L046_1 Summary 2023 01 04 1338 GREENBURN.pdf` — *fill information*
+    - `2025_ALS_Lab Analysis Deliverable (VA25D2281_0_XLR).xlsx` — Lab report for Greenburn Station grab samples December 2025
+    - `Final Greenburn Lake V24B002_1 Detailed 2024 03 13 1138.pdf` — Lab report for Greenburn Station grab samples January – February 2024
+    - `Final Roe Lake V24B001_1 Detailed 2024 03 13 1137.pdf` — Lab report for Roe Station grab samples January – February 2024
+    - `Greenburn & Roe - Summary 2017 12 20.pdf` — Lab report for Greenburn and Roe Station grab samples November 2017
+    - `Greenburn Station Water Quality 2015 2.PDF` — Lab report for Greenburn Station grab samples November 2015
+    - `Greenburn Station Water Quality 2015.PDF` — Lab report for Greenburn Station grab samples June 2015
+    - `Greenburn Station Water Quality 2016.pdf` — Lab report for Greenburn Station grab samples November 2016
+    - `Greenburn Station Water Quality Lab Report 2016.xls` — Lab report for Greenburn Station grab samples November 2015
+    - `GreenburnV19L010_1 Summary 2019 12 18 1550.pdf` — Lab report for Greenburn Station grab samples December 2019
+    - `RESULTS V24L026_1 Detailed 2024 12 18 1548.pdf` — Lab report for Roe and Greenburn Station grab samples December 2024
+    - `Roe Station Water Quality 2015 (2).PDF` — Lab report for Roe Station grab samples July 2015
+    - `Roe Station Water Quality 2016 Part 1.pdf` — Lab report for Roe Station grab samples November 2016
+    - `Roe Station Water Quality 2016 Part 2.pdf` — Lab report for Roe Station grab samples December 2016
+    - `Roe Station Water Quality Lab Report 2015.xls` — Lab report for Roe Station grab samples July 2015
+    - `RoeV19L011_1 Summary 2019 12 18 1551.pdf` — Lab report for Roe Station grab samples December 2019
+    - `V18K038_1 Summary 2018 12 06 1534.pdf` — Lab report for Greenburn Station grab samples November 2018
+    - `V18L021_1 Summary 2018 12 19 1652.pdf` — Lab report for Roe Station grab samples December 2018
+    - `V21L048_1 Summary 2022 01 11 1720.pdf` — Lab report for Roe Station grab samples December 2021
+    - `V21L052_1 Summary 2022 01 26 1721.pdf` — Lab report for Greenburn Station grab samples December 2021
+    - `V22L005_2 Summary 2023 01 04 1602 ROE.pdf` — Lab report for Roe Station grab samples November 2022
+    - `V22L046_1 Summary 2023 01 04 1338 GREENBURN.pdf` — Lab report for Greenburn Station grab samples December 2022
   - `monitoring-protocols/`
     - `archived-protocols/`
       - `GINPR Water Quality Monitoring 2015 Protocol Development V4.docx` — *fill information*
