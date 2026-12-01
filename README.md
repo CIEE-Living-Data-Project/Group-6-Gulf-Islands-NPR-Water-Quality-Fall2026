@@ -190,8 +190,8 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 
 - `scripts/` — R scripts for data cleaning, validation, analysis, and other project workflows.
   - `01_renv_setup.R` — *fill information*
-  - `02_grab_cross_reference.R` — *fill information*
-  - `03_Tidy_Grab_Samples.R` — *fill information*
+  - `02_grab_cross_reference.R` — Imports and compares the grab sample data in the raw dataset, and the grab sample data compiled from the lab reports, in order to identify any value discrepancies.
+  - `03_Tidy_Grab_Samples.R` — Imports the raw grab sample dataset and the lab report dataset, Identifies and corrects raw data and report conflicts.Creates a temporary shared key 'date_site'.Left joins the original dataset to the report dataset by 'date_site'. Separates Top/Bottom sample information from the site variable to make consistent with other datasets. Checks for string errors and outliers in the data. Writes a tidy_grab_samples.csv.
   - `04_Tidy_Sechii_YSI_Fieldlog.R` — *fill information*
   - `05_Combining_3_datasets.R` — *fill information*
   - `06_observation_level_metadata.R` — Imports cleaned dataset and generates metadata following Datastream's upload format. DataStream requires that characteristic metadata is entered alongside each result. This script generates the metadata following DataStream's allowed characteristics. 
@@ -208,7 +208,7 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
   - `cleaned_secchi.csv` — *fill information*
   - `cleaned_YSI.csv` — *fill information*
   - `join_full_dataset.csv` — *fill information*
-  - `tidy_grab_samples.csv` — *fill information*
+  - `tidy_grab_samples.csv` — Contains the cleaned grab sample data produced by 03_Tidy_Grab_Samples.R. 
   - `datastream-config/`
     - `datastream-allowed-values.csv` — *fill information*
     - `datastream-characteristic-requirements.csv` — *fill information*
