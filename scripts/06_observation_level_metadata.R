@@ -313,9 +313,11 @@ join_full_dataset <- join_full_dataset %>%
                                                                        #Didn't record at 9m
                                                                        ifelse(is.na(ResultValue) & `Date (YYYY-MM-DD)` == "2019-12-02", "Not Reported", 
                                                                               #not reported; no comments
-                                                                              ifelse(is.na(ResultValue) & `Date (YYYY-MM-DD)` == "2015-06-08", "Not Reported", 
+                                                                              ifelse(is.na(ResultValue) & `Date (YYYY-MM-DD)` == "2015-06-15", "Not Reported",
+                                                                                     #not reported; no comments
+                                                                                     ifelse(is.na(ResultValue) & `Date (YYYY-MM-DD)` == "2015-06-08", "Not Reported",
                                                                                      #All the rest should not have anything for ResultDetectionCondition
-                                                                                     NA))))))))
+                                                                                     NA)))))))))
 #Now check it worked
 is_na <- join_full_dataset %>%
   filter(is.na(ResultValue)) 
