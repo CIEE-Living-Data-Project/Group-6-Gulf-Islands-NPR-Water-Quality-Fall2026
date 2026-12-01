@@ -55,9 +55,7 @@ generate_monitoringlocation <- function(i_dataset, i_name) {
     #Dataset name is the same for all rows
     mutate(DatasetName = "Gulf Islands National Park Water Quality Dataset",
            #Monitoring location ID combines the lake ID and the letter
-           MonitoringLocationID = str_c(MonitoringLocationIDlake, site_letter, sep = ""),
-           #Monitoring location name combines lake name, letter, and station string and separates these by spaces
-           MonitoringLocationName = str_c(MonitoringLocationlake, site_letter, station, sep = " ")) %>%
+           MonitoringLocationID = str_c(MonitoringLocationIDlake, site_letter, sep = "")) %>%
     #Removes the initial columns that were used to generate the metadata
     select(-c("site_letter", "MonitoringLocationIDlake", "MonitoringLocationlake", "station"))
   
@@ -202,7 +200,7 @@ sec_data <- long_full_dataset %>%
 
 ysi_data <- long_full_dataset %>%
   filter(grepl("YSI", Observation_ID, ignore.case = FALSE)) %>%
-  filter(grepl("Temperature, water|Dissolved oxygen (DO)|Specific conductance", CharacteristicName, ignore.case = FALSE))
+  filter(grepl("Temperature, water|Dissolved oxygen|Specific conductance", CharacteristicName, ignore.case = FALSE))
 
 grab_data <- long_full_dataset %>%
   filter(grepl("GRA", Observation_ID, ignore.case = FALSE)) %>%
@@ -518,4 +516,6 @@ col_total <- ncol(join_full_dataset)
 #______________________________________________________________________________________________________
 # Saving the output
 
-readr::write_csv(join_full_dataset, "outputs/join_full_dataset.csv", col_names = TRUE)
+readr::write_csv(join_full_dataset, 
+                 here::here("outputs", "join_full_dataset.csv"),
+                 col_names = TRUE)
