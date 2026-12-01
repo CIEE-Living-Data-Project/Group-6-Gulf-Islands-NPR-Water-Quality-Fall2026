@@ -413,12 +413,9 @@ join_full_dataset <- join_full_dataset %>%
 
 join_full_dataset <- join_full_dataset %>%
   # Activity Type
-  ## Field Msr/Obs-Integrated Vertical Profile: "A discrete measurement collected in the field that represents an integrated portion or segment of a vertical track within the study area."
-  dplyr::mutate(ActivityType = ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Field Msr/Obs-Integrated Vertical Profile", 
-                               ## Field Msr/Obs: "Discrete measurements collected by observations or using equipment other than portable loggers (e.g. YSI) in the field."
+  dplyr::mutate(ActivityType = ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Field Msr/Obs-Portable Data Logger", 
                                   ifelse(str_detect(Observation_ID, "SEC") == TRUE, "Field Msr/Obs", 
-                                      ## Sample-Integrated Vertical Profile: "A discrete sample that represents an integrated portion or segment of a vertical track within the study area."
-                                      ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Sample-Integrated Vertical Profile", NA)))) %>%
+                                      ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Sample-Routine", NA)))) %>%
   # All the values for Activity Type should have parsed, so making sure there are no NAs
   assertr::assert(not_na, ActivityType) %>%
   # Activity Media Type
