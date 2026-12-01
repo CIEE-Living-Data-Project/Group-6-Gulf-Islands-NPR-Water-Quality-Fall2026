@@ -1,6 +1,5 @@
 ####################################################
 ## script for setting up the group 6 renv library
-## sorry I don't really understand how renv works yet. Giving it a go.
 ## Last update by Teagan Oct 28, 2026
 ####################################################
 
