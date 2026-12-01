@@ -424,8 +424,18 @@ join_full_dataset <- join_full_dataset %>%
   # Renaming ActivityStartDate
   dplyr::rename(ActivityStartDate = `Date (YYYY-MM-DD)`) %>%
   # Renaming ActivityStartTime
-  dplyr::rename(ActivityStartTime = Time) %>%
+  dplyr::rename(ActivityStartTime = Time)
+
+# Checking the number of NAs in the time for a assertr check
+verify_starttime_na <- join_full_dataset %>%
+  filter(is.na(ActivityStartTime)) %>%
+  nrow()
+
+join_full_dataset <- join_full_dataset %>%
+  # Changing the time to lubridate format
   dplyr::mutate(ActivityStartTime = hms(ActivityStartTime)) %>%
+  # Making sure that the conversion did not drop any times
+  assertr::verify(sum(is.na(ActivityStartTime)) == verify_starttime_na) %>%
   # Setting ActivityStartTimeZone
   ## The time zone should be -07:00 or -08:00 for Gulf Islands National Park
   dplyr::mutate(ActivityStartTimeZone = ifelse((month(ActivityStartDate) == 11 | month(ActivityStartDate) == 12 | month(ActivityStartDate) == 1 | month(ActivityStartDate) == 2), "-08:00", ifelse(!is.na(ActivityStartTime), "-07:00", NA))) %>%
