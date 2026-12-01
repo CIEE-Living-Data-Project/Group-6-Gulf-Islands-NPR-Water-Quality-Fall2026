@@ -430,7 +430,7 @@ join_full_dataset <- join_full_dataset %>%
   dplyr::rename(ActivityStartTime = Time) %>%
   dplyr::mutate(ActivityStartTime = hms(ActivityStartTime)) %>%
   # Setting ActivityStartTimeZone
-  ## The time zone should be -07:00 for Gulf Islands National Park
+  ## The time zone should be -07:00 or -08:00 for Gulf Islands National Park
   dplyr::mutate(ActivityStartTimeZone = ifelse((month(ActivityStartDate) == 11 | month(ActivityStartDate) == 12 | month(ActivityStartDate) == 1 | month(ActivityStartDate) == 2), "-08:00", ifelse(!is.na(ActivityStartTime), "-07:00", NA))) %>%
   # There is no specified ActivityEndDate
   dplyr::mutate(ActivityEndDate = NA) %>%
@@ -447,7 +447,7 @@ join_full_dataset <- join_full_dataset %>%
 # Filling out Equipment Information 
     dplyr::mutate(SampleCollectionEquipmentName = ifelse(str_detect(Observation_ID, "SEC") == TRUE, "Secchi Disk",
                                                     ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Probe/Sensor",
-                                                       ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Water Bottle", NA))))
+                                                       ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Van Dorn Bottle", NA))))
 
 #______________________________________________________________________________________________________
 # Preparing lab-related fields for lab metadata (from cleaned and joined data) -----------------------------------------
