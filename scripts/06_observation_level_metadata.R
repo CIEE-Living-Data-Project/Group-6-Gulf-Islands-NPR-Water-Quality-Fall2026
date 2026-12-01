@@ -313,7 +313,7 @@ join_full_dataset <- join_full_dataset %>%
                                                                        #Didn't record at 9m
                                                                        ifelse(is.na(ResultValue) & `Date (YYYY-MM-DD)` == "2019-12-02", "Not Reported", 
                                                                               #not reported; no comments
-                                                                              ifelse(is.na(ResultValue) & `Date (YYYY-MM-DD)` == "2015-06-15", "Not Reported", 
+                                                                              ifelse(is.na(ResultValue) & `Date (YYYY-MM-DD)` == "2015-06-08", "Not Reported", 
                                                                                      #All the rest should not have anything for ResultDetectionCondition
                                                                                      NA))))))))
 #Now check it worked
@@ -517,5 +517,6 @@ col_total <- ncol(join_full_dataset)
 # Saving the output
 
 readr::write_csv(join_full_dataset, 
-                 here::here("outputs", "join_full_dataset.csv"),
+                 here::here("outputs", "join_full_dataset.csv"), 
                  col_names = TRUE)
+
