@@ -17,27 +17,16 @@ renv::restore()
 
 #renv::snapshot()
 #______________________________________________________________________________________________________
-# Reading the messy files ------------------------------------------------------------------------------------------------#
+# Reading the cleaned dataset ------------------------------------------------------------------------------------------------#
 
-#Read in messy excel file
-grab_samples <-read_excel(
-  here('data', 'water-quality', 'GINPR Water Quality Data 2015-2025_CURRENT.xlsx'),
-  sheet = "Grab samples (Lab Analysis)")
+full_dataset <- readr::read_csv(
+  here::here('outputs', 'cleaned_all_data.csv'),
+  col_types = readr::cols(.default = 
+                            readr::col_character()))
 
-ysi_samples <-read_excel(
-  here('data', 'water-quality', 'GINPR Water Quality Data 2015-2025_CURRENT.xlsx'),
-  sheet = "YSI Data")
 
-secchi_samples <-read_excel(
-  here('data', 'water-quality', 'GINPR Water Quality Data 2015-2025_CURRENT.xlsx'),
-  sheet = "Secchi depth")
-
-#Rename columns so they are R friendly
-names(grab_samples) <- c("date_ymd", "site", "depth_m", "totalN_mgL", "N_methoddetectionlimit", "totalP_mgL", "P_methoddetectionlimit", "lab", "comments", "entered_by")
-names(ysi_samples) <- c("site", "date_ymd", "depth_m", "temperature_c", "do_mgperL", "spcond_uSpercm", "comments")
-names(secchi_samples) <- c("date_ymd", "site", "time", "secchi_depth_m", "secchi_depth_disappeared_m", "secchi_depth_reappered_m", "average_secchi_depth_m", "cloud_cover", "wind_conditions", "comments")
-
-#-------------------------------------------------------------------------------------------------------------------------#
+#______________________________________________________________________________________________________
+# Monitoring location ID Function ------------------------------------------------------------------------------------------------#
 #Generate monitoring location metadata using a function
 #This function takes 2 inputs: 
 #the dataset you want to generate the metadata for e.g. grab_samples (i_dataset)
@@ -46,17 +35,17 @@ generate_monitoringlocation <- function(i_dataset, i_name) {
   i_dataset <- i_dataset %>%
     #First looks through the sites to identify if it is A, B, or C. 
     #If there are no letters, it assumes it is A, to account for the 2015 samples
-    mutate(site_letter = ifelse(!grepl("A|B|C", site), "A", 
-                                ifelse(grepl("\\bA\\b", site), "A", 
-                                       ifelse(grepl("\\bB\\b", site), "B", 
-                                              ifelse(grepl("\\bC\\b", site), "C", "error"))))) %>%
+    mutate(site_letter = ifelse(!grepl("A|B|C", Site), "A", 
+                                ifelse(grepl("\\bA\\b", Site), "A", 
+                                       ifelse(grepl("\\bB\\b", Site), "B", 
+                                              ifelse(grepl("\\bC\\b", Site), "C", "error"))))) %>%
     #Next it determines what lake it is
     #Then depending on the lake, it generates a lake ID code
-    mutate(MonitoringLocationIDlake = ifelse(grepl("Greenburn", site), "GB", 
-                                             ifelse(grepl("Roe", site), "R", "error"))) %>%
+    mutate(MonitoringLocationIDlake = ifelse(grepl("Greenburn", Site), "GB", 
+                                             ifelse(grepl("Roe", Site), "R", "error"))) %>%
     #This one just keeps the lake name
-    mutate(MonitoringLocationlake = ifelse(grepl("Greenburn", site), "Greenburn", 
-                                           ifelse(grepl("Roe", site), "Roe", "error"))) %>%
+    mutate(MonitoringLocationlake = ifelse(grepl("Greenburn", Site), "Greenburn", 
+                                           ifelse(grepl("Roe", Site), "Roe", "error"))) %>%
 
     mutate(station = "station")
   
@@ -73,28 +62,15 @@ generate_monitoringlocation <- function(i_dataset, i_name) {
     select(-c("site_letter", "MonitoringLocationIDlake", "MonitoringLocationlake", "station"))
   
   #Creates an output name for the dataset that is then stored in the .GlobalEnv with that name
-  outputname = paste0(i_name, "_updated_metadata")
+  outputname = paste0(i_name)
   assign(outputname, i_dataset, envir = .GlobalEnv)
 }
 
-#-------------------------------------------------------------------------------------------------------------------------#
-#Now run this function for all messy datasets
-generate_monitoringlocation(grab_samples, "grab_samples")
-generate_monitoringlocation(secchi_samples, "secchi_samples")
-generate_monitoringlocation(ysi_samples, "ysi_samples")
+# Run the function -------------------------------------------------------------------------------------------------------------------------#
+#Now run this function for cleaned dataset
+generate_monitoringlocation(full_dataset, "full_dataset")
 
-#-------------------------------------------------------------------------------------------------------------------------#
-#Now read in cleaned dataset csv file
-#Ran into a bunch of problems with R assuming that the secchi data was supposed to be T/F
-#This code makes sure that is creates all columns as characters so as to keep all values
-full_dataset <- readr::read_csv(
-  here::here('outputs', 'cleaned_all_data.csv'),
-  col_types = readr::cols(.default = 
-                            readr::col_character()))
 
-#Was having the most issues with secchi data so check it ran properly here
-secchi_check <- full_dataset %>%
-  filter(grepl("SEC33", Observation_ID))
 #______________________________________________________________________________________________________
 # Pivot Data -------------------------------------------------------------------------------------------------------------------------#
 
