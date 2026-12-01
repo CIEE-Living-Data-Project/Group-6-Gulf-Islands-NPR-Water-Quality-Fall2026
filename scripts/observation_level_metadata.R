@@ -439,7 +439,7 @@ join_full_dataset <- join_full_dataset %>%
   ## Secchi depth is not included here, and is in its own category
   dplyr::rename(ActivityDepthHeightMeasure = `Depth (m)`) %>%
   # Including ActivityDepthHeightUnit
-  dplyr::mutate(ActivityDepthHeightUnit = "m") %>%
+  dplyr::mutate(ActivityDepthHeightUnit = ifelse(!is.na(ActivityDepthHeightMeasure), "m", NA)) %>%
 
 # Filling out Equipment Information 
     dplyr::mutate(SampleCollectionEquipmentName = ifelse(str_detect(Observation_ID, "SEC") == TRUE, "Secchi Disk",
