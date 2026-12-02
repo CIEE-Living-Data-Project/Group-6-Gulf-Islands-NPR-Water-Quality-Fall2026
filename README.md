@@ -29,7 +29,6 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 │   ├── spatial-data/
 │   │   ├── Greenburn and Roe Lake Maps.qgz
 │   │   ├── Locations.csv
-│   │   ├── Locations.xlsx
 │   │   └── station-coordinates-screenshot.png
 │   │
 │   └── water-quality/
@@ -73,10 +72,9 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 │           └── GINPR Water Quality Monitoring Protocol 2025_v1_ZH.docx
 │
 ├── metadata/
-│   ├── gulf-islands-project-metadata.Rmd
 │   ├── protocol-summaries/
 │   │   └── Gulf Islands metadata.xlsx
-│   └── DataStream_Dataset_Level_Metadata.md
+│   ├── DataStream_Dataset_Level_Metadata.md
 │
 ├── outputs/
 │   ├── cleaned_all_data.csv
@@ -123,7 +121,6 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 │
 ├── .gitignore
 ├── .Rprofile
-├── DataStream_Dataset_Level_Metadata.md
 ├── GINPR_Entity_Relationship_Diagram.pdf
 ├── Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026.Rproj
 ├── README.md
@@ -150,27 +147,27 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 
 - `docs/` — Supporting documentation  including laboratory reports and monitoring protocols
   - `lab-reports/`
-    - `2025_ALS_Lab Analysis Deliverable (VA25D2281_0_XLR).xlsx` — *fill information*
-    - `Final Greenburn Lake V24B002_1 Detailed 2024 03 13 1138.pdf` — *fill information*
-    - `Final Roe Lake V24B001_1 Detailed 2024 03 13 1137.pdf` — *fill information*
-    - `Greenburn & Roe - Summary 2017 12 20.pdf` — *fill information*
-    - `Greenburn Station Water Quality 2015 2.PDF` — *fill information*
-    - `Greenburn Station Water Quality 2015.PDF` — *fill information*
-    - `Greenburn Station Water Quality 2016.pdf` — *fill information*
-    - `Greenburn Station Water Quality Lab Report 2016.xls` — *fill information*
-    - `GreenburnV19L010_1 Summary 2019 12 18 1550.pdf` — *fill information*
-    - `RESULTS V24L026_1 Detailed 2024 12 18 1548.pdf` — *fill information*
-    - `Roe Station Water Quality 2015 (2).PDF` — *fill information*
-    - `Roe Station Water Quality 2016 Part 1.pdf` — *fill information*
-    - `Roe Station Water Quality 2016 Part 2.pdf` — *fill information*
-    - `Roe Station Water Quality Lab Report 2015.xls` — *fill information*
-    - `RoeV19L011_1 Summary 2019 12 18 1551.pdf` — *fill information*
-    - `V18K038_1 Summary 2018 12 06 1534.pdf` — *fill information*
-    - `V18L021_1 Summary 2018 12 19 1652.pdf` — *fill information*
-    - `V21L048_1 Summary 2022 01 11 1720.pdf` — *fill information*
-    - `V21L052_1 Summary 2022 01 26 1721.pdf` — *fill information*
-    - `V22L005_2 Summary 2023 01 04 1602 ROE.pdf` — *fill information*
-    - `V22L046_1 Summary 2023 01 04 1338 GREENBURN.pdf` — *fill information*
+    - `2025_ALS_Lab Analysis Deliverable (VA25D2281_0_XLR).xlsx` — Lab report for Greenburn Station grab samples December 2025
+    - `Final Greenburn Lake V24B002_1 Detailed 2024 03 13 1138.pdf` — Lab report for Greenburn Station grab samples January – February 2024
+    - `Final Roe Lake V24B001_1 Detailed 2024 03 13 1137.pdf` — Lab report for Roe Station grab samples January – February 2024
+    - `Greenburn & Roe - Summary 2017 12 20.pdf` — Lab report for Greenburn and Roe Station grab samples November 2017
+    - `Greenburn Station Water Quality 2015 2.PDF` — Lab report for Greenburn Station grab samples November 2015
+    - `Greenburn Station Water Quality 2015.PDF` — Lab report for Greenburn Station grab samples June 2015
+    - `Greenburn Station Water Quality 2016.pdf` — Lab report for Greenburn Station grab samples November 2016
+    - `Greenburn Station Water Quality Lab Report 2016.xls` — Lab report for Greenburn Station grab samples November 2015
+    - `GreenburnV19L010_1 Summary 2019 12 18 1550.pdf` — Lab report for Greenburn Station grab samples December 2019
+    - `RESULTS V24L026_1 Detailed 2024 12 18 1548.pdf` — Lab report for Roe and Greenburn Station grab samples December 2024
+    - `Roe Station Water Quality 2015 (2).PDF` — Lab report for Roe Station grab samples July 2015
+    - `Roe Station Water Quality 2016 Part 1.pdf` — Lab report for Roe Station grab samples November 2016
+    - `Roe Station Water Quality 2016 Part 2.pdf` — Lab report for Roe Station grab samples December 2016
+    - `Roe Station Water Quality Lab Report 2015.xls` — Lab report for Roe Station grab samples July 2015
+    - `RoeV19L011_1 Summary 2019 12 18 1551.pdf` — Lab report for Roe Station grab samples December 2019
+    - `V18K038_1 Summary 2018 12 06 1534.pdf` — Lab report for Greenburn Station grab samples November 2018
+    - `V18L021_1 Summary 2018 12 19 1652.pdf` — Lab report for Roe Station grab samples December 2018
+    - `V21L048_1 Summary 2022 01 11 1720.pdf` — Lab report for Roe Station grab samples December 2021
+    - `V21L052_1 Summary 2022 01 26 1721.pdf` — Lab report for Greenburn Station grab samples December 2021
+    - `V22L005_2 Summary 2023 01 04 1602 ROE.pdf` — Lab report for Roe Station grab samples November 2022
+    - `V22L046_1 Summary 2023 01 04 1338 GREENBURN.pdf` — Lab report for Greenburn Station grab samples December 2022
   - `monitoring-protocols/`
     - `archived-protocols/`
       - `GINPR Water Quality Monitoring 2015 Protocol Development V4.docx` — *fill information*
@@ -190,11 +187,14 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 
 - `scripts/` — R scripts for data cleaning, validation, analysis, and other project workflows.
   - `01_renv_setup.R` — *fill information*
-  - `02_grab_cross_reference.R` — *fill information*
-  - `03_Tidy_Grab_Samples.R` — *fill information*
+  - `02_grab_cross_reference.R` — Imports and compares the grab sample data in the raw dataset, and the grab sample data compiled from the lab reports, in order to identify any value discrepancies.
+  - `03_Tidy_Grab_Samples.R` — Imports the raw grab sample dataset and the lab report dataset, Identifies and corrects raw data and report conflicts.Creates a temporary shared key 'date_site'.Left joins the original dataset to the report dataset by 'date_site'. Separates Top/Bottom sample information from the site variable to make consistent with other datasets. Checks for string errors and outliers in the data. Writes a tidy_grab_samples.csv.
   - `04_Tidy_Sechii_YSI_Fieldlog.R` — *fill information*
   - `05_Combining_3_datasets.R` — *fill information*
-  - `06_observation_level_metadata.R` — *fill information*
+  - `06_observation_level_metadata.R` — Imports cleaned dataset and generates metadata following Datastream's upload format. DataStream requires that characteristic metadata is entered alongside each result. This script generates the metadata following DataStream's allowed characteristics. 
+  First, the script imports the full cleaned dataset. Then a function is generated which takes in i_dataset, being the dataset you want to generate the metadata for, and i_name, which is used to generate a name in your Global Environment to store your data. This function is then run on the full cleaned dataset, generating Dataset Name, MonitoringLocationID, and MonitoringLocationName. Next, the dataset is pivoted into long format, the format DataStream expects. A validation check using the assertr package and verify function are used to ensure that the pivot worked correctly. 
+  Then CharacteristicName is generated. Because of how the pivot works, it will create several NA values, the data is separated back into separate datasets being YSI, Grab samples, and Secchi, the NA values are filtered out, and these datasets are rejoined. Another check ensures that this join worked properly. ResultUnit and ResultValueType are generated based on CharacteristicName using a lookup table, which is then joined with the full dataset. ResultDetectionCondition is then generated for values that were unable to be measured or values that were not reported. If ResultDetectionCondition is generated, ResultUnit is removed. 
+  Phosphorus and Nitrogen Results are compared to their respective detection limits set by the laboratory that analyzed the samples. If any are below detection, ResultDetectionQuantitationLimitMeasure, ResultDetectionQuantitationLimitUnit, and ResultDetectionQuantitationLimitType are all generated. 
   - `07_EDM_tables_consistent_naming_format.R` — *fill information*
   - `08_prepare-datastream-crosswalks.R` — *fill information*
   - `09_format-datastream.R` — *fill information*
@@ -205,7 +205,7 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
   - `cleaned_secchi.csv` — *fill information*
   - `cleaned_YSI.csv` — *fill information*
   - `join_full_dataset.csv` — *fill information*
-  - `tidy_grab_samples.csv` — *fill information*
+  - `tidy_grab_samples.csv` — Contains the cleaned grab sample data produced by 03_Tidy_Grab_Samples.R. 
   - `datastream-config/`
     - `datastream-allowed-values.csv` — *fill information*
     - `datastream-characteristic-requirements.csv` — *fill information*

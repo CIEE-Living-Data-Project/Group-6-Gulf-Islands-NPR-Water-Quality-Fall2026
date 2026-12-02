@@ -17,27 +17,16 @@ renv::restore()
 
 #renv::snapshot()
 #______________________________________________________________________________________________________
-# Reading the messy files ------------------------------------------------------------------------------------------------#
+# Reading the cleaned dataset ------------------------------------------------------------------------------------------------#
 
-#Read in messy excel file
-grab_samples <-read_excel(
-  here('data', 'water-quality', 'GINPR Water Quality Data 2015-2025_CURRENT.xlsx'),
-  sheet = "Grab samples (Lab Analysis)")
+full_dataset <- readr::read_csv(
+  here::here('outputs', 'cleaned_all_data.csv'),
+  col_types = readr::cols(.default = 
+                            readr::col_character()))
 
-ysi_samples <-read_excel(
-  here('data', 'water-quality', 'GINPR Water Quality Data 2015-2025_CURRENT.xlsx'),
-  sheet = "YSI Data")
 
-secchi_samples <-read_excel(
-  here('data', 'water-quality', 'GINPR Water Quality Data 2015-2025_CURRENT.xlsx'),
-  sheet = "Secchi depth")
-
-#Rename columns so they are R friendly
-names(grab_samples) <- c("date_ymd", "site", "depth_m", "totalN_mgL", "N_methoddetectionlimit", "totalP_mgL", "P_methoddetectionlimit", "lab", "comments", "entered_by")
-names(ysi_samples) <- c("site", "date_ymd", "depth_m", "temperature_c", "do_mgperL", "spcond_uSpercm", "comments")
-names(secchi_samples) <- c("date_ymd", "site", "time", "secchi_depth_m", "secchi_depth_disappeared_m", "secchi_depth_reappered_m", "average_secchi_depth_m", "cloud_cover", "wind_conditions", "comments")
-
-#-------------------------------------------------------------------------------------------------------------------------#
+#______________________________________________________________________________________________________
+# Monitoring location ID Function ------------------------------------------------------------------------------------------------#
 #Generate monitoring location metadata using a function
 #This function takes 2 inputs: 
 #the dataset you want to generate the metadata for e.g. grab_samples (i_dataset)
@@ -46,17 +35,17 @@ generate_monitoringlocation <- function(i_dataset, i_name) {
   i_dataset <- i_dataset %>%
     #First looks through the sites to identify if it is A, B, or C. 
     #If there are no letters, it assumes it is A, to account for the 2015 samples
-    mutate(site_letter = ifelse(!grepl("A|B|C", site), "A", 
-                                ifelse(grepl("\\bA\\b", site), "A", 
-                                       ifelse(grepl("\\bB\\b", site), "B", 
-                                              ifelse(grepl("\\bC\\b", site), "C", "error"))))) %>%
+    mutate(site_letter = ifelse(!grepl("A|B|C", Site), "A", 
+                                ifelse(grepl("\\bA\\b", Site), "A", 
+                                       ifelse(grepl("\\bB\\b", Site), "B", 
+                                              ifelse(grepl("\\bC\\b", Site), "C", "error"))))) %>%
     #Next it determines what lake it is
     #Then depending on the lake, it generates a lake ID code
-    mutate(MonitoringLocationIDlake = ifelse(grepl("Greenburn", site), "GB", 
-                                             ifelse(grepl("Roe", site), "R", "error"))) %>%
+    mutate(MonitoringLocationIDlake = ifelse(grepl("Greenburn", Site), "GB", 
+                                             ifelse(grepl("Roe", Site), "R", "error"))) %>%
     #This one just keeps the lake name
-    mutate(MonitoringLocationlake = ifelse(grepl("Greenburn", site), "Greenburn", 
-                                           ifelse(grepl("Roe", site), "Roe", "error"))) %>%
+    mutate(MonitoringLocationlake = ifelse(grepl("Greenburn", Site), "Greenburn", 
+                                           ifelse(grepl("Roe", Site), "Roe", "error"))) %>%
 
     mutate(station = "station")
   
@@ -66,35 +55,20 @@ generate_monitoringlocation <- function(i_dataset, i_name) {
     #Dataset name is the same for all rows
     mutate(DatasetName = "Gulf Islands National Park Water Quality Dataset",
            #Monitoring location ID combines the lake ID and the letter
-           MonitoringLocationID = str_c(MonitoringLocationIDlake, site_letter, sep = ""),
-           #Monitoring location name combines lake name, letter, and station string and separates these by spaces
-           MonitoringLocationName = str_c(MonitoringLocationlake, site_letter, station, sep = " ")) %>%
+           MonitoringLocationID = str_c(MonitoringLocationIDlake, site_letter, sep = "")) %>%
     #Removes the initial columns that were used to generate the metadata
     select(-c("site_letter", "MonitoringLocationIDlake", "MonitoringLocationlake", "station"))
   
   #Creates an output name for the dataset that is then stored in the .GlobalEnv with that name
-  outputname = paste0(i_name, "_updated_metadata")
+  outputname = paste0(i_name)
   assign(outputname, i_dataset, envir = .GlobalEnv)
 }
 
-#-------------------------------------------------------------------------------------------------------------------------#
-#Now run this function for all messy datasets
-generate_monitoringlocation(grab_samples, "grab_samples")
-generate_monitoringlocation(secchi_samples, "secchi_samples")
-generate_monitoringlocation(ysi_samples, "ysi_samples")
+# Run the function -------------------------------------------------------------------------------------------------------------------------#
+#Now run this function for cleaned dataset
+generate_monitoringlocation(full_dataset, "full_dataset")
 
-#-------------------------------------------------------------------------------------------------------------------------#
-#Now read in cleaned dataset csv file
-#Ran into a bunch of problems with R assuming that the secchi data was supposed to be T/F
-#This code makes sure that is creates all columns as characters so as to keep all values
-full_dataset <- readr::read_csv(
-  here::here('outputs', 'cleaned_all_data.csv'),
-  col_types = readr::cols(.default = 
-                            readr::col_character()))
 
-#Was having the most issues with secchi data so check it ran properly here
-secchi_check <- full_dataset %>%
-  filter(grepl("SEC33", Observation_ID))
 #______________________________________________________________________________________________________
 # Pivot Data -------------------------------------------------------------------------------------------------------------------------#
 
@@ -226,7 +200,7 @@ sec_data <- long_full_dataset %>%
 
 ysi_data <- long_full_dataset %>%
   filter(grepl("YSI", Observation_ID, ignore.case = FALSE)) %>%
-  filter(grepl("Temperature, water|Dissolved oxygen (DO)|Specific conductance", CharacteristicName, ignore.case = FALSE))
+  filter(grepl("Temperature, water|Dissolved oxygen|Specific conductance", CharacteristicName, ignore.case = FALSE))
 
 grab_data <- long_full_dataset %>%
   filter(grepl("GRA", Observation_ID, ignore.case = FALSE)) %>%
@@ -339,9 +313,11 @@ join_full_dataset <- join_full_dataset %>%
                                                                        #Didn't record at 9m
                                                                        ifelse(is.na(ResultValue) & `Date (YYYY-MM-DD)` == "2019-12-02", "Not Reported", 
                                                                               #not reported; no comments
-                                                                              ifelse(is.na(ResultValue) & `Date (YYYY-MM-DD)` == "2015-06-15", "Not Reported", 
+                                                                              ifelse(is.na(ResultValue) & `Date (YYYY-MM-DD)` == "2015-06-15", "Not Reported",
+                                                                                     #not reported; no comments
+                                                                                     ifelse(is.na(ResultValue) & `Date (YYYY-MM-DD)` == "2015-06-08", "Not Reported",
                                                                                      #All the rest should not have anything for ResultDetectionCondition
-                                                                                     NA))))))))
+                                                                                     NA)))))))))
 #Now check it worked
 is_na <- join_full_dataset %>%
   filter(is.na(ResultValue)) 
@@ -413,12 +389,9 @@ join_full_dataset <- join_full_dataset %>%
 
 join_full_dataset <- join_full_dataset %>%
   # Activity Type
-  ## Field Msr/Obs-Integrated Vertical Profile: "A discrete measurement collected in the field that represents an integrated portion or segment of a vertical track within the study area."
-  dplyr::mutate(ActivityType = ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Field Msr/Obs-Integrated Vertical Profile", 
-                               ## Field Msr/Obs: "Discrete measurements collected by observations or using equipment other than portable loggers (e.g. YSI) in the field."
+  dplyr::mutate(ActivityType = ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Field Msr/Obs-Portable Data Logger", 
                                   ifelse(str_detect(Observation_ID, "SEC") == TRUE, "Field Msr/Obs", 
-                                      ## Sample-Integrated Vertical Profile: "A discrete sample that represents an integrated portion or segment of a vertical track within the study area."
-                                      ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Sample-Integrated Vertical Profile", NA)))) %>%
+                                      ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Sample-Routine", NA)))) %>%
   # All the values for Activity Type should have parsed, so making sure there are no NAs
   assertr::assert(not_na, ActivityType) %>%
   # Activity Media Type
@@ -427,10 +400,21 @@ join_full_dataset <- join_full_dataset %>%
   # Renaming ActivityStartDate
   dplyr::rename(ActivityStartDate = `Date (YYYY-MM-DD)`) %>%
   # Renaming ActivityStartTime
-  dplyr::rename(ActivityStartTime = Time) %>%
+  dplyr::rename(ActivityStartTime = Time)
+
+# Checking the number of NAs in the time for a assertr check
+verify_starttime_na <- join_full_dataset %>%
+  filter(is.na(ActivityStartTime)) %>%
+  nrow()
+
+join_full_dataset <- join_full_dataset %>%
+  # Changing the time to lubridate format
+  dplyr::mutate(ActivityStartTime = hms(ActivityStartTime)) %>%
+  # Making sure that the conversion did not drop any times
+  assertr::verify(sum(is.na(ActivityStartTime)) == verify_starttime_na) %>%
   # Setting ActivityStartTimeZone
-  ## The time zone should be -07:00 for Gulf Islands National Park
-  dplyr::mutate(ActivityStartTimeZone = ifelse(!is.na(ActivityStartTime), "-07:00", NA)) %>%
+  ## The time zone should be -07:00 or -08:00 for Gulf Islands National Park
+  dplyr::mutate(ActivityStartTimeZone = ifelse((month(ActivityStartDate) == 11 | month(ActivityStartDate) == 12 | month(ActivityStartDate) == 1 | month(ActivityStartDate) == 2), "-08:00", ifelse(!is.na(ActivityStartTime), "-07:00", NA))) %>%
   # There is no specified ActivityEndDate
   dplyr::mutate(ActivityEndDate = NA) %>%
   # There is no specified ActivityEndTime
@@ -441,12 +425,12 @@ join_full_dataset <- join_full_dataset %>%
   ## Secchi depth is not included here, and is in its own category
   dplyr::rename(ActivityDepthHeightMeasure = `Depth (m)`) %>%
   # Including ActivityDepthHeightUnit
-  dplyr::mutate(ActivityDepthHeightUnit = "m") %>%
+  dplyr::mutate(ActivityDepthHeightUnit = ifelse(!is.na(ActivityDepthHeightMeasure), "m", NA)) %>%
 
 # Filling out Equipment Information 
     dplyr::mutate(SampleCollectionEquipmentName = ifelse(str_detect(Observation_ID, "SEC") == TRUE, "Secchi Disk",
                                                     ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Probe/Sensor",
-                                                       ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Water Bottle", NA))))
+                                                       ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Van Dorn Bottle", NA))))
 
 #______________________________________________________________________________________________________
 # Preparing lab-related fields for lab metadata (from cleaned and joined data) -----------------------------------------
@@ -534,4 +518,7 @@ col_total <- ncol(join_full_dataset)
 #______________________________________________________________________________________________________
 # Saving the output
 
-readr::write_csv(join_full_dataset, "outputs/join_full_dataset.csv", col_names = TRUE)
+readr::write_csv(join_full_dataset, 
+                 here::here("outputs", "join_full_dataset.csv"), 
+                 col_names = TRUE)
+

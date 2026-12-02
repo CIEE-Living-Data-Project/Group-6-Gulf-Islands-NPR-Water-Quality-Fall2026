@@ -6,26 +6,17 @@
 ## Last update: Nov 19, 2026                       ##
 ####################################################
 
-#restoring the renv lockfile
-renv::restore()
+#reminder to restore the renv lockfile!
+#renv::restore()
 
-library(renv)
-library(dplyr)
-library(assertr)
-library(stringdist) 
-library(tidyverse)
-library(GGally)
-library(lubridate)
-library(here)
-library(readxl)
-library(stringr)
+here::i_am("scripts/Tidy_Grab_Samples.R")
 
 ## import the data ##
 grab_originals <-readxl::read_excel(
-  here('data', 'water-quality', 'GINPR Water Quality Data 2015-2025_CURRENT.xlsx'),
+  here::here('data', 'water-quality', 'GINPR Water Quality Data 2015-2025_CURRENT.xlsx'),
   sheet = "Grab samples (Lab Analysis)")
 
-grab_reports <-readr::read_csv('data/water-quality/Grab Sample Data for Validation  - Sheet1.csv')
+grab_reports <-readr::read_csv(here::here('data','water-quality', 'Grab Sample Data for Validation  - Sheet1.csv'))
 
 ## initial inspection of the data ##
 dim(grab_originals) #shows the table dimensions: 124 rows and 10 columns
@@ -35,21 +26,21 @@ summary(grab_reports)
 
 #Sample dates for Greenburn and Roe sites have been mixed up at the end of 2022. Dataset says Greenburn sites done 2022-11-28, and Roe sites done 2022-12-12, but lab reports say opposite
 #using mutate() to flip the dates in grab_originals for the sake of the following checkpoints, which rely on rows being in the same order
-grab_originals <- grab_originals %>% 
+grab_originals <- grab_originals |> 
   dplyr::mutate(`Date (YYYY-MM-DD)` = dplyr::case_when(
     `Date (YYYY-MM-DD)` == as.Date("2022-11-28") ~ as.Date("2000-01-01"),
     TRUE ~ as.Date(`Date (YYYY-MM-DD)`)))
-grab_originals <- grab_originals %>% 
+grab_originals <- grab_originals |> 
   dplyr::mutate(`Date (YYYY-MM-DD)` = dplyr::case_when(
     `Date (YYYY-MM-DD)` == as.Date("2022-12-12") ~ as.Date("2022-11-28"),
     TRUE ~ as.Date(`Date (YYYY-MM-DD)`)))
-grab_originals <- grab_originals %>% 
+grab_originals <- grab_originals |> 
   dplyr::mutate(`Date (YYYY-MM-DD)` = dplyr::case_when(
     `Date (YYYY-MM-DD)` == as.Date("2000-01-01") ~ as.Date("2022-12-12"),
     TRUE ~ as.Date(`Date (YYYY-MM-DD)`)))
 
 #Roe site samples from December 2018. Original dates are 2018-12-10 and report dates are 2018-12-11. Other datasets have 2018-12-10, sticking with this and changing the report dates. Doing this preemptively because I know this will otherwise cause verify() to fail when I temporarily make a date_site column to cross reference and combine the datasheets.
-grab_reports <- grab_reports %>% 
+grab_reports <- grab_reports |> 
   dplyr::mutate(`Date Sampled (YYYY-MM-DD)` = dplyr::case_when(
     `Site` == "Roe A Bottom" & `Date Sampled (YYYY-MM-DD)` == as.Date("2018-12-11") ~ as.Date("2018-12-10"),
     `Site` == "Roe A Top" & `Date Sampled (YYYY-MM-DD)` == as.Date("2018-12-11") ~ as.Date("2018-12-10"),
@@ -61,10 +52,10 @@ grab_reports <- grab_reports %>%
 
 ######ensuring row order is the same between spreadsheets#####
 #making a new column with date + site so that each row has a unique key
-grab_originals <- grab_originals %>% 
+grab_originals <- grab_originals |> 
   tidyr::unite(col = "date_site", `Date (YYYY-MM-DD)`, Site, sep = "_", remove = FALSE)
 
-grab_reports <- grab_reports %>% 
+grab_reports <- grab_reports |> 
   tidyr::unite(col = "date_site", `Date Sampled (YYYY-MM-DD)`, Site, sep = "_", remove = FALSE)
 
 #sorting the spreadsheets by date_site so that hopefully row orders match
@@ -73,31 +64,31 @@ grab_reports <- dplyr::arrange(grab_reports, date_site, .by_group = FALSE)
 
 ### commented this part out in post so that these rows are preserved in the final data set.
 # #missing lab report information for the Roe Station samples from June 2015, filtering out these rows from both datasets to streamline verification. 
-# grab_originals <- grab_originals %>% filter(!(date_site == "2015-06-10_Roe Station" | date_site == "2015-06-11_Roe Station"))
-# grab_reports <- grab_reports %>% filter(!(date_site == "2015-06-10_Roe Station" | date_site == "2015-06-11_Roe Station"))
+# grab_originals <- grab_originals |> dplyr::filter(!(date_site == "2015-06-10_Roe Station" | date_site == "2015-06-11_Roe Station"))
+# grab_reports <- grab_reports |> dplyr::filter(!(date_site == "2015-06-10_Roe Station" | date_site == "2015-06-11_Roe Station"))
 
 ######cross referencing values by column######
 
 #comparing date_site values
-grab_originals %>%
+grab_originals |>
   assertr::verify(date_site == grab_reports$date_site)
 #success!!
 
 ###commented out the rest of the checks in post so that final script runs smoothly, comments with feedback from each check are preserved
-### note that row numbers with failures identified where checked after removing rows for 2015-06-10_Roe Station and date_site 2015-06-11_Roe Station (this is the information that verify() returns). Rows with conflicts are referred to by corresponding date and site in the conflict resolution section of the script.
+### note that row numbers with failures identified where checked after removing rows for 2015-06-10_Roe Station and 2015-06-11_Roe Station (this is the information that verify() returns). Rows with conflicts are referred to by corresponding date and site in the conflict resolution section of the script.
 
 # #comparing site values
-# grab_originals %>%
+# grab_originals |>
 #   assertr::verify(`Site` == grab_reports$`Site`)
 # #all good
 # 
 # #comparing values of Depth (m)
-# grab_originals %>%
+# grab_originals |>
 #   assertr::verify(`Depth (m)` == grab_reports$`Depth (M)`)
 # #only failures are NA values. Most reports don't explicitly state depth.
 
 # #comparing values of Total N
-# grab_originals %>%
+# grab_originals |>
 #   assertr::verify(`Total N (mg/L)` == grab_reports$`Total N (mg/L)`)
 # #4 failures at rows 25, 65, 66, 105.
 # grab_originals[25, "Total N (mg/L)"] #1.18
@@ -111,17 +102,17 @@ grab_originals %>%
 
 # #comparing N method detection limit
 # #first need to change values in grab_reports entered with '<'. assertr::verify() reads these as NA values
-# grab_reports <- grab_reports %>% 
+# grab_reports <- grab_reports |> 
 #   dplyr::mutate(`N method detection limit (mg/L)` = dplyr::case_when(
 #     `N method detection limit (mg/L)` == "<0.02" ~ 0.02,
 #     TRUE ~ as.numeric(`N method detection limit (mg/L)`)))
 # 
-# grab_originals %>%
+# grab_originals |>
 #   assertr::verify(`N method detection limit (mg/L)` == grab_reports$`N method detection limit (mg/L)`)
 # #all good
 
 # #comparing values of Total P 
-# grab_originals %>%
+# grab_originals |>
 #   assertr::verify(`Total P (mg/L)` == grab_reports$`Total P (mg/L)`)
 # #3 failures at rows 2, 26, 50.
 # grab_originals[2, "Total P (mg/L)"] #0.41
@@ -133,21 +124,21 @@ grab_originals %>%
 
 # #comparing values of P method detection limit (mg/L) 
 # #first need to change values in grab_reports entered with '<'. assertr::verify() reads these as NA values
-# grab_reports <- grab_reports %>% 
+# grab_reports <- grab_reports |> 
 #   dplyr::mutate(`P method detection limit (mg/L)` = dplyr::case_when(
 #     `P method detection limit (mg/L)` == "<0.0005" ~ 0.0005,
 #     TRUE ~ as.numeric(`P method detection limit (mg/L)`)))
-# grab_originals %>%
+# grab_originals |>
 #   assertr::verify(`P method detection limit (mg/L)` == grab_reports$`P method detection limit (mg/L)`)
 # #1 failure because of missing value at row 50 in grab_reports, filled in as 0.0005 in grab_originals 
 
 # #comparing dates
-# grab_originals %>%
+# grab_originals |>
 #   assertr::verify(`Date (YYYY-MM-DD)` == grab_reports$`Date Sampled (YYYY-MM-DD)`)
 # #same failures as date_site, as expected
 
 # #verifying that dates in grab_reports$`Date Sampled (if different than Report)` are either identical to grab_originals$`Date (YYYY-MM-DD)`, or empty values (NA).
-# grab_originals %>%
+# grab_originals |>
 #   assertr::verify(`Date (YYYY-MM-DD)` == grab_reports$`Date Sampled (if different than Report)` | is.na(grab_reports$`Date Sampled (if different than Report)`)) 
 # #25 failures at rows 2,17,18,19,20,25,26,93,94,95,96,97,98,111,112,113,114,115,116,117,118,119,120,121,122
 # 
@@ -167,13 +158,13 @@ grab_originals %>%
 # #grab_originals 2025-12-04 from 111-122, grab_reports 12/2/2025 from 111-116, then 12/1/2025 from 117-122
 
 # #checking that none of the date recieved values are earlier than the date sampled values
-# grab_reports <- grab_reports%>%
+# grab_reports <- grab_reports|>
 #   dplyr::mutate(days_diff = as.numeric(`Date Received` - `Date Sampled (YYYY-MM-DD)`))
 # summary(grab_reports) #holy moly why is the lowest days_diff values -729?? That's not right
 # unique(grab_reports$days_diff) #-729 and -1 are both impossible
 # #the -729 value comes from the recieved date year being entered as 2019 instead of 2021 (went back to the original lab report just to confirm!)
 #I'll correct the received date 
-grab_reports <- grab_reports %>% 
+grab_reports <- grab_reports |> 
   dplyr::mutate(`Date Received` = dplyr::case_when(
     `Date Received` == as.Date("2019-12-16") ~ as.Date("2021-12-16"),
     TRUE ~ as.Date(`Date Received`)))
@@ -186,7 +177,7 @@ grab_reports <- grab_reports %>%
 #need to make a new grab_report datasheet retaining only the date_site key and relevant unique columns
 summary(grab_reports)
 
-unique_grab_reports <- grab_reports %>%
+unique_grab_reports <- grab_reports |>
   dplyr::select( date_site, `Date Received`, `N Lab ID`, `N Method ID`, `N Laboratory Method`, 
           `P Lab ID`, `P Method ID`, `P Laboratory Method`, `Report File Name`)
 
@@ -202,7 +193,7 @@ summary(grab_data)
 
 #Greenburn station sample from 2015-06-09
 #makes more sense that this sample would be collected on the same day as the other sample on 2015-06-08, as shown in the report. Correcting to match report dates with mutate()
-grab_data <- grab_data %>% 
+grab_data <- grab_data |> 
   dplyr::mutate(`Date (YYYY-MM-DD)` = dplyr::case_when(
     `Date (YYYY-MM-DD)` == as.Date("2015-06-09") ~ as.Date("2015-06-08"),
     TRUE ~ as.Date(`Date (YYYY-MM-DD)`)))
@@ -210,7 +201,7 @@ grab_data <- grab_data %>%
 #2016-11-21_Greenburn B Bottom, 	2016-11-21_Greenburn B Top, 	2016-11-21_Greenburn C Bottom, 2016-11-21_Greenburn C Top
 #report specifies that Greenburn A samples were sampled on 2016-11-21 and the rest on 2016-11-23, but in grab_originals these are all sampled on the same day, I’m thinking the latter could easily be a data entry mistake.
 #correcting to match report with mutate()
-grab_data <- grab_data %>% 
+grab_data <- grab_data |> 
   dplyr::mutate(`Date (YYYY-MM-DD)` = dplyr::case_when(
     `Site` == "Greenburn B Bottom" & `Date (YYYY-MM-DD)` == as.Date("2016-11-21") ~ as.Date("2016-11-23"),
     `Site` == "Greenburn B Top" & `Date (YYYY-MM-DD)` == as.Date("2016-11-21") ~ as.Date("2016-11-23"),
@@ -221,7 +212,7 @@ grab_data <- grab_data %>%
 #Roe Lake samples from 2024-02-01
 #Lab report says these were sampled 2024-01-29 and received 2024-02-01. Despite site and lab proximity, I still think going from sampling to reception at the lab in one day is probably rare, given there’s only one instance where both reports and spreadsheet agree on a 0 day turnaround time (rows 91 and 92, both 2024-02-01, all the more reason I suspect 93-98 to be misentered in the spreadsheet)
 #correcting to match report with mutate
-grab_data <- grab_data %>% 
+grab_data <- grab_data |> 
   dplyr::mutate(`Date (YYYY-MM-DD)` = dplyr::case_when(
     `Site` == "Roe A Bottom" & `Date (YYYY-MM-DD)` == as.Date("2024-02-01") ~ as.Date("2024-01-29"),
     `Site` == "Roe A Top" & `Date (YYYY-MM-DD)` == as.Date("2024-02-01") ~ as.Date("2024-01-29"),
@@ -234,7 +225,7 @@ grab_data <- grab_data %>%
 #Greenburn and Roe Lake samples from 2025-12-04, grab_reports say Greenburn samples on 2025-12-02, and Roe Samples on 2025-12-01
 #reports are definitely right here, because 2025-12-04 makes ∆Dates (Recieved - Sampled) a negative value!!
 #correcting to match reports with mutate
-grab_data <- grab_data %>% 
+grab_data <- grab_data |> 
   dplyr::mutate(`Date (YYYY-MM-DD)` = dplyr::case_when(
     `Site` == "Greenburn A Bottom" & `Date (YYYY-MM-DD)` == as.Date("2025-12-04") ~ as.Date("2025-12-02"),
     `Site` == "Greenburn A Top" & `Date (YYYY-MM-DD)` == as.Date("2025-12-04") ~ as.Date("2025-12-02"),
@@ -252,7 +243,7 @@ grab_data <- grab_data %>%
 
 #Roe C samples on 2016-12-05, report says sampled on 2016-12-07. YSI sheet also has samples from 2016-12-07, so going with report dates.
 #correcting to match reports with mutate
-grab_data <- grab_data %>% 
+grab_data <- grab_data |> 
   dplyr::mutate(`Date (YYYY-MM-DD)` = dplyr::case_when(
     `Site` == "Roe C Bottom" & `Date (YYYY-MM-DD)` == as.Date("2016-12-05") ~ as.Date("2016-12-07"),
     `Site` == "Roe C Top" & `Date (YYYY-MM-DD)` == as.Date("2016-12-05") ~ as.Date("2016-12-07"),
@@ -261,19 +252,19 @@ grab_data <- grab_data %>%
 #Roe Lake 2015-06-10 and 2015-06-11 samples
 #There's no report to reference for these dates, but I suspect this to be a data entry mistake because these dates and the two above go June 8,9,10,11 and the June 9th date was definitely incorrect. Other datasheets all have a Roe Lake sampling date on 2015-06-15, so I'm going to change these dates to match.
 #correcting to match other datasets with mutate
-grab_data <- grab_data %>% 
+grab_data <- grab_data |> 
   dplyr::mutate(`Date (YYYY-MM-DD)` = dplyr::case_when(
     `Site` == "Roe Station" & `Date (YYYY-MM-DD)` == as.Date("2015-06-10") ~ as.Date("2015-06-15"),
     `Site` == "Roe Station" & `Date (YYYY-MM-DD)` == as.Date("2015-06-11") ~ as.Date("2015-06-15"),
     TRUE ~ as.Date(`Date (YYYY-MM-DD)`)))
 
-#write_csv(grab_data, file= "grab_tidy_dates.csv")
+#write_csv(grab_data, file= here::here("outputs","grab_tidy_dates.csv"))
 
 
 ### Total N conflicts ###
 #Lab report says Roe B Bottom 2021-12-13 should be 1.31 and Roe B Top 2021-12-13 should be 1.16 Values got flipped around in the original datasheet.
 #correcting to match lab report with mutate
-grab_data <- grab_data %>% 
+grab_data <- grab_data |> 
   dplyr::mutate(`Total N (mg/L)` = dplyr::case_when(
     `Site` == "Roe B Bottom" & `Date (YYYY-MM-DD)` == as.Date("2021-12-13") & `Total N (mg/L)`== 1.16 ~ 1.31,
     `Site` == "Roe B Top" & `Date (YYYY-MM-DD)` == as.Date("2021-12-13") & `Total N (mg/L)`== 1.31 ~ 1.16,
@@ -281,7 +272,7 @@ grab_data <- grab_data %>%
 
 #Lab report says Greenburn A Bottom 2024-12-03 should be 0.76 for Total N, but original datasheet says 0.75
 #correcting to match lab report with mutate
-grab_data <- grab_data %>% 
+grab_data <- grab_data |> 
   dplyr::mutate(`Total N (mg/L)` = dplyr::case_when(
     `Site` == "Greenburn A Bottom" & `Date (YYYY-MM-DD)` == as.Date("2024-12-03") & `Total N (mg/L)`== 0.750 ~ 0.76,
     TRUE ~ as.numeric(`Total N (mg/L)`)))
@@ -290,7 +281,7 @@ grab_data <- grab_data %>%
 ### P method detection limit (mg/L) ###
 #One conflict because of missing value at Roe C Top, 2018-12-10 in grab_reports, filled in as 0.0005 in grab_data
 #changing to NA with mutate
-grab_data <- grab_data %>% 
+grab_data <- grab_data |> 
   dplyr::mutate(`P method detection limit (mg/L)` = dplyr::case_when(
     `Site` == "Roe C Top" & `Date (YYYY-MM-DD)` == as.Date("2018-12-10") & `P method detection limit (mg/L)`== 0.0005 ~ NA,
     TRUE ~ as.numeric(`P method detection limit (mg/L)`)))
@@ -302,7 +293,7 @@ grab_data <- grab_data %>%
 #other subsets of the overall dataset format site names as "Lake Station N" but the Grab Sample subset is formatted "Lake N Top/Bottom" 
 #I'll make Top/Bottom it's own column called `Sample Level` and change site names to match the other subsets
 
-grab_data <- grab_data %>%
+grab_data <- grab_data |>
   dplyr::mutate(`Sample Level` = dplyr::case_when(
       `Site` == "Greenburn A Bottom" ~ "Bottom",
       `Site` == "Greenburn A Top" ~ "Top",
@@ -323,7 +314,7 @@ grab_data <- grab_data %>%
       TRUE ~ " "),
     .after = Site)
 
-grab_data <- grab_data %>%
+grab_data <- grab_data |>
   dplyr::mutate(`Site` = dplyr::case_when(
     `Site` == "Greenburn A Bottom" ~ "Greenburn Station A",
     `Site` == "Greenburn A Top" ~ "Greenburn Station A",
@@ -343,8 +334,9 @@ grab_data <- grab_data %>%
 #### identifying and correcting string errors ####
 ##################################################
 
-grab_data %>%
+grab_data |>
   dplyr::count(Site) #looks fine
+
 #we know from information provided in 2015 there was only one station (A)
 #so for Greenburn Station and Roe Station we know that these are referring to A
 #We can correct that here 
@@ -356,40 +348,40 @@ site_lookup <- tibble::tribble(
   "Roe Station",        "Roe Station A",)
 
 # Apply corrections, keeping names that are already standardized and replace with correct name
-grab_data <- grab_data %>%
-  dplyr::left_join(site_lookup, by = "Site") %>%
-  dplyr::mutate(Site = dplyr::coalesce(Site_corrected, Site)) %>%
+grab_data <- grab_data |>
+  dplyr::left_join(site_lookup, by = "Site") |>
+  dplyr::mutate(Site = dplyr::coalesce(Site_corrected, Site)) |>
   dplyr::select(-Site_corrected)
-grab_data %>%
+grab_data |>
   dplyr::count(Site) 
 
 
-grab_data %>%
+grab_data |>
   dplyr::count(`Sample Level`) #looks fine
-grab_data %>%
+grab_data |>
   dplyr::count(Lab) #looks fine
-grab_data %>%
+grab_data |>
   dplyr::count(`Entered by`) #looks fine
-grab_data %>%
-  dplyr::count(`N Lab ID`) %>%
+grab_data |>
+  dplyr::count(`N Lab ID`) |>
   print(n = 124) #looks fine
-grab_data %>%
-  dplyr::count(`N Method ID`) %>%
+grab_data |>
+  dplyr::count(`N Method ID`) |>
   print(n = 124) #looks fine
-grab_data %>%
-  dplyr::count(`N Laboratory Method`)%>%
+grab_data |>
+  dplyr::count(`N Laboratory Method`)|>
   print(n = 124) #looks fine
-grab_data %>%
-  dplyr::count(`P Lab ID`) %>%
+grab_data |>
+  dplyr::count(`P Lab ID`) |>
   print(n = 124) #looks fine
-grab_data %>%
-  dplyr::count(`P Method ID`) %>%
+grab_data |>
+  dplyr::count(`P Method ID`) |>
   print(n = 124) #looks fine
-grab_data %>%
-  dplyr::count(`P Laboratory Method`)%>%
+grab_data |>
+  dplyr::count(`P Laboratory Method`)|>
   print(n = 124) #looks fine
-grab_data %>%
-  dplyr::count(`Report File Name`)%>%
+grab_data |>
+  dplyr::count(`Report File Name`)|>
   print(n = 124) #looks fine
 
 ##################################################
@@ -398,9 +390,9 @@ grab_data %>%
 
 summary(grab_data)
 
-hist(grab_data$`Depth (m)`, nclass = 30)
-hist(grab_data$`Total N (mg/L)`, nclass = 30)
-hist(grab_data$`Total P (mg/L)`, nclass = 30) #crazy outlying 0.41 here, but I'm inclined to preserve it. It is recorded as 0.41 in the lab report, too.
+graphics::hist(grab_data$`Depth (m)`, nclass = 30)
+graphics::hist(grab_data$`Total N (mg/L)`, nclass = 30)
+graphics::hist(grab_data$`Total P (mg/L)`, nclass = 30) #crazy outlying 0.41 here, but I'm inclined to preserve it. It is recorded as 0.41 in the lab report, too.
 
 
 ###### final tasks #########
@@ -410,11 +402,11 @@ hist(grab_data$`Total P (mg/L)`, nclass = 30) #crazy outlying 0.41 here, but I'm
 ##################################################
 
 #reorder columns
-grab_data <- grab_data %>%
+grab_data <- grab_data |>
   dplyr::relocate(`Date Received`, .after = `Date (YYYY-MM-DD)`)
-grab_data <- grab_data %>%
+grab_data <- grab_data |>
   dplyr::relocate(`N Lab ID`, `N Method ID`, `N Laboratory Method`, `P Lab ID`, `P Method ID`, `P Laboratory Method`, .after = `P method detection limit (mg/L)`)
-grab_data <- grab_data %>%
+grab_data <- grab_data |>
   dplyr::relocate(`Comments`, .after = `Report File Name`)
 
 ## `Date Received` and `Date (YYYY-MM-DD)`
@@ -430,16 +422,16 @@ grab_data <- dplyr::rename(grab_data, `Date Sampled (YYYY-MM-DD)`= `Date (YYYY-M
 
 # want to merge lab report comments with the existing comments from grab_originals and enter any comments commented directly in excel, too
 
-grab_data <- grab_data %>% 
+grab_data <- grab_data |> 
   dplyr::mutate(`Grab Comments` = paste(Comments, grab_reports$Comments, sep = ". "))
 
-grab_data <- grab_data %>% 
+grab_data <- grab_data |> 
   dplyr::mutate(
-    `Grab Comments` = `Grab Comments` %>% 
+    `Grab Comments` = `Grab Comments` |> 
       stringr::str_remove_all("\\bNA\\b\\.\\s*|\\.\\s*\\bNA\\b|\\bNA\\b")
   )
 
-grab_data <- grab_data %>% 
+grab_data <- grab_data |> 
   dplyr::mutate(
     `Grab Comments` = dplyr::case_when(date_site == "2016-11-29_Roe B Bottom" ~ paste(`Grab Comments`, "MD:
 Did we get lake-bottom junk in the Total N sample? Can't find any notes to this effect but value is weirdly high.", sep = ". "), .default = `Grab Comments`))
@@ -451,16 +443,16 @@ Did we get lake-bottom junk in the Total N sample? Can't find any notes to this 
 #note: date_site should be kept until this point, but not needed for the final dataset. Original comments column should now be redundant
 #delete date_site column and Comments column
 
-grab_data <- grab_data %>% 
+grab_data <- grab_data |> 
   dplyr::select(-date_site, -Comments)
 
 #Adding Observation ID to give the the clean table a primary 
 #for the other data tables.Things will be named for "Grab" data GRA1, GRA2, GRA(#number of rows), etc 
-grab_data <- grab_data %>%
+grab_data <- grab_data |>
   dplyr::mutate(
     Observation_ID = paste0("GRA", dplyr::row_number()))
 
-grab_data <- grab_data %>%
+grab_data <- grab_data |>
   dplyr::relocate(Observation_ID, .before = 1) #move to first row of table 
 
 
@@ -468,7 +460,6 @@ grab_data <- grab_data %>%
 ####           Making tidy csv                ####
 ##################################################
 
-getwd()
-readr::write_csv(grab_data, file= "outputs/tidy_grab_samples.csv")
+readr::write_csv(grab_data, file= here::here("outputs", "tidy_grab_samples.csv"))
 
 
