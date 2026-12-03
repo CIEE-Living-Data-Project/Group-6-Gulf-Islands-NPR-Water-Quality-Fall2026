@@ -1,0 +1,5 @@
+observation_id,station,date,variable_id,value,unit,flag,limit_value,limit_type,latitude,longitude,MonitoringLocationHorizontalCoordinateReferenceSystem
+test-1,Roe Station A,2024-07-15,temperature,12.4,deg C,,,,48.8,-123.5,WGS84
+test-2,Roe Station A,2024-07-15,dissolved_oxygen,8.2,mg/L,,,,48.8,-123.5,WGS84
+test-3,Roe Station A,2024-07-15,total_n,0.15,mg/L,,,,48.8,-123.5,WGS84
+test-4,Roe Station A,2024-07-15,total_p,0.01,mg/L,<,0.01,RL,48.8,-123.5,WGS84

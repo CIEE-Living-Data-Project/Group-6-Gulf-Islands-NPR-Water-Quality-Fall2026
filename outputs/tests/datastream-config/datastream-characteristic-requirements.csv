@@ -1,0 +1,1662 @@
+CharacteristicName,fraction_required,speciation_required
+".alpha.-Amino-2,3-dihydro-5-methyl-3-oxo-4-isoxazolepropanoic acid",FALSE,FALSE
+.alpha.-Endosulfan,FALSE,FALSE
+.alpha.-Hexachlorocyclohexane,FALSE,FALSE
+".alpha.,2,6-Trichlorotoluene",FALSE,FALSE
+.beta.-Endosulfan,FALSE,FALSE
+.beta.-Heptachlor epoxide,FALSE,FALSE
+.beta.-Hexachlorocyclohexane,FALSE,FALSE
+.beta.-Sitosterol,FALSE,FALSE
+.delta.-Hexachlorocyclohexane,FALSE,FALSE
+.gamma.-Hexachlorocyclohexane,FALSE,FALSE
+.lambda.-Cyhalothrin,FALSE,FALSE
+(Heptadecafluorooctyl)phosphonic acid,FALSE,FALSE
+(R)-Dichlorprop,FALSE,FALSE
+"1-(3,4-dichlorophenyl)-3-methyl urea",FALSE,FALSE
+"1-Butanesulfonamide, 1,1,2,2,3,3,4,4,4-nonafluoro-N-methyl-",FALSE,FALSE
+1-Butanol,FALSE,FALSE
+"1-Decanesulfonic acid, 1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-heneicosafluoro-",FALSE,FALSE
+"1-Heptanesulfonic acid, 1,1,2,2,3,3,4,4,5,5,6,6,7,7,7-pentadecafluoro-",FALSE,FALSE
+1-Methylchrysene,FALSE,FALSE
+1-Methylnaphthalene,FALSE,FALSE
+1-Methylphenanthrene,FALSE,FALSE
+1-Naphthol,FALSE,FALSE
+1-Naphthol-d8,FALSE,FALSE
+"1-Octanaminium, N-(carboxymethyl)-3,4,4,5,5,6,6,7,7,8,8,8-dodecafluoro-N,N-dimethyl-, inner salt",FALSE,FALSE
+"1-Octanaminium, N-(carboxymethyl)-4,4,5,5,6,6,7,7,8,8,8-undecafluoro-N,N-dimethyl-, inner salt",FALSE,FALSE
+"1-Octanesulfonamide, N-[3-(dimethylamino)propyl]-1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluoro-",FALSE,FALSE
+1-Pentanol,FALSE,FALSE
+"1-Phenanthrenecarboxylic acid, 1,2,3,4,4a,4b,5,9,10,10a-decahydro-1,4a-dimethyl-7-(1-methylethyl)-, (1R-(1.alpha.,4a.beta., 4b.alpha.,10a.alpha.))-",FALSE,FALSE
+"1-Propanaminium, N-(carboxymethyl)-N,N-dimethyl-3-[[(3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluorooctyl)sulfonyl]amino]-, inner salt",FALSE,FALSE
+"1-Propanesulfonic acid, 1,1,2,2,3,3,3-heptafluoro-",FALSE,FALSE
+1-Propanol,FALSE,FALSE
+"1,1-Dichloroethane",FALSE,FALSE
+"1,1-Dichloroethylene",FALSE,FALSE
+"1,1-Dichloropropene",FALSE,FALSE
+"1,1,1-Trichloroethane",FALSE,FALSE
+"1,1,1,2-Tetrachloroethane",FALSE,FALSE
+"1,1,2-Trichloroethane",FALSE,FALSE
+"1,1,2,2-Tetrachloroethane",FALSE,FALSE
+"1,2-Dibromo-3-chloropropane",FALSE,FALSE
+"1,2-Dichlorobenzene-d4",FALSE,FALSE
+"1,2-Dichloroethane",FALSE,FALSE
+"1,2-Dichloroethane-d4",FALSE,FALSE
+"1,2-Dichloropropane",FALSE,FALSE
+"1,2-Dimethylnaphthalene",FALSE,FALSE
+"1,2-Diphenylhydrazine",FALSE,FALSE
+"1,2,3-Trichlorobenzene",FALSE,FALSE
+"1,2,3-Trichloropropane",FALSE,FALSE
+"1,2,3,4-Tetrachloro-5,6-dimethoxybenzene",FALSE,FALSE
+"1,2,3,4-Tetrachlorobenzene",FALSE,FALSE
+"1,2,3,4-Tetrahydronaphthalene",FALSE,FALSE
+"1,2,3,4,6,7,8-Heptachlorodibenzo-p-dioxin",FALSE,FALSE
+"1,2,3,4,6,7,8-Heptachlorodibenzo-p-dioxin-C13",FALSE,FALSE
+"1,2,3,4,6,7,8-Heptachlorodibenzofuran",FALSE,FALSE
+"1,2,3,4,6,7,8-Heptachlorodibenzofuran-C13",FALSE,FALSE
+"1,2,3,4,6,7,8,9-Octachlorodibenzo-p-dioxin",FALSE,FALSE
+"1,2,3,4,6,7,8,9-Octachlorodibenzofuran",FALSE,FALSE
+"1,2,3,4,7,8-Hexachlorodibenzo-p-dioxin",FALSE,FALSE
+"1,2,3,4,7,8-Hexachlorodibenzo-p-dioxin-C13",FALSE,FALSE
+"1,2,3,4,7,8-Hexachlorodibenzofuran",FALSE,FALSE
+"1,2,3,4,7,8-Hexachlorodibenzofuran-C13",FALSE,FALSE
+"1,2,3,4,7,8,9-Heptachlorodibenzofuran",FALSE,FALSE
+"1,2,3,4,7,8,9-Heptachlorodibenzofuran-13C12",FALSE,FALSE
+"1,2,3,5-Tetrachlorobenzene",FALSE,FALSE
+"1,2,3,6,7,8-Hexachlorodibenzo-p-dioxin",FALSE,FALSE
+"1,2,3,6,7,8-Hexachlorodibenzo-p-dioxin-C13",FALSE,FALSE
+"1,2,3,6,7,8-Hexachlorodibenzofuran",FALSE,FALSE
+"1,2,3,6,7,8-Hexachlorodibenzofuran-C13",FALSE,FALSE
+"1,2,3,7,8-Pentachlorodibenzo-p-dioxin",FALSE,FALSE
+"1,2,3,7,8-Pentachlorodibenzo-p-dioxin-C13",FALSE,FALSE
+"1,2,3,7,8-Pentachlorodibenzofuran",FALSE,FALSE
+"1,2,3,7,8-Pentachlorodibenzofuran-C13",FALSE,FALSE
+"1,2,3,7,8,9-Hexachlorodibenzo-p-dioxin",FALSE,FALSE
+"1,2,3,7,8,9-Hexachlorodibenzofuran",FALSE,FALSE
+"1,2,3,7,8,9-Hexachlorodibenzofuran-C13",FALSE,FALSE
+"1,2,4-Trichlorobenzene",FALSE,FALSE
+"1,2,4-Trimethylbenzene",FALSE,FALSE
+"1,2,4,5-Tetrachlorobenzene",FALSE,FALSE
+"1,2,6-Trimethylphenanthrene",FALSE,FALSE
+"1,3-Butadiene",FALSE,FALSE
+"1,3-Dichlorobenzene",FALSE,FALSE
+"1,3-Dichloropropane",FALSE,FALSE
+"1,3-Dichloropropene",FALSE,FALSE
+"1,3,4,6,7,8-Hexahydro-4,6,6,7,8,8-hexamethylcyclopenta[g]-2-benzopyran",FALSE,FALSE
+"1,3,5-Trichlorobenzene",FALSE,FALSE
+"1,3,5-Trimethylbenzene",FALSE,FALSE
+"1,4-Dichloro-cis-2-butene",FALSE,FALSE
+"1,4-Dichlorobenzene-d4",FALSE,FALSE
+"1,4-Difluorobenzene",FALSE,FALSE
+"1,4-Dioxane",FALSE,FALSE
+"1,4,6,7-Tetramethylnaphthalene",FALSE,FALSE
+"1,6,7-Trimethylnaphthalene",FALSE,FALSE
+"1,7-Dimethylfluorene",FALSE,FALSE
+"1,7-Dimethylphenanthrene",FALSE,FALSE
+"1,8-Dimethylphenanthrene",FALSE,FALSE
+10:2 Fluorotelomer sulfonic acid,FALSE,FALSE
+11-chloroeicosafluoro-3-oxaundecane-1-sulfonic acid,FALSE,FALSE
+12-Chlorodehydroabietic acid,FALSE,FALSE
+"12,14-Dichlorodehydroabietic acid",FALSE,FALSE
+14-Chlorodehydroabietic acid,FALSE,FALSE
+17.alpha.-Estradiol,FALSE,FALSE
+"1H,1H, 2H, 2H-Perfluorodecane sulfonic acid",FALSE,FALSE
+1rs Cis-Permethrin,FALSE,FALSE
+2-(Thiocyanomethylthio)Benzothiazole,FALSE,FALSE
+2-Butanol,FALSE,FALSE
+2-Chloro-4-isopropylamino-6-amino-s-triazine,FALSE,FALSE
+"2-Chloro-4,6-diamino-s-triazine",FALSE,FALSE
+2-Chloroethylvinylether,FALSE,FALSE
+2-Chloronaphthalene,FALSE,FALSE
+2-Chlorophenol-d4,FALSE,FALSE
+2-Choro-6-ethylamino-4-amino-s-triazine,FALSE,FALSE
+"2-Decenoic acid, 3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-hexadecafluoro-",FALSE,FALSE
+2-Fluorobiphenyl,FALSE,FALSE
+2-Hexanone,FALSE,FALSE
+2-Hydroxyatrazine,FALSE,FALSE
+2-Methylanthracene,FALSE,FALSE
+2-Methyldibenzothiophenes/3-Methyldibenzothiophenes,FALSE,FALSE
+2-Methylfluorene,FALSE,FALSE
+2-Methylnaphthalene,FALSE,FALSE
+2-Methylnaphthalene-D10,FALSE,FALSE
+2-Methylphenanthrene,FALSE,FALSE
+"2-Octenoic acid, 3,4,4,5,5,6,6,7,7,8,8,8-dodecafluoro-",FALSE,FALSE
+2-Pentanol,FALSE,FALSE
+"2,2-Dichloropropane",FALSE,FALSE
+"2,2,4,5,6,7,8,8-Octachloro-2,3,3a,4,7,7a-hexahydro-4,7-methano-1H-indene",FALSE,FALSE
+"2,2'-[1,2 ethanediylbis(oxy)]bis-ethanol diacetate",FALSE,FALSE
+"2,2',3,3',4-Pentachlorobiphenyl",FALSE,FALSE
+"2,2',3,3',4,4'-Hexachlorobiphenyl",FALSE,FALSE
+"2,2',3,4,4',5'-Hexabromodiphenyl ether",FALSE,FALSE
+"2,2',4,4'-Tetrabromodiphenyl ether",FALSE,FALSE
+"2,2',4,4'-Tetrachlorobiphenyl",FALSE,FALSE
+"2,3-Dichlorophenol",FALSE,FALSE
+"2,3,3-tris(4-methoxyphenyl)-N,N-dimethylprop-2-en-1-amine",FALSE,FALSE
+"2,3,4-Trichlorophenol",FALSE,FALSE
+"2,3,4,5- & 2,3,5,6- Tetrachlorophenol",FALSE,FALSE
+"2,3,4,5-Tetrachlorophenol",FALSE,FALSE
+"2,3,4,6-Tetrachlorophenol",FALSE,FALSE
+"2,3,4,6-Tetrachlorophenol mixt. with 2,3,5,6-Tetrachlorophenol",FALSE,FALSE
+"2,3,4,6,7,8-Hexachlorodibenzofuran",FALSE,FALSE
+"2,3,4,6,7,8-Hexachlorodibenzofuran-C13",FALSE,FALSE
+"2,3,4,7,8-Pentachlorodibenzofuran",FALSE,FALSE
+"2,3,4,7,8-Pentachlorodibenzofuran-C13",FALSE,FALSE
+"2,3,5-Trichlorophenol",FALSE,FALSE
+"2,3,5,6-Tetrachlorophenol",FALSE,FALSE
+"2,3,6-Trichlorophenol",FALSE,FALSE
+"2,3,6-Trichlorotoluene",FALSE,FALSE
+"2,3,6-Trimethylnaphthalene",FALSE,FALSE
+"2,3,7,8-Tetrachlorodibenzo-p-dioxin",FALSE,FALSE
+"2,3,7,8-Tetrachlorodibenzo-p-dioxin-C13",FALSE,FALSE
+"2,3,7,8-Tetrachlorodibenzofuran",FALSE,FALSE
+"2,3,7,8-Tetrachlorodibenzofuran-C13",FALSE,FALSE
+"2,4- & 2,5-Dichlorophenol",FALSE,FALSE
+"2,4-D",FALSE,FALSE
+"2,4-DB",FALSE,FALSE
+"2,4-Dichlorophenol",FALSE,FALSE
+"2,4-Dichlorophenol mixt. with 2,5-Dichlorophenol",FALSE,FALSE
+"2,4-Dichlorophenol-d3",FALSE,FALSE
+"2,4-Dichlorophenylacetic acid",FALSE,FALSE
+"2,4-Dimethyldibenzothiophene",FALSE,FALSE
+"2,4-Dimethylphenol",FALSE,FALSE
+"2,4-Dinitrophenol",FALSE,FALSE
+"2,4-Dinitrotoluene",FALSE,FALSE
+"2,4,4'-Tribromodiphenyl ether",FALSE,FALSE
+"2,4,5-T",FALSE,FALSE
+"2,4,5-Trichlorophenol",FALSE,FALSE
+"2,4,5-Trichlorotoluene",FALSE,FALSE
+"2,4,6-Tribromophenol",FALSE,FALSE
+"2,4,6-Trichloroanisole",FALSE,FALSE
+"2,4,6-Trichlorophenol",FALSE,FALSE
+"2,4,6-Trinitro-5-tert-butyl-m-xylene",FALSE,FALSE
+"2,5-Dibromobenzoic Acid",FALSE,FALSE
+"2,6-Dichlorobenzamide",FALSE,FALSE
+"2,6-Dichlorophenol",FALSE,FALSE
+"2,6-Dimethylnaphthalene",FALSE,FALSE
+"2,6-Dimethylnaphthalene-D12",FALSE,FALSE
+"2,6-Dimethylphenanthrene",FALSE,FALSE
+"2,6-Dinitrotoluene",FALSE,FALSE
+2H-Perfluoro-2-dodecenoic acid,FALSE,FALSE
+3-(Perfluorobutyl)propanoic acid,FALSE,FALSE
+"3-[[(Heptadecafluorooctyl)sulfonyl]amino]-N,N,N-trimethyl-1-propanaminium iodide",FALSE,FALSE
+3-Hydroxycarbofuran,FALSE,FALSE
+3-Iodo-2-propynyl butyl carbamate,FALSE,FALSE
+3-Methylcholanthrene,FALSE,FALSE
+3-Methylfluoranthene/Benzo[a]fluorene,FALSE,FALSE
+3-Methylphenanthrene,FALSE,FALSE
+"3-Pyridinecarboxamide, N-(2,4-difluorophenyl)-2-[3-(trifluoromethyl)phenoxy]-",FALSE,FALSE
+"3-Pyridinecarboxamide, N-(2+A2:A19,4-difluorophenyl)-2-[3-(trifluoromethyl)phenoxy]-",FALSE,FALSE
+"3,3'-Dichlorobenzidine",FALSE,FALSE
+"3,3',5,5'-Tetrachlorobiphenyl",FALSE,FALSE
+"3,4-Dichlorocatechol",FALSE,FALSE
+"3,4-Dichlorophenol",FALSE,FALSE
+"3,4,5-Trichlorocatechol",FALSE,FALSE
+"3,4,5-Trichloroguaiacol",FALSE,FALSE
+"3,4,5-Trichlorophenol",FALSE,FALSE
+"3,4,6-Trichlorocatechol",FALSE,FALSE
+"3,4,6-Trichloroguaiacol",FALSE,FALSE
+"3,5-Dichlorobenzoic acid",FALSE,FALSE
+"3,5-Dichlorocatechol",FALSE,FALSE
+"3,5-Dichlorophenol",FALSE,FALSE
+"3,6-Dimethylphenanthrene",FALSE,FALSE
+"3:3 Fluorotelomer carboxylate, ion(1-)",FALSE,FALSE
+4-Chloro-2-methylphenol,FALSE,FALSE
+4-Chloro-3-nitrobenzotrifluoride,FALSE,FALSE
+4-Chlorocatechol,FALSE,FALSE
+4-Hydroxy-chlorothalonil,FALSE,FALSE
+4-Methyl-2-pentanol,FALSE,FALSE
+"4-methyl-6-(2-methyl-5-propan-2-ylphenyl)-2-(5-propan-2-yl-1H-indazol-4-yl)-7,8-dihydro-5H-1,6-naphthyridine",FALSE,FALSE
+4-Nonylphenol monoethoxylates,FALSE,FALSE
+4-Nonylphenol pentaethoxylates,FALSE,FALSE
+4-Nonylphenol tetraethoxylates,FALSE,FALSE
+4-Nonylphenol triethoxylate,FALSE,FALSE
+"4,4'-Dibromobiphenyl",FALSE,FALSE
+"4,4'-Isopropylidenediphenol",FALSE,FALSE
+"4,5-Dichlorocatechol",FALSE,FALSE
+"4,5-Dichloroveratrole",FALSE,FALSE
+"4,5,6-Trichloroguaiacol",FALSE,FALSE
+"4,6-Dichloroguaiacol",FALSE,FALSE
+"4,6-Dimethyldibenzothiophene",FALSE,FALSE
+"4,6-Dinitro-o-cresol",FALSE,FALSE
+5-Methylchrysene/6-Methylchrysene,FALSE,FALSE
+"5,9-Dimethylchrysene",FALSE,FALSE
+"6-Acetyl-1,1,2,4,4,7-hexamethyltetralin",FALSE,FALSE
+6:2 Fluorotelomer sulfonate acid,FALSE,FALSE
+6PPD-quinone,FALSE,FALSE
+7-Methylbenzo[a]pyrene,FALSE,FALSE
+"7,12-Dimethylbenz[a]anthracene",FALSE,FALSE
+8(14)-Abietenic acid,FALSE,FALSE
+9-Chlorohexadecafluoro-3-oxanonane-1-sulfonate,FALSE,FALSE
+9-Methylphenanthrene/4-Methylphenanthrene,FALSE,FALSE
+"9,10-Dichlorostearic Acid",FALSE,FALSE
+Abietic acid,FALSE,FALSE
+Absorbance at 250 nm,FALSE,FALSE
+Absorbance at 254 nm,FALSE,FALSE
+Absorbance at 280 nm,FALSE,FALSE
+Absorbance at 330 nm,FALSE,FALSE
+Absorbance at 350 nm,FALSE,FALSE
+Absorbance at 365 nm,FALSE,FALSE
+Absorbance at 370 nm,FALSE,FALSE
+Acebutolol,FALSE,FALSE
+Acenaphthene,FALSE,FALSE
+Acenaphthene-d10,FALSE,FALSE
+Acenaphthylene,FALSE,FALSE
+Acenaphthylene-d8,FALSE,FALSE
+Acephate,FALSE,FALSE
+Acesulfame,FALSE,FALSE
+Acetaldehyde,FALSE,FALSE
+"Acetamide, 2-(diethylamino)-N-(2,6-dimethylphenyl)-",FALSE,FALSE
+Acetaminophen,FALSE,FALSE
+Acetamiprid,FALSE,FALSE
+Acetic acid,FALSE,FALSE
+Acetone,FALSE,FALSE
+Acetonitrile,FALSE,FALSE
+Acidity,FALSE,FALSE
+"Acifluorfen, sodium salt",FALSE,FALSE
+Acridine,FALSE,FALSE
+Acridine-d9,FALSE,FALSE
+Acrolein,FALSE,FALSE
+Acrylonitrile,FALSE,FALSE
+Adamantane Carboxylic Acid-D15,FALSE,FALSE
+Adenosine triphosphate,FALSE,FALSE
+Adsorbable organic halides,FALSE,FALSE
+Alachlor,FALSE,FALSE
+Aldicarb,FALSE,FALSE
+Aldicarb sulfone,FALSE,FALSE
+Aldicarb sulfoxide,FALSE,FALSE
+Aldrin,FALSE,FALSE
+"Aldrin + dieldrin mix, unspecified",FALSE,FALSE
+"Alkalinity, bicarbonate",FALSE,FALSE
+"Alkalinity, carbonate",FALSE,FALSE
+"Alkalinity, Hydroxide",FALSE,FALSE
+"Alkalinity, Phenolphthalein (total hydroxide+1/2 carbonate)",FALSE,FALSE
+"Alkalinity, total",FALSE,FALSE
+Allidochlor,FALSE,FALSE
+Allyl chloride,FALSE,FALSE
+Aluminum,TRUE,FALSE
+Aluminum-27,FALSE,FALSE
+Ametryn,FALSE,FALSE
+Aminocarb,FALSE,FALSE
+Aminomethylphosphonic acid,FALSE,FALSE
+Aminopyralid,FALSE,FALSE
+Ammonia,TRUE,TRUE
+Ammonia and ammonium,TRUE,TRUE
+"Ammonia, un-ionized",TRUE,TRUE
+Ammonium,TRUE,TRUE
+"Ammonium 4,8-dioxa-3H-perfluorononanoate",FALSE,FALSE
+Amoxicillin,FALSE,FALSE
+Anatoxin-A,FALSE,FALSE
+Anilazine,FALSE,FALSE
+Anion/cation ratio,FALSE,FALSE
+Anthracene,FALSE,FALSE
+Antimony,TRUE,FALSE
+Antimony-121,FALSE,FALSE
+Antimony-125,FALSE,FALSE
+Apparent color,FALSE,FALSE
+"ar,ar'-Dimethylbiphenyl",FALSE,FALSE
+Aroclor 1016,FALSE,FALSE
+Aroclor 1221,FALSE,FALSE
+Aroclor 1232,FALSE,FALSE
+Aroclor 1242,FALSE,FALSE
+Aroclor 1248,FALSE,FALSE
+Aroclor 1254,FALSE,FALSE
+Aroclor 1260,FALSE,FALSE
+Aroclor 1262,FALSE,FALSE
+Aroclor 1268,FALSE,FALSE
+Arsenate,FALSE,FALSE
+Arsenic,TRUE,FALSE
+Arsenic-75,FALSE,FALSE
+Arsenite,FALSE,FALSE
+"Arsonium, (carboxymethyl)trimethyl-, inner salt",FALSE,FALSE
+Asbestos,FALSE,FALSE
+Aspartame,FALSE,FALSE
+Aspirin,FALSE,FALSE
+Asulam,FALSE,FALSE
+Atrazine,FALSE,FALSE
+Atrazine + all metabolites,FALSE,FALSE
+Atrazine + N-Dealkylated Metabolites,FALSE,FALSE
+Atrazine-d5 (ethyl-d5),FALSE,FALSE
+Azinphos-ethyl,FALSE,FALSE
+Azinphos-methyl,FALSE,FALSE
+Azoxystrobin,FALSE,FALSE
+"Bacteria, Sulfate reducing",FALSE,FALSE
+Bankfull Height,FALSE,FALSE
+Bankfull width,FALSE,FALSE
+Barium,TRUE,FALSE
+Barium-137,FALSE,FALSE
+Barometric pressure,FALSE,FALSE
+BDE 100L,FALSE,FALSE
+BDE 153L,FALSE,FALSE
+BDE 183L,FALSE,FALSE
+BDE 209L,FALSE,FALSE
+BDE 28L,FALSE,FALSE
+BDE 47L,FALSE,FALSE
+BDE-003,FALSE,FALSE
+BDE-017,FALSE,FALSE
+BDE-049,FALSE,FALSE
+BDE-066,FALSE,FALSE
+BDE-071,FALSE,FALSE
+BDE-077,FALSE,FALSE
+BDE-085,FALSE,FALSE
+BDE-099,FALSE,FALSE
+BDE-100,FALSE,FALSE
+BDE-119,FALSE,FALSE
+BDE-126,FALSE,FALSE
+BDE-153,FALSE,FALSE
+BDE-154,FALSE,FALSE
+BDE-156,FALSE,FALSE
+BDE-183,FALSE,FALSE
+BDE-184,FALSE,FALSE
+BDE-190,FALSE,FALSE
+BDE-194,FALSE,FALSE
+BDE-197,FALSE,FALSE
+BDE-206,FALSE,FALSE
+BDE-207,FALSE,FALSE
+Benalaxyl,FALSE,FALSE
+Bendiocarb,FALSE,FALSE
+Benfluralin,FALSE,FALSE
+Benomyl,FALSE,FALSE
+Bentazon,FALSE,FALSE
+Benz[a]anthracene,FALSE,FALSE
+Benzaldehyde,FALSE,FALSE
+Benzene,FALSE,FALSE
+"Benzene, 1-bromo-2-(trifluoromethyl)-",FALSE,FALSE
+"Benzene, 1,2-dichloro-4-methyl-",FALSE,FALSE
+"Benzene, 1,2,3-trichloro-4,5-dimethoxy-",FALSE,FALSE
+"Benzeneacetic acid, .alpha.-methyl-4-(2-methylpropyl)-",FALSE,FALSE
+Benzidine,FALSE,FALSE
+Benzo(a)anthracene-D12,FALSE,FALSE
+Benzo(b)fluoranthene,FALSE,FALSE
+Benzo(b)fluoranthene-D12,FALSE,FALSE
+"Benzo(g,h,i)perylene-D12",FALSE,FALSE
+Benzo(j+k)fluoranthene,FALSE,FALSE
+Benzo(k)fluoranthene-d12,FALSE,FALSE
+Benzo[a]pyrene,FALSE,FALSE
+Benzo[a]pyrene Total Potency Equivalents (B[a]P TPE),FALSE,FALSE
+Benzo[a]pyrene-d12,FALSE,FALSE
+"Benzo[b,j,k]fluoranthene",FALSE,FALSE
+"Benzo[b,j]fluoranthene",FALSE,FALSE
+"Benzo[b,k]fluoranthene",FALSE,FALSE
+"Benzo[b]fluoranthene, mixt with benzo[j]fluoranthene and benzo[k]fluoranthene",FALSE,FALSE
+Benzo[c]phenanthrene,FALSE,FALSE
+Benzo[e]pyrene,FALSE,FALSE
+Benzo[ghi]perylene,FALSE,FALSE
+Benzo[j]fluoranthene,FALSE,FALSE
+Benzo[k]fluoranthene,FALSE,FALSE
+Benzofluoranthene,FALSE,FALSE
+Benzoic acid,FALSE,FALSE
+Benzoylecgonine,FALSE,FALSE
+Benzoylprop-ethyl,FALSE,FALSE
+Beryllium,TRUE,FALSE
+Beryllium-9,FALSE,FALSE
+Beta Cypermethrin,FALSE,FALSE
+Bezafibrate,FALSE,FALSE
+Bicarbonate,FALSE,FALSE
+Bifenazate,FALSE,FALSE
+Bifenthrin,FALSE,FALSE
+"Biochemical oxygen demand, standard conditions",FALSE,FALSE
+Biphenyl,FALSE,FALSE
+Biphenyl-d10,FALSE,FALSE
+Bis(2-chloroethoxy)methane,FALSE,FALSE
+Bis(2-chloroethyl) ether,FALSE,FALSE
+Bis(2-chloroisopropyl) ether,FALSE,FALSE
+Bis(2-ethoxyethyl) phthalate,FALSE,FALSE
+Bismuth,TRUE,FALSE
+Bismuth-209,FALSE,FALSE
+Bisphenol F,FALSE,FALSE
+Bisphenol S,FALSE,FALSE
+Boron,TRUE,FALSE
+Boron-10,FALSE,FALSE
+Boron-11,FALSE,FALSE
+Boscalid,FALSE,FALSE
+Brodifacoum,FALSE,FALSE
+Bromacil,FALSE,FALSE
+Bromate,FALSE,FALSE
+Bromide,FALSE,FALSE
+Bromine,TRUE,FALSE
+Bromoacetic acid,FALSE,FALSE
+Bromobenzene,FALSE,FALSE
+Bromochloroacetic acid,FALSE,FALSE
+Bromochloromethane,FALSE,FALSE
+Bromophos,FALSE,FALSE
+Bromophos-ethyl,FALSE,FALSE
+Bromopropylate,FALSE,FALSE
+Bromoxynil,FALSE,FALSE
+"BTEX plus styrene, Total",FALSE,FALSE
+"BTEX, Total",FALSE,FALSE
+Bupirimate,FALSE,FALSE
+Butachlor,FALSE,FALSE
+"Butanoic acid, 4-(4-chloro-2-methylphenoxy)-, ethyl ester",FALSE,FALSE
+Butralin,FALSE,FALSE
+Butyl benzyl phthalate,FALSE,FALSE
+Butylate,FALSE,FALSE
+Butyltin,FALSE,FALSE
+Butyraldehyde,FALSE,FALSE
+Butyric acid,FALSE,FALSE
+C1-Acenaphthenes,FALSE,FALSE
+C1-Benzo[a]anthracenes/chrysenes,FALSE,FALSE
+C1-Benzofluoranthenes/benzopyrenes,FALSE,FALSE
+C1-Biphenyls,FALSE,FALSE
+C1-Dibenzothiophenes,FALSE,FALSE
+C1-Fluoranthenes/pyrenes,FALSE,FALSE
+C1-Phenanthrenes/anthracenes,FALSE,FALSE
+C10-C16 Hydrocarbons,FALSE,FALSE
+C10-C50 Hydrocarbons,FALSE,FALSE
+C16-C21 Hydrocarbons,FALSE,FALSE
+C16-C34 Hydrocarbons,FALSE,FALSE
+C16-C50 Hydrocarbons,FALSE,FALSE
+C2-Benzo[a]anthracenes/chrysenes,FALSE,FALSE
+C2-Benzofluoranthenes/benzopyrenes,FALSE,FALSE
+C2-Biphenyls,FALSE,FALSE
+C2-Chrysenes,FALSE,FALSE
+C2-Dibenzothiophenes,FALSE,FALSE
+C2-Fluoranthenes/pyrenes,FALSE,FALSE
+C2-Fluorenes,FALSE,FALSE
+C2-Naphthalenes,FALSE,FALSE
+C2-Phenanthrenes/anthracenes,FALSE,FALSE
+C21-C32 Hydrocarbons,FALSE,FALSE
+C23-C32 Hydrocarbons,FALSE,FALSE
+C3-Benzo[a]anthracenes/chrysenes,FALSE,FALSE
+C3-Chrysenes,FALSE,FALSE
+C3-Dibenzothiophenes,FALSE,FALSE
+C3-Fluoranthenes/pyrenes,FALSE,FALSE
+C3-Fluorenes,FALSE,FALSE
+C3-Naphthalenes,FALSE,FALSE
+C3-Phenanthrenes/anthracenes,FALSE,FALSE
+C34-C50 Hydrocarbons,FALSE,FALSE
+C4-Benzo[a]anthracenes/chrysenes,FALSE,FALSE
+C4-Chrysenes,FALSE,FALSE
+C4-Dibenzothiophenes,FALSE,FALSE
+C4-Fluoranthenes/pyrenes,FALSE,FALSE
+C4-Fluorenes,FALSE,FALSE
+C4-Naphthalenes,FALSE,FALSE
+C4-Phenanthrenes/anthracenes,FALSE,FALSE
+Cacodylic acid,FALSE,FALSE
+Cadmium,TRUE,FALSE
+Cadmium-114,FALSE,FALSE
+Caffeine,FALSE,FALSE
+Calcium,TRUE,FALSE
+Calcium carbonate,FALSE,FALSE
+Calcium-43,FALSE,FALSE
+Captafol,FALSE,FALSE
+Captan,FALSE,FALSE
+Carbamazepine,FALSE,FALSE
+Carbaryl,FALSE,FALSE
+Carbaryl-d7,FALSE,FALSE
+Carbazole,FALSE,FALSE
+Carbofuran,FALSE,FALSE
+Carbon dioxide,TRUE,FALSE
+"Carbon Dioxide, free CO2",FALSE,FALSE
+Carbon disulfide,FALSE,FALSE
+Carbon monoxide,FALSE,FALSE
+Carbon tetrachloride,FALSE,FALSE
+Carbon-13,FALSE,TRUE
+Carbon-13/Carbon-12 ratio,FALSE,TRUE
+"Carbonaceous biochemical oxygen demand, non-standard conditions",FALSE,FALSE
+"Carbonaceous biochemical oxygen demand, standard conditions",FALSE,FALSE
+Carbonate,FALSE,FALSE
+"Carbonodithioic acid, O-ethyl ester",FALSE,FALSE
+Carbophenothion,FALSE,FALSE
+Carboxin,FALSE,FALSE
+Carfentrazone-ethyl,FALSE,FALSE
+Cashmeran,FALSE,FALSE
+Catechol,FALSE,FALSE
+Cation/anion ratio,FALSE,FALSE
+Celestolide,FALSE,FALSE
+Cerium,FALSE,FALSE
+Cesium,FALSE,FALSE
+Cesium-134,FALSE,FALSE
+Cesium-137,FALSE,FALSE
+CFC-11,FALSE,FALSE
+CFC-113,FALSE,FALSE
+CFC-12,FALSE,FALSE
+Chemical oxygen demand,FALSE,FALSE
+Chloramben,FALSE,FALSE
+Chloramphenicol,FALSE,FALSE
+Chlorantraniliprole,FALSE,FALSE
+Chlorate,TRUE,FALSE
+Chlorbenside,FALSE,FALSE
+Chlordane,FALSE,FALSE
+Chlorfenson,FALSE,FALSE
+Chlorfenvinphos,FALSE,FALSE
+Chloride,TRUE,FALSE
+Chlorimuron-ethyl,FALSE,FALSE
+Chlorine,FALSE,FALSE
+Chlorine dioxide,FALSE,FALSE
+Chlorine-35,FALSE,FALSE
+"Chlorine, Free Residual",FALSE,FALSE
+"Chlorine, Total Residual",FALSE,FALSE
+Chlorite,TRUE,FALSE
+Chlormephos,FALSE,FALSE
+Chloroacetic acid,FALSE,FALSE
+Chlorobenzene,FALSE,FALSE
+Chlorodibromomethane,FALSE,FALSE
+Chloroethane,FALSE,FALSE
+Chloroform,FALSE,FALSE
+Chloromethane,FALSE,FALSE
+Chloronaphthalene,FALSE,FALSE
+Chloroneb,FALSE,FALSE
+Chlorophyll a - Periphyton (attached),FALSE,FALSE
+"Chlorophyll a, corrected for pheophytin",FALSE,FALSE
+"Chlorophyll a, pheophytin correction unspecified",FALSE,FALSE
+"Chlorophyll a, uncorrected for pheophytin",FALSE,FALSE
+Chlorophyll b,FALSE,FALSE
+Chlorothalonil,FALSE,FALSE
+Chloroxuron,FALSE,FALSE
+Chlorpropham,FALSE,FALSE
+Chlorpyrifos,FALSE,FALSE
+Chlorpyrifos-methyl,FALSE,FALSE
+Chlorsulfuron,FALSE,FALSE
+Chlorthal-dimethyl,FALSE,FALSE
+Chlorthiamid,FALSE,FALSE
+Chlorthiophos,FALSE,FALSE
+Cholesterol,FALSE,FALSE
+Chromium,TRUE,FALSE
+Chromium-52,FALSE,FALSE
+Chromium-53,FALSE,FALSE
+Chromium(III),TRUE,FALSE
+Chromium(VI),TRUE,FALSE
+Chrysene,FALSE,FALSE
+Chrysene + Triphenylene,FALSE,FALSE
+Chrysene-d12,FALSE,FALSE
+Ciprofloxacin,FALSE,FALSE
+"cis-1,2-Dichloroethylene",FALSE,FALSE
+"cis-1,3-Dichloropropene",FALSE,FALSE
+cis-Chlordane,FALSE,FALSE
+cis-Cypermethrin,FALSE,FALSE
+cis-Mevinphos,FALSE,FALSE
+cis-Nonachlor,FALSE,FALSE
+Clarithromycin,FALSE,FALSE
+Clindamycin,FALSE,FALSE
+Clodinafop,FALSE,FALSE
+Clodinafop-propargyl,FALSE,FALSE
+Clofibric acid,FALSE,FALSE
+Clomazone,FALSE,FALSE
+Clopyralid,FALSE,FALSE
+Clothianidin,FALSE,FALSE
+Clothianidin-d3,FALSE,FALSE
+Cloud cover,FALSE,FALSE
+Cobalt,FALSE,FALSE
+Cobalt-59,FALSE,FALSE
+Cobalt-60,FALSE,FALSE
+Cocaine,FALSE,FALSE
+Codeine,FALSE,FALSE
+"Coliform/Streptococcus ratio, fecal",FALSE,FALSE
+Coliphage,FALSE,FALSE
+Color,FALSE,FALSE
+Conductivity,FALSE,FALSE
+Copper,TRUE,FALSE
+Copper 8-quinolinolate,FALSE,FALSE
+Copper-63,FALSE,FALSE
+Copper-65,FALSE,FALSE
+Coprostanol,FALSE,FALSE
+"Corrosion & scaling control, Ryznar Stability Index",FALSE,FALSE
+Cotinine,FALSE,FALSE
+Cresol,FALSE,FALSE
+Crufomate,FALSE,FALSE
+Cryptosporidium,FALSE,FALSE
+Cumene,FALSE,FALSE
+Cyanate,FALSE,FALSE
+Cyanazine,FALSE,FALSE
+Cyanazine-d5,FALSE,FALSE
+Cyanide,FALSE,FALSE
+Cyanide + Thiocyanate,FALSE,FALSE
+Cyanophos,FALSE,FALSE
+Cyantraniliprole,FALSE,FALSE
+Cyclamate,FALSE,FALSE
+Cycloate,FALSE,FALSE
+"Cyclohexanesulfonic acid, 1,2,2,3,3,4,5,5,6,6-decafluoro-4-(1,1,2,2,2-pentafluoroethyl)-, potassium salt (1:1)",FALSE,FALSE
+Cyfluthrin,FALSE,FALSE
+Cyhalothrin,FALSE,FALSE
+Cyprazine,FALSE,FALSE
+Cyprodinil,FALSE,FALSE
+"Day, ice off",FALSE,FALSE
+"Day, ice on",FALSE,FALSE
+"DDD, o,o'-, o,p'-, and p,p'- isomers",FALSE,FALSE
+"DDE, o,o'-, o,p'-, and p,p'- isomers",FALSE,FALSE
+"DDT, o,p'- and p,p'- isomers",FALSE,FALSE
+"DDT/DDD/DDE, sum of p,p' isomers",FALSE,FALSE
+Decabromodiphenyl ether,FALSE,FALSE
+Decachlorobiphenyl,FALSE,FALSE
+Decanoic acid,FALSE,FALSE
+Decanoic Acid-D19,FALSE,FALSE
+"Decanoic acid, 3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-heptadecafluoro-",FALSE,FALSE
+"Decanoic acid, 4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-pentadecafluoro-",FALSE,FALSE
+Dehydroabietic acid,FALSE,FALSE
+Dehydronifedipine,FALSE,FALSE
+Delta boron-11/boron-10,FALSE,FALSE
+delta carbon-13/carbon-12,FALSE,TRUE
+Delta nitrogen-15/nitrogen-14,FALSE,TRUE
+Delta oxygen-17/oxygen-16,FALSE,TRUE
+Delta oxygen-18/oxygen-16,FALSE,TRUE
+Delta sulfur-34/sulfur-32,FALSE,TRUE
+Deltamethrin,FALSE,FALSE
+Demeton,FALSE,FALSE
+Demeton-S,FALSE,FALSE
+Depth of water column,FALSE,FALSE
+"Depth, Secchi disk depth",FALSE,FALSE
+"Depth, snow cover",FALSE,FALSE
+Desmethylvenlafaxine,FALSE,FALSE
+Desmetryn,FALSE,FALSE
+Desmosterol,FALSE,FALSE
+Desthio-prothioconazole,FALSE,FALSE
+Deuterium,FALSE,TRUE
+"Deuterium, delta",FALSE,TRUE
+Deuterium/Hydrogen ratio,FALSE,TRUE
+Di-n-octyl phthalate,FALSE,FALSE
+Di(2-ethylhexyl) phthalate,FALSE,FALSE
+Diallate,FALSE,FALSE
+Diazinon,FALSE,FALSE
+"Dibenz[a,h]anthracene",FALSE,FALSE
+"Dibenzo(a,h)anthracene-D14",FALSE,FALSE
+"Dibenzo[a,h]pyrene",FALSE,FALSE
+"Dibenzo[a,i]pyrene",FALSE,FALSE
+"Dibenzo[a,l]pyrene",FALSE,FALSE
+Dibenzofuran,FALSE,FALSE
+Dibenzothiophene,FALSE,FALSE
+Dibenzothiophene-D8,FALSE,FALSE
+Dibromoacetic acid,FALSE,FALSE
+Dibromomethane,FALSE,FALSE
+Dibutyl phthalate,FALSE,FALSE
+Dibutyltin,FALSE,FALSE
+Dicamba,FALSE,FALSE
+Dichlobenil,FALSE,FALSE
+Dichlofenthion,FALSE,FALSE
+Dichlofluanid,FALSE,FALSE
+Dichloran,FALSE,FALSE
+Dichloroacetic acid,FALSE,FALSE
+Dichlorobromomethane,FALSE,FALSE
+Dichlorocatechols,FALSE,FALSE
+Dichlorodehydroabietic acid,FALSE,FALSE
+Dichlorophenols,FALSE,FALSE
+Dichlorovanillins,FALSE,FALSE
+Dichloroveretrols,FALSE,FALSE
+Dichlorprop,FALSE,FALSE
+Dichlorvos,FALSE,FALSE
+Diclofenac,FALSE,FALSE
+"Diclofenac, 4-hydroxy",FALSE,FALSE
+Diclofop,FALSE,FALSE
+Diclofop methyl,FALSE,FALSE
+Dicofol,FALSE,FALSE
+Dicrotophos,FALSE,FALSE
+Didecyl dimethyl ammonium chloride,FALSE,FALSE
+Dieldrin,FALSE,FALSE
+Diethyl phthalate,FALSE,FALSE
+Diethylene glycol,FALSE,FALSE
+Difenoconazole,FALSE,FALSE
+Dihydrocholesterol,FALSE,FALSE
+Dihydroisopimaric acid,FALSE,FALSE
+Diisopropanolamine,FALSE,FALSE
+Dimethachlor,FALSE,FALSE
+Dimethenamid,FALSE,FALSE
+Dimethoate,FALSE,FALSE
+Dimethoate-d6,FALSE,FALSE
+Dimethomorph,FALSE,FALSE
+Dimethyl diselenide,FALSE,FALSE
+Dimethyl phthalate,FALSE,FALSE
+Dimethyl selenoxide,FALSE,FALSE
+Dimethyl sulfone,FALSE,FALSE
+Dimethylnaphthalene,FALSE,FALSE
+Dinitramine,FALSE,FALSE
+Dinoseb,FALSE,FALSE
+Dinotefuran,FALSE,FALSE
+Dioxathion,FALSE,FALSE
+Diphenamid,FALSE,FALSE
+Diphenylamine,FALSE,FALSE
+Diquat,FALSE,FALSE
+"Discharge, River/Stream",FALSE,FALSE
+Dissolved oxygen (DO),FALSE,FALSE
+Dissolved oxygen saturation,FALSE,FALSE
+Distance From Left Bank,FALSE,FALSE
+Disulfoton,FALSE,FALSE
+Diuron,FALSE,FALSE
+Docosanoic acid,FALSE,FALSE
+"Dodecanoic acid, 3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,12-heneicosafluoro-",FALSE,FALSE
+Dysprosium,FALSE,FALSE
+Eicosanoic acid,FALSE,FALSE
+Endosulfan,FALSE,FALSE
+Endosulfan sulfate,FALSE,FALSE
+Endrin,FALSE,FALSE
+Endrin aldehyde,FALSE,FALSE
+Endrin ketone,FALSE,FALSE
+Enrofloxacin,FALSE,FALSE
+Enterococcus,FALSE,FALSE
+epi-Coprostanol,FALSE,FALSE
+EPTC-d14,FALSE,FALSE
+Erbium,FALSE,FALSE
+Erythromycin,FALSE,FALSE
+Escherichia coli,FALSE,FALSE
+Estradiol,FALSE,FALSE
+Estriol,FALSE,FALSE
+Estrone,FALSE,FALSE
+Ethalfluralin,FALSE,FALSE
+"Ethanamine, 2-(diphenylmethoxy)-N,N-dimethyl-",FALSE,FALSE
+Ethanol,FALSE,FALSE
+Ethinyl estradiol,FALSE,FALSE
+Ethion,FALSE,FALSE
+Ethofumesate,FALSE,FALSE
+Ethoprop,FALSE,FALSE
+Ethyl acetate,FALSE,FALSE
+Ethyl methacrylate,FALSE,FALSE
+Ethylbenzene,FALSE,FALSE
+Ethylene dibromide,FALSE,FALSE
+Ethylene glycol,FALSE,FALSE
+Etridiazole,FALSE,FALSE
+Etrimfos,FALSE,FALSE
+Europium,FALSE,FALSE
+Extractable hydrocarbons,FALSE,FALSE
+"Extractable hydrocarbons, C8 and up",FALSE,FALSE
+Famoxadone,FALSE,FALSE
+Fecal Coliform,FALSE,FALSE
+Fecal Streptococcus Group Bacteria,FALSE,FALSE
+Fenamidone,FALSE,FALSE
+Fenamiphos,FALSE,FALSE
+Fenitrothion,FALSE,FALSE
+Fenitrothion-d6,FALSE,FALSE
+Fenobucarb,FALSE,FALSE
+Fenoprofen,FALSE,FALSE
+Fenoxaprop,FALSE,FALSE
+Fenoxaprop-ethyl,FALSE,FALSE
+Fenoxaprop-P-ethyl,FALSE,FALSE
+Fensulfothion,FALSE,FALSE
+Fenthion,FALSE,FALSE
+Fenvalerate,FALSE,FALSE
+Ferric ion,FALSE,FALSE
+Ferrous ion,FALSE,FALSE
+Filamentous Algae Cover,FALSE,FALSE
+Fixed dissolved solids,FALSE,FALSE
+Fixed suspended solids,FALSE,FALSE
+Flamprop-isopropyl,FALSE,FALSE
+Flamprop-methyl,FALSE,FALSE
+Flonicamid,FALSE,FALSE
+Flonicamid-d3,FALSE,FALSE
+Flow,FALSE,FALSE
+Fluazifop,FALSE,FALSE
+Fluazifop-P-butyl,FALSE,FALSE
+Fluazinam,FALSE,FALSE
+Fludioxonil,FALSE,FALSE
+Flumetralin,FALSE,FALSE
+Flumetsulam,FALSE,FALSE
+Flumioxazin,FALSE,FALSE
+Fluopyram,FALSE,FALSE
+Fluoranthene,FALSE,FALSE
+Fluoranthene-d10,FALSE,FALSE
+Fluorene,FALSE,FALSE
+Fluorescence index,FALSE,FALSE
+Fluorescent dissolved organic matter (FDOM),FALSE,FALSE
+Fluoride,TRUE,FALSE
+Fluorine,FALSE,FALSE
+Fluorotelomer sulfonate 4:2,FALSE,FALSE
+Fluoxetine,FALSE,FALSE
+Flupyradifurone,FALSE,FALSE
+Fluroxypyr,FALSE,FALSE
+Folpet,FALSE,FALSE
+Fonofos,FALSE,FALSE
+Foramsulfuron,FALSE,FALSE
+Formaldehyde,FALSE,FALSE
+FtS 6:2 ion,FALSE,FALSE
+Gadolinium,FALSE,FALSE
+Gallium,FALSE,FALSE
+Gas Range Organics (C6-C10),FALSE,FALSE
+Gemfibrozil,FALSE,FALSE
+Germanium,FALSE,FALSE
+Giardia,FALSE,FALSE
+Glufosinate,FALSE,FALSE
+"Glycine, N-[(1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluorooctyl)sulfonyl]-",FALSE,FALSE
+Glyoxal,FALSE,FALSE
+Glyphosate,FALSE,FALSE
+Gold,FALSE,FALSE
+"Grain size, coarse sand (>=630 to 2000 um)",FALSE,FALSE
+Gran acid neutralizing capacity,FALSE,FALSE
+Gross alpha radioactivity (ref std unspecified),FALSE,FALSE
+"Gross alpha radioactivity, (Americium-241 ref std)",FALSE,FALSE
+"Gross beta radioactivity, (Cesium-137 ref std)",FALSE,FALSE
+Hafnium,TRUE,FALSE
+Haloacetic acids,FALSE,FALSE
+"Hardness, Ca, Mg",FALSE,FALSE
+"Hardness, Calcium",FALSE,FALSE
+"Hardness, carbonate",FALSE,FALSE
+"Hardness, magnesium",FALSE,FALSE
+"Hardness, non-carbonate",FALSE,FALSE
+Heptachlor,FALSE,FALSE
+Heptachlor and Heptachlor epoxide,FALSE,FALSE
+Heptachlor epoxide,FALSE,FALSE
+Heptachlorodibenzo-p-dioxin,FALSE,FALSE
+Heptachlorodibenzofuran,FALSE,FALSE
+Heptadecanoic acid,FALSE,FALSE
+Heptafluorobutyric acid,FALSE,FALSE
+Heptanal,FALSE,FALSE
+Heptenophos,FALSE,FALSE
+Heterotrophic bacteria,FALSE,FALSE
+Hexachlorobenzene,FALSE,FALSE
+Hexachlorobutadiene,FALSE,FALSE
+Hexachlorocyclohexane,FALSE,FALSE
+Hexachlorocyclopentadiene,FALSE,FALSE
+Hexachlorodibenzo-p-dioxin,FALSE,FALSE
+Hexachlorodibenzofuran,FALSE,FALSE
+Hexachloroethane,FALSE,FALSE
+Hexaconazole,FALSE,FALSE
+Hexadecanoic Acid-D31,FALSE,FALSE
+"Hexadecanoic acid, 2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13,14,14,15,15,16,16,16-hentriacontafluoro-",FALSE,FALSE
+Hexafluoropropylene oxide dimer acid,FALSE,FALSE
+Hexafluoropropylene oxide dimer acid ammonium salt,FALSE,FALSE
+Hexaldehyde,FALSE,FALSE
+Hexane Extractable Material (HEM),FALSE,FALSE
+Hexavalent chromium compounds,FALSE,FALSE
+Hexazinone,FALSE,FALSE
+Hilsenhoff Biotic Index,FALSE,FALSE
+Holmium,FALSE,FALSE
+Human Enteric viruses,FALSE,FALSE
+Hydrocarbons,FALSE,FALSE
+"Hydrocarbons, C10-19, Light petroleum",FALSE,FALSE
+"Hydrocarbons, C10-19, Light petroleum minus LMW PAH",FALSE,FALSE
+"Hydrocarbons, C19-32, Heavy petroleum",FALSE,FALSE
+"Hydrocarbons, C19-32, Heavy petroleum minus HMW PAH",FALSE,FALSE
+"Hydrocarbons, petroleum",FALSE,FALSE
+"Hydrocarbons, volatile",FALSE,FALSE
+Hydrogen,FALSE,FALSE
+Hydrogen peroxide,FALSE,FALSE
+Hydrogen sulfide,FALSE,FALSE
+Hydromorphone,FALSE,FALSE
+Hydroquinone,FALSE,FALSE
+Hydroxide,TRUE,FALSE
+"Hydroxy-ibuprofen, 2-",FALSE,FALSE
+Hydroxyphenols,FALSE,FALSE
+Ice cover duration,FALSE,FALSE
+"Ice cover, floating or solid, as % area estimate",FALSE,FALSE
+Ice thickness,FALSE,FALSE
+Imazamethabenz-methyl,FALSE,FALSE
+Imazamox,FALSE,FALSE
+Imazapyr,FALSE,FALSE
+Imazethapyr,FALSE,FALSE
+Imidacloprid,FALSE,FALSE
+Indene,FALSE,FALSE
+"Indeno[1,2,3-cd]pyrene",FALSE,FALSE
+"Indeno[1,2,3-cd]pyrene-d12",FALSE,FALSE
+Index of Additive Cancer Risk (IACR),FALSE,FALSE
+Indium,FALSE,FALSE
+Indomethacin,FALSE,FALSE
+Inorganic arsenic (arsenate and arsenite),TRUE,FALSE
+Inorganic carbon,TRUE,FALSE
+"Inorganic nitrogen (ammonia, nitrate and nitrite)",TRUE,TRUE
+Inorganic nitrogen (nitrate and nitrite),TRUE,TRUE
+Iodine-129,TRUE,FALSE
+Iodine-131,FALSE,FALSE
+Ion Balance,FALSE,FALSE
+Ionic strength,FALSE,FALSE
+Ipconazole,FALSE,FALSE
+Iprodione,FALSE,FALSE
+Iridium,FALSE,FALSE
+Iron,TRUE,FALSE
+Iron-57,FALSE,FALSE
+Iron-related bacteria,FALSE,FALSE
+Isobutanol,FALSE,FALSE
+Isobutyraldehyde,FALSE,FALSE
+Isofenphos,FALSE,FALSE
+Isophorone,FALSE,FALSE
+Isopimaric acid,FALSE,FALSE
+Isopimaric Acid mixt. with Palustric Acids,FALSE,FALSE
+Isopropanol,FALSE,FALSE
+Isovaleraldehyde,FALSE,FALSE
+Jodfenphos,FALSE,FALSE
+Ketoprofen,FALSE,FALSE
+Kjeldahl nitrogen,TRUE,TRUE
+Langelier Saturation Index,FALSE,FALSE
+Lanthanum,FALSE,FALSE
+Lauric acid,FALSE,FALSE
+Lead,TRUE,FALSE
+Lead-208,FALSE,FALSE
+Lead-210,FALSE,FALSE
+"Light attenuation, depth at 99%",FALSE,FALSE
+"Light, photosynthetic active radiation (PAR)",FALSE,FALSE
+"Light, Photosynthetic Photon Flux Density (PPFD)",FALSE,FALSE
+"Light, underwater extinction coefficient (K)",FALSE,FALSE
+"Light, underwater incident",FALSE,FALSE
+Lignoceric Acid,FALSE,FALSE
+Lincomycin,FALSE,FALSE
+Linoleic acid,FALSE,FALSE
+Linolenic acid,FALSE,FALSE
+Linuron,FALSE,FALSE
+Linuron-d6,FALSE,FALSE
+Lithium,TRUE,FALSE
+Lithium-7,TRUE,FALSE
+Lithocholic Acid-D4,FALSE,FALSE
+Lutetium,TRUE,FALSE
+m and p-Cresol,FALSE,FALSE
+m- & p-Chlorophenol,FALSE,FALSE
+m-Chlorophenol,FALSE,FALSE
+m-Cresol,FALSE,FALSE
+m-Xylene,FALSE,FALSE
+"m,p-Xylene",FALSE,FALSE
+Macrophyte cover,FALSE,FALSE
+Magnesium,TRUE,FALSE
+Magnesium-25,FALSE,FALSE
+Malaoxon,FALSE,FALSE
+Malathion,FALSE,FALSE
+Malathion-d6,FALSE,FALSE
+Mancozeb,FALSE,FALSE
+Mandipropamid,FALSE,FALSE
+Manganese,TRUE,FALSE
+Manganese-55,FALSE,FALSE
+MCPA,FALSE,FALSE
+MCPB,FALSE,FALSE
+Meclofenamic acid,FALSE,FALSE
+Mecoprop,FALSE,FALSE
+Mercury,TRUE,FALSE
+Mercury-202,FALSE,FALSE
+Mestranol,FALSE,FALSE
+Metalaxyl,FALSE,FALSE
+Metalaxyl-M,FALSE,FALSE
+Metconazole,FALSE,FALSE
+Methacrylonitrile,FALSE,FALSE
+Methamidophos,FALSE,FALSE
+Methamphetamine,FALSE,FALSE
+Methane,FALSE,FALSE
+Methaneselenonic acid,FALSE,FALSE
+Methanol,FALSE,FALSE
+Methidathion,FALSE,FALSE
+Methiocarb,FALSE,FALSE
+Methomyl,FALSE,FALSE
+Methoprene,FALSE,FALSE
+Methoprene acid,FALSE,FALSE
+Methotrexate,FALSE,FALSE
+Methoxychlor,FALSE,FALSE
+Methoxycitronellal,FALSE,FALSE
+Methyl bromide,FALSE,FALSE
+Methyl ethyl ketone,FALSE,FALSE
+Methyl iodide,FALSE,FALSE
+Methyl isobutyl ketone,FALSE,FALSE
+Methyl mercaptan,FALSE,FALSE
+Methyl methacrylate,FALSE,FALSE
+Methyl parathion,FALSE,FALSE
+Methyl Selenium,FALSE,FALSE
+Methyl tert-butyl ether,FALSE,FALSE
+Methylacenaphthene,FALSE,FALSE
+Methylanthracene,FALSE,FALSE
+Methylarsonic acid,FALSE,FALSE
+Methylbiphenyl,FALSE,FALSE
+Methylchrysene,FALSE,FALSE
+Methylcyclohexane,FALSE,FALSE
+Methyldibenzothiophene,FALSE,FALSE
+Methylene chloride,FALSE,FALSE
+Methylfluorene,FALSE,FALSE
+Methylglyoxal,FALSE,FALSE
+Methylmercury(1+),TRUE,FALSE
+Methylnaphthalene,FALSE,FALSE
+Methylseleninic Acid,FALSE,FALSE
+Metiram,FALSE,FALSE
+Metobromuron,FALSE,FALSE
+Metolachlor,FALSE,FALSE
+Metolachlor-d6,FALSE,FALSE
+Metribuzin,FALSE,FALSE
+Metsulfuron-methyl,FALSE,FALSE
+Mevinphos,FALSE,FALSE
+Microcystin,FALSE,FALSE
+Microcystin dRR,FALSE,FALSE
+Microcystin HilR,FALSE,FALSE
+Microcystin HtyR,FALSE,FALSE
+Microcystin LA,FALSE,FALSE
+Microcystin LF,FALSE,FALSE
+Microcystin LR,FALSE,FALSE
+"Microcystin LR, Desmethyl",FALSE,FALSE
+Microcystin LW,FALSE,FALSE
+Microcystin LY,FALSE,FALSE
+Microcystin RR,FALSE,FALSE
+Microcystin WR,FALSE,FALSE
+Microcystin YR,FALSE,FALSE
+Mirex,FALSE,FALSE
+Moisture content,FALSE,FALSE
+Molybdenum,TRUE,FALSE
+Molybdenum-98,FALSE,FALSE
+Monochlorocatechols,FALSE,FALSE
+Monochlorodehydroabietic acid,FALSE,FALSE
+Monochloroguaicols,FALSE,FALSE
+Monochlorophenols,FALSE,FALSE
+Monochlorovanillins,FALSE,FALSE
+Monolinuron,FALSE,FALSE
+Monuron,FALSE,FALSE
+Musk ambrette,FALSE,FALSE
+Musk ketone,FALSE,FALSE
+Musk moskine,FALSE,FALSE
+Musk Tibetene,FALSE,FALSE
+Myclobutanil,FALSE,FALSE
+Myristic acid,FALSE,FALSE
+n-Butylbenzene,FALSE,FALSE
+N-ethyl perfluorooctanesulfonamidoacetic acid,FALSE,FALSE
+N-Ethylperfluorooctanesulfonamide,FALSE,FALSE
+N-methyl perfluorooctanesulfonamidoacetic acid,FALSE,FALSE
+N-methylperfluoro-1-octanesulfonamide,FALSE,FALSE
+N-Nitrosodi-n-propylamine,FALSE,FALSE
+N-Nitrosodimethylamine,FALSE,FALSE
+N-Nitrosodiphenylamine,FALSE,FALSE
+n-Propylbenzene,FALSE,FALSE
+"N,N-Diethyl-m-toluamide",FALSE,FALSE
+Naled,FALSE,FALSE
+Naphthalene,FALSE,FALSE
+Naphthalene-d8,FALSE,FALSE
+"Naphthenic Acid, C10H16O2",FALSE,FALSE
+"Naphthenic Acid, C10H18O2",FALSE,FALSE
+"Naphthenic Acid, C10H20O2",FALSE,FALSE
+"Naphthenic Acid, C11H14O2",FALSE,FALSE
+"Naphthenic Acid, C11H16O2",FALSE,FALSE
+"Naphthenic Acid, C11H18O2",FALSE,FALSE
+"Naphthenic Acid, C11H20O2",FALSE,FALSE
+"Naphthenic Acid, C11H22O2",FALSE,FALSE
+"Naphthenic Acid, C12H16O2",FALSE,FALSE
+"Naphthenic Acid, C12H18O2",FALSE,FALSE
+"Naphthenic Acid, C12H20O2",FALSE,FALSE
+"Naphthenic Acid, C12H22O2",FALSE,FALSE
+"Naphthenic Acid, C12H24O2",FALSE,FALSE
+"Naphthenic Acid, C13H16O2",FALSE,FALSE
+"Naphthenic Acid, C13H18O2",FALSE,FALSE
+"Naphthenic Acid, C13H20O2",FALSE,FALSE
+"Naphthenic Acid, C13H22O2",FALSE,FALSE
+"Naphthenic Acid, C13H24O2",FALSE,FALSE
+"Naphthenic Acid, C13H26O2",FALSE,FALSE
+"Naphthenic Acid, C14H16O2",FALSE,FALSE
+"Naphthenic Acid, C14H18O2",FALSE,FALSE
+"Naphthenic Acid, C14H20O2",FALSE,FALSE
+"Naphthenic Acid, C14H22O2",FALSE,FALSE
+"Naphthenic Acid, C14H24O2",FALSE,FALSE
+"Naphthenic Acid, C14H26O2",FALSE,FALSE
+"Naphthenic Acid, C14H28O2",FALSE,FALSE
+"Naphthenic Acid, C15H14O2",FALSE,FALSE
+"Naphthenic Acid, C15H16O2",FALSE,FALSE
+"Naphthenic Acid, C15H18O2",FALSE,FALSE
+"Naphthenic Acid, C15H20O2",FALSE,FALSE
+"Naphthenic Acid, C15H22O2",FALSE,FALSE
+"Naphthenic Acid, C15H24O2",FALSE,FALSE
+"Naphthenic Acid, C15H26O2",FALSE,FALSE
+"Naphthenic Acid, C15H28O2",FALSE,FALSE
+"Naphthenic Acid, C15H30O2",FALSE,FALSE
+"Naphthenic Acid, C16H14O2",FALSE,FALSE
+"Naphthenic Acid, C16H16O2",FALSE,FALSE
+"Naphthenic Acid, C16H18O2",FALSE,FALSE
+"Naphthenic Acid, C16H20O2",FALSE,FALSE
+"Naphthenic Acid, C16H22O2",FALSE,FALSE
+"Naphthenic Acid, C16H24O2",FALSE,FALSE
+"Naphthenic Acid, C16H26O2",FALSE,FALSE
+"Naphthenic Acid, C16H28O2",FALSE,FALSE
+"Naphthenic Acid, C16H30O2",FALSE,FALSE
+"Naphthenic Acid, C16H32O2",FALSE,FALSE
+"Naphthenic Acid, C17H18O2",FALSE,FALSE
+"Naphthenic Acid, C17H20O2",FALSE,FALSE
+"Naphthenic Acid, C17H22O2",FALSE,FALSE
+"Naphthenic Acid, C17H24O2",FALSE,FALSE
+"Naphthenic Acid, C17H26O2",FALSE,FALSE
+"Naphthenic Acid, C17H28O2",FALSE,FALSE
+"Naphthenic Acid, C17H30O2",FALSE,FALSE
+"Naphthenic Acid, C17H32O2",FALSE,FALSE
+"Naphthenic Acid, C17H34O2",FALSE,FALSE
+"Naphthenic Acid, C18H20O2",FALSE,FALSE
+"Naphthenic Acid, C18H22O2",FALSE,FALSE
+"Naphthenic Acid, C18H24O2",FALSE,FALSE
+"Naphthenic Acid, C18H26O2",FALSE,FALSE
+"Naphthenic Acid, C18H28O2",FALSE,FALSE
+"Naphthenic Acid, C18H30O2",FALSE,FALSE
+"Naphthenic Acid, C18H32O2",FALSE,FALSE
+"Naphthenic Acid, C18H34O2",FALSE,FALSE
+"Naphthenic Acid, C18H36O2",FALSE,FALSE
+"Naphthenic Acid, C19H20O2",FALSE,FALSE
+"Naphthenic Acid, C19H22O2",FALSE,FALSE
+"Naphthenic Acid, C19H24O2",FALSE,FALSE
+"Naphthenic Acid, C19H26O2",FALSE,FALSE
+"Naphthenic Acid, C19H28O2",FALSE,FALSE
+"Naphthenic Acid, C19H30O2",FALSE,FALSE
+"Naphthenic Acid, C19H32O2",FALSE,FALSE
+"Naphthenic Acid, C19H34O2",FALSE,FALSE
+"Naphthenic Acid, C19H36O2",FALSE,FALSE
+"Naphthenic Acid, C19H38O2",FALSE,FALSE
+"Naphthenic Acid, C20H22O2",FALSE,FALSE
+"Naphthenic Acid, C20H24O2",FALSE,FALSE
+"Naphthenic Acid, C20H26O2",FALSE,FALSE
+"Naphthenic Acid, C20H28O2",FALSE,FALSE
+"Naphthenic Acid, C20H30O2",FALSE,FALSE
+"Naphthenic Acid, C20H32O2",FALSE,FALSE
+"Naphthenic Acid, C20H34O2",FALSE,FALSE
+"Naphthenic Acid, C20H36O2",FALSE,FALSE
+"Naphthenic Acid, C20H38O2",FALSE,FALSE
+"Naphthenic Acid, C20H40O2",FALSE,FALSE
+"Naphthenic Acid, C21H24O2",FALSE,FALSE
+"Naphthenic Acid, C21H26O2",FALSE,FALSE
+"Naphthenic Acid, C21H28O2",FALSE,FALSE
+"Naphthenic Acid, C21H30O2",FALSE,FALSE
+"Naphthenic Acid, C21H32O2",FALSE,FALSE
+"Naphthenic Acid, C21H34O2",FALSE,FALSE
+"Naphthenic Acid, C21H36O2",FALSE,FALSE
+"Naphthenic Acid, C21H38O2",FALSE,FALSE
+"Naphthenic Acid, C21H40O2",FALSE,FALSE
+"Naphthenic Acid, C21H42O2",FALSE,FALSE
+"Naphthenic Acid, C22H32O2",FALSE,FALSE
+"Naphthenic Acid, C22H34O2",FALSE,FALSE
+"Naphthenic Acid, C22H36O2",FALSE,FALSE
+"Naphthenic Acid, C22H38O2",FALSE,FALSE
+"Naphthenic Acid, C22H40O2",FALSE,FALSE
+"Naphthenic Acid, C22H42O2",FALSE,FALSE
+"Naphthenic Acid, C22H44O2",FALSE,FALSE
+"Naphthenic Acid, C23H32O2",FALSE,FALSE
+"Naphthenic Acid, C23H34O2",FALSE,FALSE
+"Naphthenic Acid, C23H36O2",FALSE,FALSE
+"Naphthenic Acid, C23H38O2",FALSE,FALSE
+"Naphthenic Acid, C23H40O2",FALSE,FALSE
+"Naphthenic Acid, C23H42O2",FALSE,FALSE
+"Naphthenic Acid, C23H44O2",FALSE,FALSE
+"Naphthenic Acid, C23H46O2",FALSE,FALSE
+"Naphthenic Acid, C24H36O2",FALSE,FALSE
+"Naphthenic Acid, C24H38O2",FALSE,FALSE
+"Naphthenic Acid, C24H40O2",FALSE,FALSE
+"Naphthenic Acid, C24H42O2",FALSE,FALSE
+"Naphthenic Acid, C24H44O2",FALSE,FALSE
+"Naphthenic Acid, C24H46O2",FALSE,FALSE
+"Naphthenic Acid, C24H48O2",FALSE,FALSE
+"Naphthenic Acid, C25H38O2",FALSE,FALSE
+"Naphthenic Acid, C25H40O2",FALSE,FALSE
+"Naphthenic Acid, C25H42O2",FALSE,FALSE
+"Naphthenic Acid, C25H44O2",FALSE,FALSE
+"Naphthenic Acid, C25H46O2",FALSE,FALSE
+"Naphthenic Acid, C25H48O2",FALSE,FALSE
+"Naphthenic Acid, C25H50O2",FALSE,FALSE
+"Naphthenic Acid, C5H10O2",FALSE,FALSE
+"Naphthenic Acid, C6H12O2",FALSE,FALSE
+"Naphthenic Acid, C7H12O2",FALSE,FALSE
+"Naphthenic Acid, C7H14O2",FALSE,FALSE
+"Naphthenic Acid, C8H14O2",FALSE,FALSE
+"Naphthenic Acid, C8H16O2",FALSE,FALSE
+"Naphthenic Acid, C9H14O2",FALSE,FALSE
+"Naphthenic Acid, C9H16O2",FALSE,FALSE
+"Naphthenic Acid, C9H18O2",FALSE,FALSE
+Naphthenic Acids,FALSE,FALSE
+Napropamide,FALSE,FALSE
+Naproxen,FALSE,FALSE
+Neoabietic acid,FALSE,FALSE
+Neodymium,FALSE,FALSE
+Neotame,FALSE,FALSE
+Nicarbazin,FALSE,FALSE
+Nickel,TRUE,FALSE
+Nickel-60,FALSE,FALSE
+Nicosulfuron,FALSE,FALSE
+Niobium,FALSE,FALSE
+Nitenpyram,FALSE,FALSE
+Nitrapyrin,FALSE,FALSE
+Nitrate,TRUE,TRUE
+Nitrilotriacetic acid,FALSE,FALSE
+Nitrite,TRUE,TRUE
+Nitrobenzene,FALSE,FALSE
+Nitrobenzene-D5,FALSE,FALSE
+Nitrofen,FALSE,FALSE
+Nitrogen dioxide,FALSE,FALSE
+Nitrogen-15,FALSE,TRUE
+Nitrogen-15/Nitrogen-14 ratio,FALSE,TRUE
+Nitrophenol,FALSE,FALSE
+Nonadecanoic acid,FALSE,FALSE
+Nonanal,FALSE,FALSE
+Nonylphenol,FALSE,FALSE
+Nonylphenol diethoxylate,FALSE,FALSE
+Norfloxacin,FALSE,FALSE
+Norfluoxetine,FALSE,FALSE
+Norflurazon,FALSE,FALSE
+o-Chlorophenol,FALSE,FALSE
+o-Chlorotoluene,FALSE,FALSE
+o-Cresol,FALSE,FALSE
+o-Dichlorobenzene,FALSE,FALSE
+O-Ethyl O-(p-nitrophenyl) phenylphosphonothioate,FALSE,FALSE
+O-Methylpodocarpic Acid,FALSE,FALSE
+o-Nitrophenol,FALSE,FALSE
+o-Xylene,FALSE,FALSE
+"o-Xylene, mixt. with m-xylene and p-xylene",FALSE,FALSE
+"o,p'-DDD",FALSE,FALSE
+"o,p'-DDE",FALSE,FALSE
+"o,p'-DDT",FALSE,FALSE
+Octabromodiphenyl ether,FALSE,FALSE
+Octachlorostyrene,FALSE,FALSE
+"Octadecanoic acid, 2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13,14,14,15,15,16,16,17,17,18,18,18-pentatriacontafluoro-",FALSE,FALSE
+Octanal,FALSE,FALSE
+"Octanoic acid, 3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluoro-",FALSE,FALSE
+"Octanoic acid, 4,4,5,5,6,6,7,7,8,8,8-undecafluoro-",FALSE,FALSE
+Odor threshold number,FALSE,FALSE
+Ofloxacin,FALSE,FALSE
+Oil and Grease,FALSE,FALSE
+"Oil and Grease, Nonpolar",FALSE,FALSE
+Oleic acid,FALSE,FALSE
+Omethoate,FALSE,FALSE
+Organic carbon,TRUE,FALSE
+Organic matter,FALSE,FALSE
+Organic Nitrogen,TRUE,TRUE
+Organic phosphorus,TRUE,TRUE
+Organochlorine pesticides,FALSE,FALSE
+Organophosphorus pesticides,FALSE,FALSE
+Orthophosphate,TRUE,TRUE
+Oryzalin,FALSE,FALSE
+Oxamyl,FALSE,FALSE
+Oxathiapiprolin,FALSE,FALSE
+Oxidation reduction potential (ORP),FALSE,FALSE
+Oxolinic acid,FALSE,FALSE
+Oxycarboxin,FALSE,FALSE
+Oxychlordane,FALSE,FALSE
+Oxyfluorfen,FALSE,FALSE
+Oxygen-17,FALSE,TRUE
+Oxygen-18,FALSE,TRUE
+Oxygen-18/Oxygen-16 ratio,FALSE,TRUE
+p-Bromofluorobenzene,FALSE,FALSE
+p-Chloro-m-cresol,FALSE,FALSE
+p-Chlorophenol,FALSE,FALSE
+p-Chlorophenyl phenyl ether,FALSE,FALSE
+p-Chlorotoluene,FALSE,FALSE
+p-Cresol,FALSE,FALSE
+p-Cymene,FALSE,FALSE
+p-Dichlorobenzene,FALSE,FALSE
+p-Nitrophenol,FALSE,FALSE
+p-Terphenyl-d14,FALSE,FALSE
+p-Xylene,FALSE,FALSE
+"p,p'-DDD",FALSE,FALSE
+"p,p'-DDE",FALSE,FALSE
+"p,p'-DDT",FALSE,FALSE
+"p,p'-Methoxychlor",FALSE,FALSE
+Palladium,FALSE,FALSE
+Palmitic acid,FALSE,FALSE
+Palustric acid,FALSE,FALSE
+Paraoxon,FALSE,FALSE
+Paraquat,FALSE,FALSE
+Parathion,FALSE,FALSE
+Parathion-d10,FALSE,FALSE
+Partial Pressure CO2,FALSE,FALSE
+Particle size,FALSE,FALSE
+"Particle size, 30 mesh, (0.59 mm)",FALSE,FALSE
+"Particle size, 50 mesh, (0.297 mm)",FALSE,FALSE
+"Particle size, coarse sediment (>75 um)",FALSE,FALSE
+"Particle size, fine sediment (<75 um)",FALSE,FALSE
+"Particle size, Sieve No. 10, 9 mesh, (2.00mm)",FALSE,FALSE
+"Particle size, Sieve No. 100, 100 mesh, (0.150mm)",FALSE,FALSE
+"Particle size, Sieve No. 12, 10 mesh, (1.70mm)",FALSE,FALSE
+"Particle size, Sieve No. 200, 200 mesh, (0.075mm)",FALSE,FALSE
+"Particle size, Sieve No. 270, 270 mesh, (0.053mm)",FALSE,FALSE
+"Particle size, Sieve No. 400, 400 mesh, (0.038mm)",FALSE,FALSE
+Pebulate,FALSE,FALSE
+Pendimethalin,FALSE,FALSE
+Penflufen,FALSE,FALSE
+Pentachloroanisole,FALSE,FALSE
+Pentachlorobenzene,FALSE,FALSE
+Pentachlorodibenzo-p-dioxin,FALSE,FALSE
+Pentachlorodibenzofuran,FALSE,FALSE
+Pentachloronitrobenzene,FALSE,FALSE
+Pentachlorophenol,FALSE,FALSE
+Pentoxifylline,FALSE,FALSE
+Perfluoro-1-decanesulfonamide,FALSE,FALSE
+Perfluoro-1-dodecanesulfonate,FALSE,FALSE
+Perfluoro-2-propoxypropanoate,FALSE,FALSE
+Perfluoro-3-methoxypropanoic acid,FALSE,FALSE
+"Perfluoro-3,6-dioxaheptanoic acid",FALSE,FALSE
+Perfluoro(4-methoxybutanoic) acid,FALSE,FALSE
+Perfluorobutanesulfonic acid,FALSE,FALSE
+Perfluorobutylsulfonamide,FALSE,FALSE
+Perfluorodecanesulfonate,FALSE,FALSE
+Perfluorodecanoic acid,FALSE,FALSE
+Perfluorododecanoic acid,FALSE,FALSE
+Perfluoroheptane sulfonamide,FALSE,FALSE
+Perfluoroheptanesulfonate,FALSE,FALSE
+Perfluoroheptanoic acid,FALSE,FALSE
+perfluorohexane sulfonamido propyl amine,FALSE,FALSE
+Perfluorohexane sulfonamidopropyl ammonium,FALSE,FALSE
+Perfluorohexanesulfonamide,FALSE,FALSE
+Perfluorohexanesulfonic acid,FALSE,FALSE
+Perfluorohexanoic acid,FALSE,FALSE
+Perfluorononanesulfonate,FALSE,FALSE
+Perfluorononanoic acid,FALSE,FALSE
+Perfluorooctane sulfonic acid,FALSE,FALSE
+Perfluorooctaneamide betaine,FALSE,FALSE
+Perfluorooctaneamido amine oxide,FALSE,FALSE
+Perfluorooctanesulfonamide,FALSE,FALSE
+Perfluorooctanesulfonamido amine oxide,FALSE,FALSE
+Perfluorooctanesulfonamido betaine,FALSE,FALSE
+Perfluorooctanesulfonate,FALSE,FALSE
+Perfluorooctanoic acid,FALSE,FALSE
+Perfluoropentanesulfonic acid,FALSE,FALSE
+Perfluorotetradecanoic acid,FALSE,FALSE
+Perfluorotridecanoic acid,FALSE,FALSE
+Perfluoroundecanoic acid,FALSE,FALSE
+Perfluorovaleric acid,FALSE,FALSE
+Permethrin,FALSE,FALSE
+Perthane,FALSE,FALSE
+Perylene,FALSE,FALSE
+Perylene-d12,FALSE,FALSE
+"Petroleum hydrocarbons, total volatile",FALSE,FALSE
+pH,FALSE,FALSE
+"pH, lab",FALSE,FALSE
+"pH, saturated",FALSE,FALSE
+Phaeophytin - Periphyton (attached),FALSE,FALSE
+Phantolide,FALSE,FALSE
+Phenanthrene,FALSE,FALSE
+Phenanthrene-d10,FALSE,FALSE
+Phenol,FALSE,FALSE
+"Phenol, 2,3-dichloro-6-methoxy-",FALSE,FALSE
+"Phenol, 4-chloro-2-methoxy-",FALSE,FALSE
+"Phenol, 4,5-dichloro-2-methoxy-",FALSE,FALSE
+"Phenol, dibromo-",FALSE,FALSE
+Phenolics,FALSE,FALSE
+Phenols,FALSE,FALSE
+Pheophytin,FALSE,FALSE
+Pheophytin a,FALSE,FALSE
+Phorate,FALSE,FALSE
+Phorate-d10,FALSE,FALSE
+Phosalone,FALSE,FALSE
+Phosmet,FALSE,FALSE
+Phosphamidon,FALSE,FALSE
+"Phosphonic acid, (tridecafluorohexyl)-",FALSE,FALSE
+Phosphorus-31,FALSE,FALSE
+"Phosphorus, elemental",TRUE,FALSE
+"Phosphorus, hydrolyzable",TRUE,TRUE
+Phycocyanin,FALSE,FALSE
+Picloram,FALSE,FALSE
+Picoxystrobin,FALSE,FALSE
+Pimaric acid,FALSE,FALSE
+Pipemidic acid,FALSE,FALSE
+Piperonyl butoxide,FALSE,FALSE
+Pirimicarb,FALSE,FALSE
+Pirimiphos-ethyl,FALSE,FALSE
+Pirimiphos-methyl,FALSE,FALSE
+Platinum,FALSE,FALSE
+Polonium-210,FALSE,FALSE
+Polybrominated biphenyls,FALSE,FALSE
+Polychlorinated biphenyls,FALSE,FALSE
+Polycyclic aromatic hydrocarbons,FALSE,FALSE
+Potassium,FALSE,FALSE
+"Potassium 1,1,2,2-tetrafluoro-2-(pentafluoroethoxy)ethane-1-sulfonate",FALSE,FALSE
+Potassium 11-chloroeicosafluoro-3-oxaundecane-1-sulfonate,FALSE,FALSE
+Potassium 9-chlorohexadecafluoro-3-oxanonane-1-sulfonate,FALSE,FALSE
+Potassium-39,FALSE,FALSE
+Praseodymium,FALSE,FALSE
+Precipitation,FALSE,FALSE
+Precipitation 24hr prior to monitoring event amount,FALSE,FALSE
+Pressure,FALSE,FALSE
+Procymidone,FALSE,FALSE
+Profluralin,FALSE,FALSE
+Progesterone,FALSE,FALSE
+Prometon,FALSE,FALSE
+Prometryn,FALSE,FALSE
+Pronamide,FALSE,FALSE
+Propachlor,FALSE,FALSE
+Propanenitrile,FALSE,FALSE
+Propanil,FALSE,FALSE
+"Propanoic acid, 2,2,3,3,3-pentafluoro-",FALSE,FALSE
+Propargite,FALSE,FALSE
+Propazine,FALSE,FALSE
+Propetamphos,FALSE,FALSE
+Propham,FALSE,FALSE
+Propiconazole,FALSE,FALSE
+Propionaldehyde,FALSE,FALSE
+Propoxur,FALSE,FALSE
+Propylene glycol,FALSE,FALSE
+Prosulfuron,FALSE,FALSE
+Prothioconazole,FALSE,FALSE
+Pseudomonas aeruginosa,FALSE,FALSE
+Pseudomonas fluorescens,FALSE,FALSE
+Purgeable hydrocarbons,FALSE,FALSE
+Pyraclostrobin,FALSE,FALSE
+Pyrene,FALSE,FALSE
+Pyrene-d10,FALSE,FALSE
+Pyrethrin I,FALSE,FALSE
+Pyrethrin II,FALSE,FALSE
+Pyridaben,FALSE,FALSE
+Pyrimethanil,FALSE,FALSE
+Quinalphos,FALSE,FALSE
+Quinclorac,FALSE,FALSE
+Quinoline,FALSE,FALSE
+Quizalofop,FALSE,FALSE
+"rac-10,11-Dihydro-10,11-dihydroxy carbamazepine",FALSE,FALSE
+Radium,FALSE,FALSE
+Radium-226,FALSE,FALSE
+Radium-228,FALSE,FALSE
+Radon-222,FALSE,FALSE
+Resistivity,FALSE,FALSE
+Resorcinol,FALSE,FALSE
+Retene,FALSE,FALSE
+Rhenium,FALSE,FALSE
+Rimsulfuron,FALSE,FALSE
+River/stream channel slope,FALSE,FALSE
+Ronnel,FALSE,FALSE
+Rubidium,TRUE,FALSE
+Ruthenium,FALSE,FALSE
+S-Ethyl dipropylthiocarbamate,FALSE,FALSE
+Saccharin,FALSE,FALSE
+Salicylic acid,FALSE,FALSE
+Salinity,FALSE,FALSE
+Salmonella,FALSE,FALSE
+Samarium,FALSE,FALSE
+Sandaracopimaric acid,FALSE,FALSE
+Saturation Index Aragonite,FALSE,FALSE
+Scandium,FALSE,FALSE
+sec-Butylbenzene,FALSE,FALSE
+Selenate,FALSE,FALSE
+Selenite,FALSE,FALSE
+Selenium,TRUE,FALSE
+Selenium-77,FALSE,FALSE
+Selenium-82,FALSE,FALSE
+Selenocyanate,FALSE,FALSE
+Selenomethionine,FALSE,FALSE
+Selenosulfate,FALSE,FALSE
+Sethoxydim,FALSE,FALSE
+Settleable solids,FALSE,FALSE
+Silica,FALSE,FALSE
+Silica gel treated n-hexane extractable material,FALSE,FALSE
+"Silica, reactive",FALSE,FALSE
+Silicate,FALSE,FALSE
+Silicon,FALSE,FALSE
+Silicon-29,FALSE,FALSE
+Silver,TRUE,FALSE
+Silver-107,FALSE,FALSE
+Silvex,FALSE,FALSE
+Simazine,FALSE,FALSE
+Snow cover as % area estimate,FALSE,FALSE
+Snow cover on ice as % area estimate,FALSE,FALSE
+Sodium,TRUE,FALSE
+Sodium 8-chloroperfluoro-1-octanesulfonate,FALSE,FALSE
+Sodium adsorption ratio [(Na)/(sq root of 1/2 Ca + Mg)],FALSE,FALSE
+Sodium bis(heptadecafluorooctyl)phosphinate,FALSE,FALSE
+Sodium bis(perfluorohexyl)phosphinate,FALSE,FALSE
+Sodium perfluorodecanesulfonate,FALSE,FALSE
+Sodium perfluoroethanesulfonate,FALSE,FALSE
+Sodium perfluorohexylperfluorooctylphosphinate,FALSE,FALSE
+Sodium perfluorotridecanesulfonate,FALSE,FALSE
+Sodium-23,FALSE,FALSE
+"Sodium, Percent Total Cations",FALSE,FALSE
+Soluble Reactive Phosphorus (SRP),TRUE,TRUE
+Specific conductance,FALSE,FALSE
+Specific UV Absorbance at 250 nm,FALSE,FALSE
+Specific UV Absorbance at 254 nm,FALSE,FALSE
+"Specific UV Absorbance at 254 nm, corrected for Fe",FALSE,FALSE
+Specific UV Absorbance at 310 nm,FALSE,FALSE
+Specific UV Absorbance at 340 nm,FALSE,FALSE
+Specific UV Absorbance at 360 nm,FALSE,FALSE
+Specific UV Absorbance at 365 nm,FALSE,FALSE
+Specific UV Absorbance at 510 nm,FALSE,FALSE
+Spectral slope ratio,FALSE,FALSE
+Spirodiclofen,FALSE,FALSE
+Spiromesifen,FALSE,FALSE
+Spirotetramat,FALSE,FALSE
+Stearic acid,FALSE,FALSE
+Stream width measure,FALSE,FALSE
+Streptococcus,FALSE,FALSE
+Strontium,FALSE,FALSE
+Strontium-86,FALSE,FALSE
+"Strontium-87/Strontium-86, ratio",FALSE,FALSE
+Strontium-88,FALSE,FALSE
+Strontium-90,FALSE,FALSE
+Styrene,FALSE,FALSE
+Substrate - clay,FALSE,FALSE
+Substrate - sand,FALSE,FALSE
+Substrate - sediment thickness,FALSE,FALSE
+Substrate - silt,FALSE,FALSE
+Sucralose,FALSE,FALSE
+Sulfabenzamide,FALSE,FALSE
+Sulfadimethoxine,FALSE,FALSE
+Sulfadoxine,FALSE,FALSE
+Sulfamerazine,FALSE,FALSE
+Sulfamethazine,FALSE,FALSE
+Sulfamethoxazole,FALSE,FALSE
+Sulfapyridine,FALSE,FALSE
+Sulfaquinoxaline,FALSE,FALSE
+Sulfate,TRUE,FALSE
+Sulfathiazole,FALSE,FALSE
+Sulfentrazone,FALSE,FALSE
+Sulfide,FALSE,FALSE
+Sulfolane,FALSE,FALSE
+"Sulfonates, alkyl-, linear",FALSE,FALSE
+Sulfotep,FALSE,FALSE
+Sulfoxaflor,FALSE,FALSE
+Sulfoxaflor-13C15N2,FALSE,FALSE
+Sulfur,FALSE,FALSE
+Sulfur dioxide,FALSE,FALSE
+Sulfur Total,FALSE,FALSE
+Sulfur-34,FALSE,TRUE
+Sulfur-34/Sulfur-32 ratio,FALSE,TRUE
+Sulprofos,FALSE,FALSE
+Sum of anions,FALSE,FALSE
+Sum of cations,FALSE,FALSE
+Surface area,FALSE,FALSE
+Surfactants,FALSE,FALSE
+Suspended Sediment Concentration (SSC),FALSE,FALSE
+Tannin and Lignin,FALSE,FALSE
+Tantalum,FALSE,FALSE
+"Taxonomic Richness, Ephemeroptera, Plecoptera, Tricoptera",FALSE,FALSE
+Tebuconazole,FALSE,FALSE
+Tebuthiuron,FALSE,FALSE
+Tecnazene,FALSE,FALSE
+Tellurium,FALSE,FALSE
+Temephos,FALSE,FALSE
+"Temperature, air",FALSE,FALSE
+"Temperature, water",FALSE,FALSE
+Terbacil,FALSE,FALSE
+Terbium,FALSE,FALSE
+Terbufos,FALSE,FALSE
+Terbufos-d10,FALSE,FALSE
+Terbuthylazine,FALSE,FALSE
+Terbutryn,FALSE,FALSE
+Terphenyl-d14,FALSE,FALSE
+tert-Butylbenzene,FALSE,FALSE
+Testosterone,FALSE,FALSE
+Tetrachloro-m-xylene,FALSE,FALSE
+Tetrachloroanisole,FALSE,FALSE
+Tetrachlorocatechol,FALSE,FALSE
+Tetrachloroethylene,FALSE,FALSE
+Tetrachloroguaiacol,FALSE,FALSE
+Tetrachlorophenol,FALSE,FALSE
+Tetrachlorvinphos,FALSE,FALSE
+Tetradifon,FALSE,FALSE
+Tetraethylene glycol,FALSE,FALSE
+Tetramethrin,FALSE,FALSE
+Tetrapropyl dithiopyrophosphate,FALSE,FALSE
+Tetrasul,FALSE,FALSE
+Thallium,TRUE,FALSE
+Thallium-205,FALSE,FALSE
+Thiabendazole,FALSE,FALSE
+Thiacloprid,FALSE,FALSE
+Thiacloprid-13C6,FALSE,FALSE
+Thiamethoxam,FALSE,FALSE
+Thifensulfuron,FALSE,FALSE
+Thifensulfuron-methyl,FALSE,FALSE
+Thiocyanate,FALSE,FALSE
+Thiophanate Methyl,FALSE,FALSE
+Thiram,FALSE,FALSE
+Thorium,FALSE,FALSE
+Thorium-230,FALSE,FALSE
+Thorium-232,FALSE,FALSE
+Tin,TRUE,FALSE
+Tin-118,FALSE,FALSE
+Titanium,TRUE,FALSE
+Titanium-47,FALSE,FALSE
+Tolfenamic acid,FALSE,FALSE
+Toluene,FALSE,FALSE
+Toluene-d8,FALSE,FALSE
+Tolylfluanid,FALSE,FALSE
+Total carbon,FALSE,FALSE
+Total Coliform,FALSE,FALSE
+Total dissolved solids,FALSE,FALSE
+Total fixed solids,FALSE,FALSE
+Total hardness,FALSE,FALSE
+"Total Hexachlorocyclohexane, sum of isomers",FALSE,FALSE
+"Total Nitrogen, mixed forms",TRUE,TRUE
+"Total PAHs, high wt",FALSE,FALSE
+"Total PAHs, low wt",FALSE,FALSE
+Total PCBs,FALSE,FALSE
+"Total Phosphorus, mixed forms",TRUE,TRUE
+Total solids,FALSE,FALSE
+Total suspended solids,FALSE,FALSE
+Total Volatile Hydrocarbons C6-C10 minus BTEX,FALSE,FALSE
+"Total Volatile Hydrocarbons, C6-C10",FALSE,FALSE
+Total volatile solids,FALSE,FALSE
+Total xylenes,FALSE,FALSE
+Toxaphene,FALSE,FALSE
+Toxicity acute,FALSE,FALSE
+Toxicity microtox EC50,FALSE,FALSE
+Tralkoxydim,FALSE,FALSE
+"trans-1,2-Dichloroethylene",FALSE,FALSE
+"trans-1,3-Dichloropropene",FALSE,FALSE
+"trans-1,4-Dichloro-2-butene",FALSE,FALSE
+trans-Chlordane,FALSE,FALSE
+trans-Nonachlor,FALSE,FALSE
+Transmittance at 254 nm,FALSE,FALSE
+"Transparency, Secchi tube with disk",FALSE,FALSE
+"Transparency, tube with disk",FALSE,FALSE
+Transpermethrin,FALSE,FALSE
+Traseolide,FALSE,FALSE
+Triadimefon,FALSE,FALSE
+Triadimenol,FALSE,FALSE
+Triallate,FALSE,FALSE
+Triazophos,FALSE,FALSE
+Tribenuron-methyl,FALSE,FALSE
+Tribromomethane,FALSE,FALSE
+Tribufos,FALSE,FALSE
+Tributyltin,FALSE,FALSE
+Trichloroacetic acid,FALSE,FALSE
+Trichlorocatechols,FALSE,FALSE
+Trichloroethylene,FALSE,FALSE
+Trichloroguaiacols,FALSE,FALSE
+Trichlorophenol,FALSE,FALSE
+Trichlorosyringol,FALSE,FALSE
+Trichloroveretrols,FALSE,FALSE
+Triclocarban,FALSE,FALSE
+Triclopyr,FALSE,FALSE
+Triclosan,FALSE,FALSE
+Triclosan methyl ether,FALSE,FALSE
+Tricosafluoroundecane-1-sulfonic acid sodium salt,FALSE,FALSE
+Trifloxystrobin,FALSE,FALSE
+Trifluralin,FALSE,FALSE
+Trihalomethanes,FALSE,FALSE
+Trimethoprim,FALSE,FALSE
+Trinexapac-Ethyl,FALSE,FALSE
+Triphenyl phosphate,FALSE,FALSE
+Triphenyltin,FALSE,FALSE
+Triticonazole,FALSE,FALSE
+Tritium,FALSE,TRUE
+True color,FALSE,FALSE
+Tungsten,FALSE,FALSE
+Turbidity,FALSE,FALSE
+Uranium,FALSE,FALSE
+Uranium-234/Uranium-238 ratio,FALSE,FALSE
+Uranium-238,FALSE,FALSE
+UV 254,FALSE,FALSE
+Valeric acid,FALSE,FALSE
+Vanadium,FALSE,FALSE
+Vanadium-51,FALSE,FALSE
+Velocity - stream,FALSE,FALSE
+Velocity-discharge,FALSE,FALSE
+Venlafaxine,FALSE,FALSE
+Vinclozolin,FALSE,FALSE
+Vinyl chloride,FALSE,FALSE
+Volatile Dissolved Solids,FALSE,FALSE
+Volatile suspended solids,FALSE,FALSE
+Water level,FALSE,FALSE
+Water level (probe),FALSE,FALSE
+Water level elevation,FALSE,FALSE
+"Water level in well, depth from a reference point",FALSE,FALSE
+"Weak, dissociable cyanide",FALSE,FALSE
+Wetted Width,FALSE,FALSE
+White ice thickness,FALSE,FALSE
+"Wind direction (direction from, expressed 0-360 deg)",FALSE,FALSE
+Wind velocity,FALSE,FALSE
+Xylene,FALSE,FALSE
+Ytterbium,FALSE,FALSE
+Yttrium,FALSE,FALSE
+Zinc,TRUE,FALSE
+Zinc-66,FALSE,FALSE
+Zirconium,FALSE,FALSE
+Zoxamide,FALSE,FALSE

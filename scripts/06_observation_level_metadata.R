@@ -12,10 +12,9 @@ library(readxl)
 library(lubridate)
 library(readr)
 
-#Use this to restore the renv lockfile
-renv::restore() 
+# If needed, run renv::restore to restore the renv package environment
+# renv::restore() 
 
-#renv::snapshot()
 #______________________________________________________________________________________________________
 # Reading the cleaned dataset ------------------------------------------------------------------------------------------------#
 
@@ -318,6 +317,24 @@ join_full_dataset <- join_full_dataset %>%
                                                                                      ifelse(is.na(ResultValue) & `Date (YYYY-MM-DD)` == "2015-06-08", "Not Reported",
                                                                                      #All the rest should not have anything for ResultDetectionCondition
                                                                                      NA)))))))))
+# Assign detection conditions to unreported DO measurements from December 2018
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(
+    ResultDetectionCondition = dplyr::case_when(
+      is.na(ResultValue) &
+        is.na(ResultDetectionCondition) &
+        CharacteristicName == "Dissolved oxygen (DO)" &
+        `Date (YYYY-MM-DD)` %in% c("2018-12-10", "2018-12-11") ~ "Not Reported",
+      TRUE ~ ResultDetectionCondition
+    )
+  )
+
+# Verify that each observation has a result or a detection condition
+join_full_dataset <- join_full_dataset %>%
+  assertr::verify(
+    xor(is.na(ResultValue), is.na(ResultDetectionCondition))
+  )
+
 #Now check it worked
 is_na <- join_full_dataset %>%
   filter(is.na(ResultValue)) 
@@ -342,7 +359,8 @@ join_full_dataset <- join_full_dataset %>%
 
 #Next, depending on if the result value is below the detection limit, all the other columns will generate
 join_full_dataset <- join_full_dataset %>%
-  mutate(below_limit = ifelse(ResultValue < ResultDetectionQuantitationLimitMeasure, TRUE, FALSE)) %>%
+  # ensures detection limits are compared numerically
+  mutate(below_limit = as.numeric(ResultValue) < as.numeric(ResultDetectionQuantitationLimitMeasure)) %>% 
   mutate(ResultDetectionQuantitationLimitUnit = ifelse(below_limit == TRUE, "mg/L", NA),
          ResultDetectionQuantitationLimitType = ifelse(below_limit == TRUE, "Method Detection Level", NA)) %>%
   mutate(ResultDetectionCondition = ifelse(below_limit %in% TRUE, "Below Detection/Quantification Limit", ResultDetectionCondition)
@@ -367,23 +385,31 @@ join_full_dataset <- join_full_dataset %>%
   # Before joining, checking that there is a site listed for all rows so that no error occurs
   assertr::assert(not_na, MonitoringLocationName) %>%
   # Renaming site to monitoring location
-  dplyr::left_join((locations %>%
-               # Tidying field names and fixing typos
-               dplyr::rename(MonitoringLocationName = `MonitoringLocationName (Site)`) %>%
-               dplyr::rename(MonitoringLocationType = Montitoring)), 
-            by = "MonitoringLocationName") %>%
+  dplyr::left_join(
+    locations %>%
+      dplyr::rename(MonitoringLocationName = `MonitoringLocationName (Site)`) %>%
+      dplyr::rename(MonitoringLocationType = Montitoring),
+    by = c("MonitoringLocationName", "MonitoringLocationID")
+  ) %>%
   # Making sure that no rows were accidentally dropped after the join
   assertr::verify(nrow(.) == sum(sec_rows, ysi_rows, grab_rows)) %>%
+  # verify that records were successfully matched
+  assertr::assert(
+    assertr::not_na,
+    MonitoringLocationLatitude,
+    MonitoringLocationLongitude
+  ) %>%
   # Adding the accuracy information columns
   dplyr::mutate(MonitoringLocationHorizontalAccuracyMeasure = NA) %>%
   dplyr::mutate(MonitoringLocationHorizontalAccuracyUnit = NA)
-  
+
 #______________________________________________________________________________________________________
 # Change Comments to be ResultComment ------------------------------------------------------------------------------------------------------------------------#
 # Now just need to rename comments to be ResultComment
 join_full_dataset <- join_full_dataset %>%
-  dplyr::rename(ResultComment = Comments)
-
+  dplyr::rename(ResultComment = Comments) %>%
+  # Remove leading and trailing whitespace from comments
+  dplyr::mutate(ResultComment = stringr::str_squish(ResultComment))
 #______________________________________________________________________________________________________
 # Adding Activity and Equipment Info -------------------------------------------------------------------------------------------------------------------------#
 
@@ -409,22 +435,38 @@ verify_starttime_na <- join_full_dataset %>%
 
 join_full_dataset <- join_full_dataset %>%
   # Changing the time to lubridate format
-  dplyr::mutate(ActivityStartTime = hms(ActivityStartTime)) %>%
+  dplyr::mutate(ActivityStartTime = hms::as_hms(ActivityStartTime)) %>%
   # Making sure that the conversion did not drop any times
   assertr::verify(sum(is.na(ActivityStartTime)) == verify_starttime_na) %>%
   # Setting ActivityStartTimeZone
   ## The time zone should be -07:00 or -08:00 for Gulf Islands National Park
-  dplyr::mutate(ActivityStartTimeZone = ifelse((month(ActivityStartDate) == 11 | month(ActivityStartDate) == 12 | month(ActivityStartDate) == 1 | month(ActivityStartDate) == 2), "-08:00", ifelse(!is.na(ActivityStartTime), "-07:00", NA))) %>%
+  # Assign the UTC offset where a sampling time is available
+  dplyr::mutate(
+    ActivityStartTimeZone = dplyr::case_when(
+      is.na(ActivityStartTime) ~ NA_character_,
+      lubridate::month(ActivityStartDate) %in% c(11, 12, 1, 2) ~ "-08:00",
+      TRUE ~ "-07:00"
+    )
+  ) %>%
+  
+  # Verify that sampling times and time zones are paired
+  assertr::verify(
+    is.na(ActivityStartTime) == is.na(ActivityStartTimeZone)
+  ) %>%
+  
   # There is no specified ActivityEndDate
   dplyr::mutate(ActivityEndDate = NA) %>%
   # There is no specified ActivityEndTime
   dplyr::mutate(ActivityEndTime = NA) %>%
   # Because there is no EndTime, there is no ActivityEndTimeZone
   dplyr::mutate(ActivityEndTimeZone = NA) %>%
-  # RenamingActivityDepthHeightMeasure  
-  ## Secchi depth is not included here, and is in its own category
+  # Rename the activity depth field
   dplyr::rename(ActivityDepthHeightMeasure = `Depth (m)`) %>%
-  # Including ActivityDepthHeightUnit
+  # Express depths below the water surface as negative values
+  dplyr::mutate(
+    ActivityDepthHeightMeasure = -abs(as.numeric(ActivityDepthHeightMeasure))
+  ) %>%
+  # Assign depth units where activity depth is available
   dplyr::mutate(ActivityDepthHeightUnit = ifelse(!is.na(ActivityDepthHeightMeasure), "m", NA)) %>%
 
 # Filling out Equipment Information 

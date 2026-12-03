@@ -1,0 +1,8 @@
+source_column,variable_id,unit,limit_column,limit_type,notes
+Temperature (°C),temperature,deg C,,,YSI profile
+DO (mg/L),dissolved_oxygen,mg/L,,,YSI profile
+SpCond (µS/cm),specific_conductance,uS/cm,,,YSI profile
+Average Secchi depth (m),secchi_depth,m,,,Preferred Secchi mean
+Secchi depth (m),secchi_depth,m,,,Historical direct Secchi value
+Total N (mg/L),total_n,mg/L,N method detection limit (mg/L),,"Workbook labels it MDL, but PYLET reports may label it RL; verify before assigning type"
+Total P (mg/L),total_p,mg/L,P method detection limit (mg/L),,"Workbook labels it MDL, but PYLET reports may label it RL; verify before assigning type"

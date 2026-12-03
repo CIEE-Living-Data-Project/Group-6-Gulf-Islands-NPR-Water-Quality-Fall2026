@@ -1,0 +1,13 @@
+source_column,target_field,review_status,notes
+observation_id,observation_id,needs_review,
+station,station,needs_review,
+date,date,needs_review,
+variable_id,variable_id,needs_review,
+value,value,needs_review,
+unit,unit,needs_review,
+flag,flag,needs_review,
+limit_value,limit_value,needs_review,
+limit_type,limit_type,needs_review,
+latitude,latitude,needs_review,
+longitude,longitude,needs_review,
+MonitoringLocationHorizontalCoordinateReferenceSystem,MonitoringLocationHorizontalCoordinateReferenceSystem,needs_review,
