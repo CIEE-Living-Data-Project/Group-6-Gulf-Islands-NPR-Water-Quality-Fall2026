@@ -4,7 +4,13 @@
 This is a shared repository for Group 6 of the Living Data Project’s Fall 2026 Reproducible Data Management course. A team of graduate students from across Canada will clean and archive water quality data from Gulf Islands National Park Reserve. This repository contains code, documentation, and other materials associated with this data rescue project.
 
 ## Dataset title and abstract
-*fill information*
+Title: Gulf Islands National Park Water Quality Dataset
+
+Abstract:
+This dataset contains water quality observations from Roe and Greenburn lakes, the two largest freshwater bodies in Gulf Islands National Park Reserve (GINPR), British Columbia, Canada. The lakes provide important freshwater habitat, including for the Northern red-legged frog (Rana aurora), a species of Special Concern under Canada's Species at Risk Act. Both lakes have historically been used for drinking water and recreation, although Roe Lake is no longer used as a drinking water source. Both lakes have previously been characterized as eutrophic. Parks Canada has monitored both lakes since 2005 to assess changes in nutrient concentrations, trophic conditions, and overall water quality.
+
+The dataset includes observations from 2015-2025, including vertical profiles of water temperature, dissolved oxygen, and specific conductivity; Secchi depth (water transparency); and laboratory measurements of total nitrogen and total phosphorus.
+
 ## Creator(s), affiliations, and contact information
 *fill information*
 ## Temporal and spatial coverage
