@@ -32,7 +32,9 @@ Middle of Greenburn Lake: 48.742358, -123.206537
 Middle of Roe Lake: 48.782644, -123.303128
 
 ## Data collection methods
-*fill information*
+
+Physical and chemical water quality parameters were measured at each station in the Gulf Islands National Park Reserve. A Yellow Springs Instruments (YSI) sonde was used to collect data on water conductivity (µS/cm), dissolved oxygen (mg/L), depth (m), and temperature (°C) at each station. Instruments varied among sampling years, including a YSI 600QS multiparameter sonde (2015–2018), a YSI Pro Plus handheld multiparameter meter (2019), a YSI Pro Plus meter equipped with a Quatro cable (2021–January 2024), and a YSI ProSolo handheld meter (December 2024–2025). These measurements were recorded every 0.5 m along a vertical profile throughout the water column. Additional grab samples were collected at 0.5 m depth and 1 m from the bottom of each lake using a Van Dorn water sampler, then processed in-lab using colorimetric analysis to determine their total nitrogen (N) and total phosphorus (P). Secchi disc readings were taken at each station on the shaded side of the boat to assess water transparency. The depth at which the disc disappeared from view was recorded, followed by the depth at which the disc became visible again as it was slowly raised toward the surface; the mean of these two measurements was used to determine Secchi depth.
+
 ## Data processing steps 
 
 Water-quality data was provided by Parks Canada and obtained from the GINPR Water Quality Data 2015–2025_CURRENT.xlsx. This workbook contained several sheets including a data dictionary, Secchi depth data, nitrogen and phosphorus grab sample data, YSI data, and a fieldwork log.
@@ -49,13 +51,11 @@ Because the end result was a single table, an entity relationship diagram was cr
 
 Scripts 08_prepare-datastream-crosswalks.R and 09_format-datastream.R were provided by Bryan. The first script uses the output join_full_dataset.csv  and matches existing columns to the allowed and required DataStream columns and ensures data is in the correct format, as well as including any fields still missing.  The final script outputs data in the final DataStream format. 
 
-
 ## Limitations, biases, and uncertainty
 The limitations of the final dataset are mainly related to missing information. We validated all information using the provided lab reports, but unfortunately the 2015 Roe Lake lab report was missing, which prevented us from validating this data. Additionally, there were differing dates between the provided Excel data and the lab reports. In these cases, best judgement was used to determine which date was kept; thus, the accuracy of these dates is not guaranteed. The last limitation is missing data from the original data provided to us. Some of this missing data was expressly stated as being due to equipment limitations or human error. However, the rest of the missing data was without explanation. There are no ethical considerations for this data.
 
 ## Licensing and reuse conditions
 *fill information*
-
 
 ## Repository structure
 
@@ -202,7 +202,7 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
     - `Locations.csv` — CSV file with monitoring location coordinates in WGS84 / UTM Zone 10N (decimal degrees)
     - `station-coordinates-screenshot.png` — Screenshot of all 6 station coordinates in WGS 84 / UTM Zone 10N (easting and northing).
   - `water-quality/`
-    - `GINPR Water Quality Data 2015-2025_CURRENT.xlsx` — Excel file provided by Parks Canada that includes a Data Dictionary, metadata, YSI profiles, Secchi depths, grab sample data, and a field log of the sampling teams.
+    - `GINPR Water Quality Data 2015-2025_CURRENT.xlsx` — Excel file provided by Parks Canada that includes a Data Dictionary, metadata, YSI profiles, Secchi depths, grab sample data, and a field log of the sampling teams. 
     - `Grab Sample Data for Validation - Sheet1.csv` — File exported from Google sheets where Grab sample data was compiled from lab reports in order to add laboratory metadata fields and cross validate dates and values from 'GINPR Water Quality Data 2015-2025_CURRENT.xlsx'
 
 - `GINPR_Entity_Relationship_Diagram.pdf` — Entity relationship diagram of data after cleaning but before being compiled for Datastream
@@ -244,7 +244,7 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 - `metadata/` — Documents describing project data and protocols.
   - `DataStream_Dataset_Level_Metadata.md` — R Markdown file with all DataStream dataset-level metadata
   - `protocol-summaries/`
-    - `Gulf Islands metadata.xlsx` — *fill information*
+    - `gulf-islands-protocol-summaries.xlsx` — Excel document with summaries of the protocols for each year (in `docs/monitoring-protocols/archived-protocols`), listing similarities and differences across years
 
 - `scripts/` — R scripts for data cleaning, validation, analysis, and other project workflows.
   - `01_renv_setup.R` — Sets up renv for R project
