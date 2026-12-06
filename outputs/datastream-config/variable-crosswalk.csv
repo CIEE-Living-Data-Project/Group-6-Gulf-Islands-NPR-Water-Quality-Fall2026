@@ -1,7 +1,7 @@
-variable_id,CharacteristicName,ResultSampleFraction,MethodSpeciation,ResultUnit,ActivityType,SampleCollectionEquipmentName,mapping_source_CharacteristicName,mapping_source_ResultSampleFraction,mapping_source_MethodSpeciation,mapping_source_ResultUnit,mapping_source_ActivityType,mapping_source_SampleCollectionEquipmentName,notes,review_status
-dissolved_oxygen,Dissolved oxygen (DO),,,mg/L,Field Msr/Obs,Probe/Sensor,automatic_known_variable,unmapped,unmapped,automatic_known_variable,automatic_known_variable,automatic_known_variable,,needs_review
-secchi_depth,"Depth, Secchi disk depth",,,m,Field Msr/Obs,Secchi Disk,automatic_known_variable,unmapped,unmapped,automatic_known_variable,automatic_known_variable,automatic_known_variable,,needs_review
-specific_conductance,Specific conductance,,,uS/cm,Field Msr/Obs,Probe/Sensor,automatic_known_variable,unmapped,unmapped,automatic_known_variable,automatic_known_variable,automatic_known_variable,,needs_review
-temperature,"Temperature, water",,,deg C,Field Msr/Obs,Probe/Sensor,automatic_known_variable,unmapped,unmapped,automatic_known_variable,automatic_known_variable,automatic_known_variable,,needs_review
-total_n,"Total Nitrogen, mixed forms",Unfiltered,as N,mg/L,Sample-Routine,Van Dorn Bottle,manual_code,manual_code,manual_code,automatic_known_variable,automatic_known_variable,automatic_known_variable,,needs_review
-total_p,"Total Phosphorus, mixed forms",Unfiltered,as P,mg/L,Sample-Routine,Van Dorn Bottle,manual_code,manual_code,manual_code,automatic_known_variable,automatic_known_variable,automatic_known_variable,,needs_review
+CharacteristicName,ActivityType,SampleCollectionEquipmentName,ResultUnit,MethodSpeciation,ResultSampleFraction
+"Temperature, water",Field Msr/Obs-Portable Data Logger,Probe/Sensor,deg C,,
+Dissolved oxygen (DO),Field Msr/Obs-Portable Data Logger,Probe/Sensor,mg/L,,
+Specific conductance,Field Msr/Obs-Portable Data Logger,Probe/Sensor,uS/cm,,
+"Depth, Secchi disk depth",Field Msr/Obs,Secchi Disk,m,,
+"Total Nitrogen, mixed forms",Sample-Routine,Van Dorn Bottle,mg/L,as N,Unfiltered
+"Total Phosphorus, mixed forms",Sample-Routine,Van Dorn Bottle,mg/L,as P,Unfiltered

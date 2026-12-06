@@ -1,0 +1,1015 @@
+source_row,Observation_ID,CharacteristicName,field,original_value,revised_value,reason
+3072,GRA1,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3073,GRA1,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3074,GRA2,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3075,GRA2,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3076,GRA3,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3077,GRA3,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3078,GRA4,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3079,GRA4,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3080,GRA5,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3081,GRA5,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3082,GRA6,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3083,GRA6,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3084,GRA7,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3085,GRA7,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3086,GRA8,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3087,GRA8,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3088,GRA9,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3089,GRA9,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3090,GRA10,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3091,GRA10,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3092,GRA11,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3093,GRA11,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3094,GRA12,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3095,GRA12,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3096,GRA13,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3097,GRA13,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3098,GRA14,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3099,GRA14,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3100,GRA15,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3101,GRA15,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3102,GRA16,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3103,GRA16,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3104,GRA17,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3105,GRA17,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3106,GRA18,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3107,GRA18,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3108,GRA19,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3109,GRA19,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3110,GRA20,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3111,GRA20,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3112,GRA21,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3113,GRA21,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3114,GRA22,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3115,GRA22,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3116,GRA23,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3117,GRA23,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3118,GRA24,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3119,GRA24,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3120,GRA25,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3121,GRA25,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3122,GRA26,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3123,GRA26,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3124,GRA27,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3125,GRA27,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3126,GRA28,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3127,GRA28,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3128,GRA29,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3129,GRA29,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3130,GRA30,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3131,GRA30,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3132,GRA31,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3133,GRA31,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3134,GRA32,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3135,GRA32,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3136,GRA33,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3137,GRA33,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3138,GRA34,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3139,GRA34,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3140,GRA35,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3141,GRA35,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3142,GRA36,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3143,GRA36,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3144,GRA37,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3145,GRA37,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3146,GRA38,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3147,GRA38,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3148,GRA39,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3149,GRA39,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3150,GRA40,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3151,GRA40,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3152,GRA41,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3153,GRA41,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3154,GRA42,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3155,GRA42,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3156,GRA43,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3157,GRA43,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3158,GRA44,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3159,GRA44,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3160,GRA45,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3161,GRA45,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3162,GRA46,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3163,GRA46,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3164,GRA47,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3165,GRA47,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3166,GRA48,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3167,GRA48,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3168,GRA49,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3169,GRA49,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3170,GRA50,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3171,GRA50,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3172,GRA51,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3173,GRA51,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3174,GRA52,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3175,GRA52,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3176,GRA53,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3177,GRA53,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3178,GRA54,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3179,GRA54,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3180,GRA55,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3181,GRA55,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3182,GRA56,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3183,GRA56,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3184,GRA57,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3185,GRA57,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3186,GRA58,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3187,GRA58,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3188,GRA59,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3189,GRA59,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3190,GRA60,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3191,GRA60,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3192,GRA61,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3193,GRA61,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3194,GRA62,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3195,GRA62,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3196,GRA63,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3197,GRA63,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3198,GRA64,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3199,GRA64,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3200,GRA65,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3201,GRA65,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3202,GRA66,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3203,GRA66,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3204,GRA67,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3205,GRA67,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3206,GRA68,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3207,GRA68,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3208,GRA69,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3209,GRA69,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3210,GRA70,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3211,GRA70,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3212,GRA71,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3213,GRA71,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3214,GRA72,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3215,GRA72,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3216,GRA73,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3217,GRA73,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3218,GRA74,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3219,GRA74,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3220,GRA75,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3221,GRA75,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3222,GRA76,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3223,GRA76,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3224,GRA77,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3225,GRA77,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3226,GRA78,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3227,GRA78,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3228,GRA79,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3229,GRA79,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3230,GRA80,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3231,GRA80,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3232,GRA81,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3233,GRA81,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3234,GRA82,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3235,GRA82,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3236,GRA83,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3237,GRA83,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3238,GRA84,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3239,GRA84,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3240,GRA85,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3241,GRA85,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3242,GRA86,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3243,GRA86,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3244,GRA87,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3245,GRA87,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3246,GRA88,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3247,GRA88,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3248,GRA89,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3249,GRA89,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3250,GRA90,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3251,GRA90,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3252,GRA91,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3253,GRA91,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3254,GRA92,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3255,GRA92,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3256,GRA93,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3257,GRA93,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3258,GRA94,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3259,GRA94,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3260,GRA95,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3261,GRA95,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3262,GRA96,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3263,GRA96,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3264,GRA97,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3265,GRA97,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3266,GRA98,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3267,GRA98,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3268,GRA99,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3269,GRA99,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3270,GRA100,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3271,GRA100,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3272,GRA101,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3273,GRA101,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3274,GRA102,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3275,GRA102,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3276,GRA103,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3277,GRA103,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3278,GRA104,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3279,GRA104,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3280,GRA105,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3281,GRA105,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3282,GRA106,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3283,GRA106,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3284,GRA107,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3285,GRA107,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3286,GRA108,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3287,GRA108,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3288,GRA109,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3289,GRA109,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3290,GRA110,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3291,GRA110,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3292,GRA111,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3293,GRA111,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3294,GRA112,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3295,GRA112,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3296,GRA113,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3297,GRA113,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3298,GRA114,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3299,GRA114,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3300,GRA115,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3301,GRA115,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3302,GRA116,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3303,GRA116,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3304,GRA117,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3305,GRA117,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3306,GRA118,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3307,GRA118,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3308,GRA119,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3309,GRA119,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3310,GRA120,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3311,GRA120,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3312,GRA121,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3313,GRA121,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3314,GRA122,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3315,GRA122,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3316,GRA123,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3317,GRA123,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3318,GRA124,"Total Nitrogen, mixed forms",MethodSpeciation,,as N,Reviewed characteristic mapping
+3319,GRA124,"Total Phosphorus, mixed forms",MethodSpeciation,,as P,Reviewed characteristic mapping
+3072,GRA1,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3073,GRA1,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3074,GRA2,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3075,GRA2,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3076,GRA3,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3077,GRA3,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3078,GRA4,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3079,GRA4,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3080,GRA5,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3081,GRA5,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3082,GRA6,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3083,GRA6,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3084,GRA7,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3085,GRA7,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3086,GRA8,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3087,GRA8,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3088,GRA9,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3089,GRA9,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3090,GRA10,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3091,GRA10,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3092,GRA11,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3093,GRA11,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3094,GRA12,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3095,GRA12,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3096,GRA13,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3097,GRA13,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3098,GRA14,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3099,GRA14,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3100,GRA15,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3101,GRA15,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3102,GRA16,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3103,GRA16,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3104,GRA17,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3105,GRA17,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3106,GRA18,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3107,GRA18,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3108,GRA19,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3109,GRA19,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3110,GRA20,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3111,GRA20,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3112,GRA21,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3113,GRA21,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3114,GRA22,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3115,GRA22,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3116,GRA23,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3117,GRA23,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3118,GRA24,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3119,GRA24,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3120,GRA25,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3121,GRA25,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3122,GRA26,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3123,GRA26,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3124,GRA27,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3125,GRA27,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3126,GRA28,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3127,GRA28,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3128,GRA29,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3129,GRA29,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3130,GRA30,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3131,GRA30,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3132,GRA31,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3133,GRA31,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3134,GRA32,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3135,GRA32,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3136,GRA33,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3137,GRA33,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3138,GRA34,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3139,GRA34,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3140,GRA35,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3141,GRA35,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3142,GRA36,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3143,GRA36,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3144,GRA37,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3145,GRA37,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3146,GRA38,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3147,GRA38,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3148,GRA39,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3149,GRA39,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3150,GRA40,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3151,GRA40,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3152,GRA41,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3153,GRA41,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3154,GRA42,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3155,GRA42,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3156,GRA43,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3157,GRA43,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3158,GRA44,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3159,GRA44,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3160,GRA45,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3161,GRA45,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3162,GRA46,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3163,GRA46,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3164,GRA47,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3165,GRA47,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3166,GRA48,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3167,GRA48,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3168,GRA49,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3169,GRA49,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3170,GRA50,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3171,GRA50,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3172,GRA51,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3173,GRA51,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3174,GRA52,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3175,GRA52,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3176,GRA53,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3177,GRA53,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3178,GRA54,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3179,GRA54,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3180,GRA55,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3181,GRA55,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3182,GRA56,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3183,GRA56,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3184,GRA57,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3185,GRA57,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3186,GRA58,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3187,GRA58,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3188,GRA59,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3189,GRA59,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3190,GRA60,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3191,GRA60,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3192,GRA61,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3193,GRA61,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3194,GRA62,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3195,GRA62,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3196,GRA63,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3197,GRA63,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3198,GRA64,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3199,GRA64,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3200,GRA65,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3201,GRA65,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3202,GRA66,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3203,GRA66,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3204,GRA67,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3205,GRA67,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3206,GRA68,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3207,GRA68,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3208,GRA69,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3209,GRA69,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3210,GRA70,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3211,GRA70,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3212,GRA71,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3213,GRA71,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3214,GRA72,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3215,GRA72,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3216,GRA73,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3217,GRA73,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3218,GRA74,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3219,GRA74,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3220,GRA75,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3221,GRA75,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3222,GRA76,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3223,GRA76,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3224,GRA77,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3225,GRA77,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3226,GRA78,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3227,GRA78,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3228,GRA79,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3229,GRA79,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3230,GRA80,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3231,GRA80,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3232,GRA81,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3233,GRA81,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3234,GRA82,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3235,GRA82,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3236,GRA83,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3237,GRA83,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3238,GRA84,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3239,GRA84,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3240,GRA85,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3241,GRA85,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3242,GRA86,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3243,GRA86,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3244,GRA87,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3245,GRA87,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3246,GRA88,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3247,GRA88,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3248,GRA89,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3249,GRA89,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3250,GRA90,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3251,GRA90,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3252,GRA91,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3253,GRA91,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3254,GRA92,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3255,GRA92,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3256,GRA93,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3257,GRA93,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3258,GRA94,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3259,GRA94,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3260,GRA95,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3261,GRA95,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3262,GRA96,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3263,GRA96,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3264,GRA97,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3265,GRA97,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3266,GRA98,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3267,GRA98,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3268,GRA99,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3269,GRA99,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3270,GRA100,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3271,GRA100,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3272,GRA101,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3273,GRA101,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3274,GRA102,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3275,GRA102,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3276,GRA103,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3277,GRA103,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3278,GRA104,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3279,GRA104,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3280,GRA105,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3281,GRA105,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3282,GRA106,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3283,GRA106,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3284,GRA107,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3285,GRA107,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3286,GRA108,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3287,GRA108,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3288,GRA109,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3289,GRA109,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3290,GRA110,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3291,GRA110,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3292,GRA111,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3293,GRA111,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3294,GRA112,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3295,GRA112,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3296,GRA113,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3297,GRA113,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3298,GRA114,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3299,GRA114,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3300,GRA115,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3301,GRA115,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3302,GRA116,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3303,GRA116,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3304,GRA117,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3305,GRA117,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3306,GRA118,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3307,GRA118,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3308,GRA119,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3309,GRA119,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3310,GRA120,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3311,GRA120,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3312,GRA121,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3313,GRA121,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3314,GRA122,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3315,GRA122,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3316,GRA123,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3317,GRA123,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3318,GRA124,"Total Nitrogen, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3319,GRA124,"Total Phosphorus, mixed forms",ResultSampleFraction,,Unfiltered,Reviewed characteristic mapping
+3072,GRA1,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3073,GRA1,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3074,GRA2,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3075,GRA2,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3076,GRA3,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3077,GRA3,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3078,GRA4,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3079,GRA4,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3080,GRA5,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3081,GRA5,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3082,GRA6,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3083,GRA6,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3084,GRA7,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3085,GRA7,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3086,GRA8,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3087,GRA8,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3088,GRA9,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3089,GRA9,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3090,GRA10,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3091,GRA10,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3092,GRA11,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3093,GRA11,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3094,GRA12,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3095,GRA12,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3096,GRA13,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3097,GRA13,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3098,GRA14,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3099,GRA14,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3100,GRA15,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3101,GRA15,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3102,GRA16,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3103,GRA16,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3104,GRA17,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3105,GRA17,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3106,GRA18,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3107,GRA18,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3108,GRA19,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3109,GRA19,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3110,GRA20,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3111,GRA20,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3112,GRA21,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3113,GRA21,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3114,GRA22,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3115,GRA22,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3116,GRA23,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3117,GRA23,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3118,GRA24,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3119,GRA24,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3120,GRA25,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3121,GRA25,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3122,GRA26,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3123,GRA26,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3124,GRA27,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3125,GRA27,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3126,GRA28,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3127,GRA28,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3128,GRA29,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3129,GRA29,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3130,GRA30,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3131,GRA30,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3132,GRA31,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3133,GRA31,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3134,GRA32,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3135,GRA32,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3136,GRA33,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3137,GRA33,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3138,GRA34,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3139,GRA34,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3140,GRA35,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3141,GRA35,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3142,GRA36,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3143,GRA36,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3144,GRA37,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3145,GRA37,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3146,GRA38,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3147,GRA38,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3148,GRA39,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3149,GRA39,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3150,GRA40,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3151,GRA40,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3152,GRA41,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3153,GRA41,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3154,GRA42,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3155,GRA42,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3156,GRA43,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3157,GRA43,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3158,GRA44,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3159,GRA44,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3160,GRA45,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3161,GRA45,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3162,GRA46,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3163,GRA46,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3164,GRA47,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3165,GRA47,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3166,GRA48,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3167,GRA48,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3168,GRA49,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3169,GRA49,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3170,GRA50,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3171,GRA50,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3172,GRA51,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3173,GRA51,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3174,GRA52,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3176,GRA53,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3177,GRA53,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3178,GRA54,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3179,GRA54,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3180,GRA55,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3181,GRA55,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3182,GRA56,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3183,GRA56,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3184,GRA57,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3185,GRA57,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3186,GRA58,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3187,GRA58,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3188,GRA59,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3189,GRA59,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3190,GRA60,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3191,GRA60,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3192,GRA61,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3193,GRA61,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3194,GRA62,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3195,GRA62,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3196,GRA63,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3197,GRA63,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3198,GRA64,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3199,GRA64,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3200,GRA65,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3201,GRA65,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3202,GRA66,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3203,GRA66,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3204,GRA67,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3205,GRA67,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3206,GRA68,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3207,GRA68,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3208,GRA69,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3209,GRA69,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3210,GRA70,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3211,GRA70,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3212,GRA71,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3213,GRA71,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3214,GRA72,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3215,GRA72,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3216,GRA73,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3217,GRA73,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3218,GRA74,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3219,GRA74,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3220,GRA75,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3221,GRA75,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3222,GRA76,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3223,GRA76,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3224,GRA77,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3225,GRA77,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3226,GRA78,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3227,GRA78,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3228,GRA79,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3229,GRA79,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3230,GRA80,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3231,GRA80,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3232,GRA81,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3233,GRA81,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3234,GRA82,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3235,GRA82,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3236,GRA83,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3237,GRA83,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3238,GRA84,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3239,GRA84,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3240,GRA85,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3241,GRA85,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3242,GRA86,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3243,GRA86,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3244,GRA87,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3245,GRA87,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3246,GRA88,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3247,GRA88,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3248,GRA89,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3249,GRA89,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3250,GRA90,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3251,GRA90,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3252,GRA91,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3253,GRA91,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3254,GRA92,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3255,GRA92,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3256,GRA93,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3257,GRA93,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3258,GRA94,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3259,GRA94,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3260,GRA95,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3261,GRA95,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3262,GRA96,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3263,GRA96,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3264,GRA97,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3265,GRA97,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3266,GRA98,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3267,GRA98,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3268,GRA99,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3269,GRA99,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3270,GRA100,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3271,GRA100,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3272,GRA101,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3273,GRA101,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3274,GRA102,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3275,GRA102,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3276,GRA103,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3277,GRA103,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3278,GRA104,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3279,GRA104,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3280,GRA105,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3281,GRA105,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3282,GRA106,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3283,GRA106,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3284,GRA107,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3285,GRA107,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3286,GRA108,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3287,GRA108,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3288,GRA109,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3289,GRA109,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3290,GRA110,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3291,GRA110,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3292,GRA111,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3293,GRA111,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3294,GRA112,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3295,GRA112,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3296,GRA113,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3297,GRA113,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3298,GRA114,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3299,GRA114,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3300,GRA115,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3301,GRA115,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3302,GRA116,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3303,GRA116,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3304,GRA117,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3305,GRA117,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3306,GRA118,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3307,GRA118,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3308,GRA119,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3309,GRA119,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3310,GRA120,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3311,GRA120,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3312,GRA121,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3313,GRA121,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3314,GRA122,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3315,GRA122,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3316,GRA123,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3317,GRA123,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3318,GRA124,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3319,GRA124,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitUnit,,mg/L,Nutrient limit metadata
+3072,GRA1,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3073,GRA1,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3074,GRA2,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3075,GRA2,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3076,GRA3,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3077,GRA3,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3078,GRA4,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3079,GRA4,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3080,GRA5,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3081,GRA5,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3082,GRA6,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3083,GRA6,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3084,GRA7,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3085,GRA7,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3086,GRA8,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3087,GRA8,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3088,GRA9,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3089,GRA9,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3090,GRA10,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3091,GRA10,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3092,GRA11,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3093,GRA11,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3094,GRA12,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3095,GRA12,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3096,GRA13,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3097,GRA13,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3098,GRA14,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3099,GRA14,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3100,GRA15,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3101,GRA15,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3102,GRA16,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3103,GRA16,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3104,GRA17,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3105,GRA17,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3106,GRA18,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3107,GRA18,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3108,GRA19,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3109,GRA19,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3110,GRA20,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3111,GRA20,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3112,GRA21,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3113,GRA21,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3114,GRA22,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3115,GRA22,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3116,GRA23,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3117,GRA23,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3118,GRA24,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3119,GRA24,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3120,GRA25,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3121,GRA25,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3122,GRA26,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3123,GRA26,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3124,GRA27,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3125,GRA27,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3126,GRA28,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3127,GRA28,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3128,GRA29,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3129,GRA29,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3130,GRA30,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3131,GRA30,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3132,GRA31,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3133,GRA31,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3134,GRA32,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3135,GRA32,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3136,GRA33,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3137,GRA33,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3138,GRA34,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3139,GRA34,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3140,GRA35,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3141,GRA35,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3142,GRA36,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3143,GRA36,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3144,GRA37,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3145,GRA37,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3146,GRA38,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3147,GRA38,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3148,GRA39,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3149,GRA39,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3150,GRA40,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3151,GRA40,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3152,GRA41,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3153,GRA41,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3154,GRA42,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3155,GRA42,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3156,GRA43,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3157,GRA43,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3158,GRA44,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3159,GRA44,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3160,GRA45,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3161,GRA45,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3162,GRA46,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3163,GRA46,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3164,GRA47,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3165,GRA47,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3166,GRA48,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3167,GRA48,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3168,GRA49,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3169,GRA49,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3170,GRA50,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3171,GRA50,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3172,GRA51,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3173,GRA51,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3174,GRA52,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3176,GRA53,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3177,GRA53,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3178,GRA54,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3179,GRA54,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3180,GRA55,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3181,GRA55,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3182,GRA56,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3183,GRA56,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3184,GRA57,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3185,GRA57,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3186,GRA58,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3187,GRA58,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3188,GRA59,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3189,GRA59,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3190,GRA60,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3191,GRA60,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3192,GRA61,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3193,GRA61,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3194,GRA62,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3195,GRA62,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3196,GRA63,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3197,GRA63,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3198,GRA64,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3199,GRA64,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3200,GRA65,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3201,GRA65,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3202,GRA66,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3203,GRA66,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3204,GRA67,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3205,GRA67,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3206,GRA68,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3207,GRA68,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3208,GRA69,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3209,GRA69,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3210,GRA70,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3211,GRA70,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3212,GRA71,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3213,GRA71,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3214,GRA72,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3215,GRA72,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3216,GRA73,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3217,GRA73,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3218,GRA74,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3219,GRA74,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3220,GRA75,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3221,GRA75,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3222,GRA76,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3223,GRA76,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3224,GRA77,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3225,GRA77,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3226,GRA78,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3227,GRA78,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3228,GRA79,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3229,GRA79,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3230,GRA80,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3231,GRA80,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3232,GRA81,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3233,GRA81,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3234,GRA82,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3235,GRA82,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3236,GRA83,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3237,GRA83,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3238,GRA84,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3239,GRA84,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3240,GRA85,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3241,GRA85,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3242,GRA86,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3243,GRA86,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3244,GRA87,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3245,GRA87,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3246,GRA88,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3247,GRA88,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3248,GRA89,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3249,GRA89,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3250,GRA90,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3251,GRA90,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3252,GRA91,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3253,GRA91,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3254,GRA92,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3255,GRA92,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3256,GRA93,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3257,GRA93,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3258,GRA94,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3259,GRA94,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3260,GRA95,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3261,GRA95,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3262,GRA96,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3263,GRA96,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3264,GRA97,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3265,GRA97,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3266,GRA98,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3267,GRA98,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3268,GRA99,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3269,GRA99,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3270,GRA100,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3271,GRA100,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3272,GRA101,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3273,GRA101,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3274,GRA102,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3275,GRA102,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3276,GRA103,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3277,GRA103,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3278,GRA104,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3279,GRA104,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3280,GRA105,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3281,GRA105,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3282,GRA106,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3283,GRA106,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3284,GRA107,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3285,GRA107,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3286,GRA108,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3287,GRA108,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3288,GRA109,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3289,GRA109,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3290,GRA110,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3291,GRA110,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3292,GRA111,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3293,GRA111,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3294,GRA112,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3295,GRA112,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3296,GRA113,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3297,GRA113,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3298,GRA114,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3299,GRA114,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3300,GRA115,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3301,GRA115,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3302,GRA116,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3303,GRA116,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3304,GRA117,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3305,GRA117,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3306,GRA118,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3307,GRA118,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3308,GRA119,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3309,GRA119,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3310,GRA120,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3311,GRA120,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3312,GRA121,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3313,GRA121,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3314,GRA122,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3315,GRA122,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3316,GRA123,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3317,GRA123,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3318,GRA124,"Total Nitrogen, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3319,GRA124,"Total Phosphorus, mixed forms",ResultDetectionQuantitationLimitType,,Method Detection Level,Nutrient limit metadata
+3296,GRA113,"Total Nitrogen, mixed forms",ResultAnalyticalMethodName,Total Nitrogen by Colourimetry,"Digestion followed by colorimetry with a discrete analyzer and vanadium chloride reduction (Chinchilla Scientific Nitrate Method, 2011)",Reviewed laboratory method mapping
+3297,GRA113,"Total Phosphorus, mixed forms",ResultAnalyticalMethodName,Total Phosphorus by Colourimetry (0.002 mg/L),Colorimetry with a discrete analyzer following heated persulfate digestion,Reviewed laboratory method mapping
+3298,GRA114,"Total Nitrogen, mixed forms",ResultAnalyticalMethodName,Total Nitrogen by Colourimetry,"Digestion followed by colorimetry with a discrete analyzer and vanadium chloride reduction (Chinchilla Scientific Nitrate Method, 2011)",Reviewed laboratory method mapping
+3299,GRA114,"Total Phosphorus, mixed forms",ResultAnalyticalMethodName,Total Phosphorus by Colourimetry (0.002 mg/L),Colorimetry with a discrete analyzer following heated persulfate digestion,Reviewed laboratory method mapping
+3300,GRA115,"Total Nitrogen, mixed forms",ResultAnalyticalMethodName,Total Nitrogen by Colourimetry,"Digestion followed by colorimetry with a discrete analyzer and vanadium chloride reduction (Chinchilla Scientific Nitrate Method, 2011)",Reviewed laboratory method mapping
+3301,GRA115,"Total Phosphorus, mixed forms",ResultAnalyticalMethodName,Total Phosphorus by Colourimetry (0.002 mg/L),Colorimetry with a discrete analyzer following heated persulfate digestion,Reviewed laboratory method mapping
+3302,GRA116,"Total Nitrogen, mixed forms",ResultAnalyticalMethodName,Total Nitrogen by Colourimetry,"Digestion followed by colorimetry with a discrete analyzer and vanadium chloride reduction (Chinchilla Scientific Nitrate Method, 2011)",Reviewed laboratory method mapping
+3303,GRA116,"Total Phosphorus, mixed forms",ResultAnalyticalMethodName,Total Phosphorus by Colourimetry (0.002 mg/L),Colorimetry with a discrete analyzer following heated persulfate digestion,Reviewed laboratory method mapping
+3304,GRA117,"Total Nitrogen, mixed forms",ResultAnalyticalMethodName,Total Nitrogen by Colourimetry,"Digestion followed by colorimetry with a discrete analyzer and vanadium chloride reduction (Chinchilla Scientific Nitrate Method, 2011)",Reviewed laboratory method mapping
+3305,GRA117,"Total Phosphorus, mixed forms",ResultAnalyticalMethodName,Total Phosphorus by Colourimetry (0.002 mg/L),Colorimetry with a discrete analyzer following heated persulfate digestion,Reviewed laboratory method mapping
+3306,GRA118,"Total Nitrogen, mixed forms",ResultAnalyticalMethodName,Total Nitrogen by Colourimetry,"Digestion followed by colorimetry with a discrete analyzer and vanadium chloride reduction (Chinchilla Scientific Nitrate Method, 2011)",Reviewed laboratory method mapping
+3307,GRA118,"Total Phosphorus, mixed forms",ResultAnalyticalMethodName,Total Phosphorus by Colourimetry (0.002 mg/L),Colorimetry with a discrete analyzer following heated persulfate digestion,Reviewed laboratory method mapping
+3308,GRA119,"Total Nitrogen, mixed forms",ResultAnalyticalMethodName,Total Nitrogen by Colourimetry,"Digestion followed by colorimetry with a discrete analyzer and vanadium chloride reduction (Chinchilla Scientific Nitrate Method, 2011)",Reviewed laboratory method mapping
+3309,GRA119,"Total Phosphorus, mixed forms",ResultAnalyticalMethodName,Total Phosphorus by Colourimetry (0.002 mg/L),Colorimetry with a discrete analyzer following heated persulfate digestion,Reviewed laboratory method mapping
+3310,GRA120,"Total Nitrogen, mixed forms",ResultAnalyticalMethodName,Total Nitrogen by Colourimetry,"Digestion followed by colorimetry with a discrete analyzer and vanadium chloride reduction (Chinchilla Scientific Nitrate Method, 2011)",Reviewed laboratory method mapping
+3311,GRA120,"Total Phosphorus, mixed forms",ResultAnalyticalMethodName,Total Phosphorus by Colourimetry (0.002 mg/L),Colorimetry with a discrete analyzer following heated persulfate digestion,Reviewed laboratory method mapping
+3312,GRA121,"Total Nitrogen, mixed forms",ResultAnalyticalMethodName,Total Nitrogen by Colourimetry,"Digestion followed by colorimetry with a discrete analyzer and vanadium chloride reduction (Chinchilla Scientific Nitrate Method, 2011)",Reviewed laboratory method mapping
+3313,GRA121,"Total Phosphorus, mixed forms",ResultAnalyticalMethodName,Total Phosphorus by Colourimetry (0.002 mg/L),Colorimetry with a discrete analyzer following heated persulfate digestion,Reviewed laboratory method mapping
+3314,GRA122,"Total Nitrogen, mixed forms",ResultAnalyticalMethodName,Total Nitrogen by Colourimetry,"Digestion followed by colorimetry with a discrete analyzer and vanadium chloride reduction (Chinchilla Scientific Nitrate Method, 2011)",Reviewed laboratory method mapping
+3315,GRA122,"Total Phosphorus, mixed forms",ResultAnalyticalMethodName,Total Phosphorus by Colourimetry (0.002 mg/L),Colorimetry with a discrete analyzer following heated persulfate digestion,Reviewed laboratory method mapping
+3316,GRA123,"Total Nitrogen, mixed forms",ResultAnalyticalMethodName,Total Nitrogen by Colourimetry,"Digestion followed by colorimetry with a discrete analyzer and vanadium chloride reduction (Chinchilla Scientific Nitrate Method, 2011)",Reviewed laboratory method mapping
+3317,GRA123,"Total Phosphorus, mixed forms",ResultAnalyticalMethodName,Total Phosphorus by Colourimetry (0.002 mg/L),Colorimetry with a discrete analyzer following heated persulfate digestion,Reviewed laboratory method mapping
+3318,GRA124,"Total Nitrogen, mixed forms",ResultAnalyticalMethodName,Total Nitrogen by Colourimetry,"Digestion followed by colorimetry with a discrete analyzer and vanadium chloride reduction (Chinchilla Scientific Nitrate Method, 2011)",Reviewed laboratory method mapping
+3319,GRA124,"Total Phosphorus, mixed forms",ResultAnalyticalMethodName,Total Phosphorus by Colourimetry (0.002 mg/L),Colorimetry with a discrete analyzer following heated persulfate digestion,Reviewed laboratory method mapping

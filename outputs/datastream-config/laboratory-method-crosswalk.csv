@@ -1,0 +1,5 @@
+CharacteristicName,ResultAnalyticalMethodID,ResultAnalyticalMethodContext,LaboratoryName,ResultAnalyticalMethodName,ResultDetectionQuantitationLimitType
+"Total Nitrogen, mixed forms",V0270D,ENV/CANADA,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),"Modified from Std. Methods 4500-N A, B & C and QuikChem Method 10-107-04-4-A (nitrogen)",Method Detection Level
+"Total Phosphorus, mixed forms",V0271W,ENV/CANADA,Pacific and Yukon Laboratory for Environmental Testing (Environment Canada),"Mod. from Std. Methods 4500-P (PHOSPHORUS) B, F (autoAscorbicAcidReduc), & H (FlowInjectAnalysis)",Method Detection Level
+"Total Nitrogen, mixed forms",E366,PROPRIETARY,ALS Environmental,"Digestion followed by colorimetry with a discrete analyzer and vanadium chloride reduction (Chinchilla Scientific Nitrate Method, 2011)",Method Detection Level
+"Total Phosphorus, mixed forms",E372-U,PROPRIETARY,ALS Environmental,Colorimetry with a discrete analyzer following heated persulfate digestion,Method Detection Level

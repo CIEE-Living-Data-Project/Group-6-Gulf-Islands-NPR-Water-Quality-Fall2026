@@ -3,12 +3,34 @@
 
 This is a shared repository for Group 6 of the Living Data Project’s Fall 2026 Reproducible Data Management course. A team of graduate students from across Canada will clean and archive water quality data from Gulf Islands National Park Reserve. This repository contains code, documentation, and other materials associated with this data rescue project.
 
-## Dataset title and abstract
-*fill information*
+## Dataset title
+Title: Gulf Islands National Park Water Quality Dataset
+
+## Abstract
+This dataset contains water quality observations from Roe and Greenburn lakes, the two largest freshwater bodies in Gulf Islands National Park Reserve (GINPR), British Columbia, Canada. The lakes provide important freshwater habitat, including for the Northern red-legged frog (Rana aurora), a species of Special Concern under Canada's Species at Risk Act. Both lakes have historically been used for drinking water and recreation, although Roe Lake is no longer used as a drinking water source. Both lakes have previously been characterized as eutrophic. Parks Canada has monitored both lakes since 2005 to assess changes in nutrient concentrations, trophic conditions, and overall water quality.
+
+The dataset includes observations from 2015-2025, including vertical profiles of water temperature, dissolved oxygen, and specific conductivity; Secchi depth (water transparency); and laboratory measurements of total nitrogen and total phosphorus.
+
 ## Creator(s), affiliations, and contact information
-*fill information*
+Creators: 
+- Data collection, data entry, and maintenance by Parks Canada
+- GitHub repository creation, data cleaning, cross-validation, harmonizing, and metadata creation by Group 6 of Fall 2026 Living Data Project graduate course -- Grace Gardner, Haley Clifford, Jada Ripley, Jessica Smith, and Teagan MacLachlan (with Bryan Currinder as project lead).
+
 ## Temporal and spatial coverage
-*fill information*
+This dataset includes data collected from 2015-2025 from 3 stations at Roe Lake and 3 stations at Greenburn Lake on the Pender Islands in Gulf Islands National Park Reserve.
+*fix up
+Roe Station A	48.782821	-123.30393	WGS84	
+Roe Station B	48.782767	-123.30377	WGS84	
+Roe Station C	48.782579	-123.30348	WGS84
+Greenburn Station A	48.742535	-123.20710	WGS84
+Greenburn Station B	48.742383	-123.20684	WGS84
+Greenburn Station C	48.742411	-123.20645	WGS84
+
+Bounding box: 48.731512, -123.329086, 48.822576, -123.173046
+
+Middle of Greenburn Lake: 48.742358, -123.206537
+Middle of Roe Lake: 48.782644, -123.303128
+
 ## Data collection methods
 *fill information*
 ## Data processing steps 
@@ -29,7 +51,8 @@ Scripts 08_prepare-datastream-crosswalks.R and 09_format-datastream.R were provi
 
 
 ## Limitations, biases, and uncertainty
-*fill information*
+The limitations of the final dataset are mainly related to missing information. We validated all information using the provided lab reports, but unfortunately the 2015 Roe Lake lab report was missing, which prevented us from validating this data. Additionally, there were differing dates between the provided Excel data and the lab reports. In these cases, best judgement was used to determine which date was kept; thus, the accuracy of these dates is not guaranteed. The last limitation is missing data from the original data provided to us. Some of this missing data was expressly stated as being due to equipment limitations or human error. However, the rest of the missing data was without explanation. There are no ethical considerations for this data.
+
 ##Licensing and reuse conditions
 *fill information*
 
@@ -147,16 +170,16 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 
 - `data/` — Original source data.
   - `spatial-data/`
-    - `Greenburn and Roe Lake Maps.qgz` — *fill information*
-    - `Locations.csv` — *fill information*
+    - `Greenburn and Roe Lake Maps.qgz` — QGIS file with sampling locations, parking and launching locations, and official trails on North and South Pender Islands.
+    - `Locations.csv` — CSV file with monitoring location coordinates in WGS84 / UTM Zone 10N (decimal degrees)
     - `Locations.xlsx` — *fill information*
-    - `station-coordinates-screenshot.png` — *fill information*
+    - `station-coordinates-screenshot.png` — Screenshot of all 6 station coordinates in WGS 84 / UTM Zone 10N (easting and northing).
   - `water-quality/`
-    - `GINPR Water Quality Data 2015-2025_CURRENT.xlsx` — *fill information*
+    - `GINPR Water Quality Data 2015-2025_CURRENT.xlsx` — Excel file provided by Parks Canada that includes a Data Dictionary, metadata, YSI profiles, Secchi depths, grab sample data, and a field log of the sampling teams.
     - `Grab Sample Data for Validation - Sheet1.csv` — *fill information*
     - `grab_tidy_dates.csv` — *fill information*
     
-- `DataStream_Dataset_Level_Metadata.md` — *fill information*
+- `DataStream_Dataset_Level_Metadata.md` — R Markdown file with all DataStream dataset-level metadata
 
 - `GINPR_Entity_Relationship_Diagram.pdf` — *fill information*
 
@@ -249,6 +272,6 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 
 - `.gitignore` — gitignore file associated with R project
 
-- `.Rprofile` — file associated with R project
+- `.Rprofile` — File associated with R project
 
 - `Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026.Rproj` — R project file
