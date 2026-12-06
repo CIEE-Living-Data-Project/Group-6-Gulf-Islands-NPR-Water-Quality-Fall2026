@@ -17,7 +17,7 @@ Creators:
 - GitHub repository creation, data cleaning, cross-validation, harmonizing, and metadata creation by Group 6 of Fall 2026 Living Data Project graduate course -- Grace Gardner, Haley Clifford, Jada Ripley, Jessica Smith, and Teagan MacLachlan (with Bryan Currinder as project lead).
 
 ## Temporal and spatial coverage
-This dataset includes data collected from 2015-2025 from 3 stations at Roe Lake and 3 stations at Greenburn Lake on the Pender Islands in Gulf Islands National Park Reserve.
+This dataset includes data collected from 2015-2025 from 3 stations at Roe Lake and 3 stations at Greenburn Lake on the Pender Islands in Gulf Islands National Park Reserve, British Colombia, Canada.
 *fix up
 Roe Station A	48.782821	-123.30393	WGS84	
 Roe Station B	48.782767	-123.30377	WGS84	
@@ -244,12 +244,12 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 - `metadata/` — Documents describing project data and protocols.
   - `DataStream_Dataset_Level_Metadata.md` — R Markdown file with all DataStream dataset-level metadata
   - `protocol-summaries/`
-    - `Gulf Islands metadata.xlsx` — *fill information*
+    - `Gulf Islands metadata.xlsx` — Excel file with summaries of the Water Quality Monitoring Protocol documents from 2015-2017 and 2022-2024 to compared changes over time. The second sheet includes a Data Dictionary with recommended edits from the Data Dictionary created by Parks Canada.
 
 - `scripts/` — R scripts for data cleaning, validation, analysis, and other project workflows.
   - `01_renv_setup.R` — Sets up renv for R project
   - `02_grab_cross_reference.R` — Imports and compares the grab sample data in the raw dataset, and the grab sample data compiled from the lab reports, in order to identify any value discrepancies.
-  - `03_Tidy_Grab_Samples.R` — Imports the raw grab sample dataset and the lab report dataset, Identifies and corrects raw data and report conflicts.Creates a temporary shared key 'date_site'.Left joins the original dataset to the report dataset by 'date_site'. Separates Top/Bottom sample information from the site variable to make consistent with other datasets. Checks for string errors and outliers in the data. Writes a tidy_grab_samples.csv.
+  - `03_Tidy_Grab_Samples.R` — Imports the raw grab sample dataset and the lab report dataset, Identifies and corrects raw data and report conflicts.Creates a temporary shared key 'date_site'. Left joins the original dataset to the report dataset by 'date_site'. Separates Top/Bottom sample information from the site variable to make consistent with other datasets. Checks for string errors and outliers in the data. Writes a tidy_grab_samples.csv.
   - `04_Tidy_Sechii_YSI_Fieldlog.R` — This script imports the YSI, Secchi depth, and fieldwork log sheets from GINPR Water Quality Data 2015-2025_CURRENT.xlsx to clean and standardize the datasets, including dates, site names, comments, and observation identifiers. It exports three cleaned files: cleaned_YSI.csv, cleaned_secchi.csv, and cleaned_fieldwork.csv.
   - `05_Combining_3_datasets.R` — This script imports cleaned_YSI.csv, cleaned_secchi.csv, and tidy_grab_samples.csv, and combines the three datasets into one table by site, date, observation ID and comments. This script generates cleaned_all_data.csv which is used to add observation level metadata in subsequent scripts.
   - `06_observation_level_metadata.R` — Imports cleaned dataset and generates metadata following Datastream's upload format. DataStream requires that characteristic metadata is entered alongside each result. This script generates the metadata following DataStream's allowed characteristics. 
@@ -266,7 +266,7 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
   - `cleaned_fieldwork.csv` — Output from `04_Tidy_Sechii_YSI_Fieldlog.R. Cleaned version of field log
   - `cleaned_secchi.csv` — Output from `04_Tidy_Sechii_YSI_Fieldlog.R. Cleaned version of secchi data
   - `cleaned_YSI.csv` — Output from `04_Tidy_Sechii_YSI_Fieldlog.R. Cleaned version of field log
-  - `join_full_dataset.csv` — All data with observation-level metadata produced by 06_observation_level_metadata.R to add feilds required for Datastream format. 
+  - `join_full_dataset.csv` — All data with observation-level metadata produced by 06_observation_level_metadata.R to add fields required for Datastream format. 
   - `tidy_grab_samples.csv` — Contains the cleaned grab sample data produced by 03_Tidy_Grab_Samples.R. 
   - `datastream-config/`
     - `datastream-settings.csv` — *fill information*
