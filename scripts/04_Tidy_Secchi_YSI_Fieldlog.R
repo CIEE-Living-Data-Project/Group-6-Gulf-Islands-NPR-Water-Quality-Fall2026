@@ -1,7 +1,13 @@
 ########################################################
-## Cleaning Sechii, YSI and Fieldwork Data ##
+## Cleaning Secchi, YSI and Fieldwork Data ##
 ## Author: Grace Gardner ##
 ########################################################
+
+#This script imports the YSI, Secchi depth, and fieldwork log sheets from GINPR Water 
+#Quality Data 2015-2025_CURRENT.xlsx to clean and standardize the datasets, including dates, 
+#site names, comments, and observation ids. It exports three cleaned files: cleaned_YSI.csv, 
+#cleaned_secchi.csv, and cleaned_fieldwork.csv.
+
 
 library(dplyr) # for %>% FUNCTION 
 #Use this to restore the renv lockfile:
@@ -70,7 +76,7 @@ messy_secchi %>%
 
 
 # Average Secchi depth should be the average of disappeared and reappeared columns
-# We can recalculated the average and ensure this is true 
+# We can recalculate the average and ensure this is true 
 
 colnames(messy_secchi)
 
@@ -78,7 +84,7 @@ messy_secchi <- messy_secchi %>%
   dplyr::mutate(Average_Recalc = rowMeans(cbind(`Secchi Depth Disappeared (m)`, 
                           `Secchi Depth Reappeared (m)`),na.rm = FALSE ))
 messy_secchi %>%
-  assertr::verify(!is.na(Average_Recalc) == !is.na(`Average Secchi depth (m)`) ) #match recalced
+  assertr::verify(!is.na(Average_Recalc) == !is.na(`Average Secchi depth (m)`) ) #match recalc
 
 messy_secchi %>%
   assertr::verify(
@@ -94,7 +100,7 @@ summary(messy_secchi$`Average Secchi depth (m)`)
 messy_secchi %>%
   dplyr::filter(!is.na(`Secchi depth (m)`))
 #We can see here for the two 2015 dates there is no values for disappeared, reappeared
-#and average. To make things consistent, we will move these values to Sechii average
+#and average. To make things consistent, we will move these values to Secchi average
 #and remove this column. We will also leave a note in the comments sections (both 
 #currently NA for both) that only one depth was recorded. 
 
@@ -126,7 +132,7 @@ messy_secchi %>%
   dplyr::mutate(Comments = stringr::str_trim(`Comments`, side = "both")) 
 
 unique(messy_secchi$`Wind conditions`)
-# lets select wind conditions where the value is not NA to try and do a distance matrix 
+# let's select wind conditions where the value is not NA to try and do a distance matrix 
 wind_conditions <- messy_secchi %>%
   dplyr::filter(!is.na(`Wind conditions`)) %>% #no NAs 
   dplyr::pull(`Wind conditions`) # use wind conditions only 
@@ -141,7 +147,7 @@ clusters_wind <- hclust(dist.matrix_wind, method = "ward.D2")
 plot(clusters_wind) 
 
 
-#There is a large variety of values and recording for wind conditions 
+#There is a large variety of values recorded for wind conditions 
 #lets first extract wind direction before grouping wind categories 
 messy_secchi <- messy_secchi %>%
   dplyr::mutate(`Wind direction` = stringr::str_extract(
@@ -164,17 +170,17 @@ messy_secchi <- messy_secchi %>%
 
 unique(messy_secchi$Wind_conditions_standard)
 
-# where we see what is left is conditions which are recorded in kts. this stands for knots. 
-#upon looking online, There is a beaufort wind scale where 1-3 = Light air, 4-6 = light breeze,
+#Here we see what is left is conditions which are recorded in kts. This stands for knots. 
+#Upon looking online, There is a beaufort wind scale where 1-3 = Light air, 4-6 = light breeze,
 #and 7-10 gentle breeze: 
 #Canada, E. and C. C. (2011, February 11). Beaufort wind scale table [Datasets]. 
 #https://www.canada.ca/en/environment-climate-change/services/general-marine-weather-information/understanding-forecasts/beaufort-wind-scale-table.html
 
 
 #Since all these values are between 1-5 i think all these values would be considered light. 
-#has for the value of "Wind switched to W and was stronger at about noon" there 
-#is not real indication, but "stronger" winds may suggest
-#moderate so I will classify it as that 
+#As for the value of "Wind switched to W and was stronger at about noon" there 
+#is no real indication, but "stronger" winds may suggest moderate
+#so I will classify it as that 
 messy_secchi <- messy_secchi %>%
   dplyr::mutate( Wind_conditions_standard = dplyr::case_when(
     stringr::str_detect(stringr::str_to_lower(`Wind conditions`), "kts") ~ "Light",
@@ -188,7 +194,7 @@ unique(messy_secchi$Wind_conditions_standard) #now these are all uniform
 # finally we can look at comments 
 unique(messy_secchi$Comments)
 
-#lets look at the ones that include arrival times
+#let's look at the ones that include arrival times
 messy_secchi %>%
   dplyr::filter(stringr::str_detect(Comments, stringr::regex("arrived", ignore_case = TRUE))) %>%
   dplyr::select(Time, Comments)
@@ -247,10 +253,10 @@ messy_secchi <- messy_secchi %>%
 
 ## Sechi Outliers## 
 
-# We will look for outliers for any obvious issues 
-#However datastream doesn't require any formal outlier filtering as that is up to the users discretion 
+# We will look for outliers for any obvious value issues 
+#However datastream doesn't require any formal outlier filtering as that is up to the user's discretion 
 
-#we can see distribution of all depth values 
+#we can see the distribution of all depth values 
 messy_secchi %>%
   dplyr::select(ends_with("(m)")) %>%
   tidyr::pivot_longer(cols = everything(), names_to = "variable",values_to = "value"
@@ -265,8 +271,7 @@ ggplot2::ggplot(data = messy_secchi,
   ggplot2::geom_point()
 
 ### Adding Observation ID 
-# Do give the the clean table a primary Key we will make it different from the primary keys 
-#for the other data tables. So they are not similar we will make Secchi part of the obervation ID
+# Do give the clean table a primary Key. We will make Secchi part of the observation ID
 #naming. Things will be named SEC1, SEC2, SEC(#number of rows), etc 
 messy_secchi <- messy_secchi %>%
   dplyr::mutate(
@@ -274,7 +279,7 @@ messy_secchi <- messy_secchi %>%
 
 messy_secchi <- messy_secchi %>%
   dplyr::relocate(Observation_ID, .before = 1) #move to first row of table 
-#there are no blatantly obvious outliers so I wont touch the data
+#there are no blatantly obvious outliers so I won't touch the data
 
 ## Final Secchi Assertions 
 
@@ -283,7 +288,7 @@ messy_secchi <- messy_secchi %>%
 assertr::verify(messy_secchi, nrow(messy_secchi) == n_secchi_original) #same number of rows as original
 
 assertr::assert(messy_secchi, assertr::not_na,
-                Site, `Date (YYYY-MM-DD)`, Observation_ID) # All include date and site, and Obervation_ID
+                Site, `Date (YYYY-MM-DD)`, Observation_ID) # All include date and site, and Observation_ID
 
 messy_secchi %>%
   assertr::verify(
@@ -294,7 +299,7 @@ messy_secchi %>%
 
 ## Cleaning Fieldwork Log ##
 
-# We will now look at tidying the field work 
+# We will now tidy the field log
 
 messy_fieldwork <- readxl::read_excel(
   here::here('data', 'water-quality', 'GINPR Water Quality Data 2015-2025_CURRENT.xlsx'),
@@ -314,16 +319,14 @@ messy_fieldwork <- messy_fieldwork %>% dplyr::filter(!is.na(`Date (YYYY-MM-DD)`)
 messy_fieldwork %>%
   assertr::verify(!is.na(lubridate::ymd(`Date (YYYY-MM-DD)`)))
 
-#lets take a quick look at the Stations names in Secchi data:
+#lets take a quick look at the Stations names :
 unique(messy_fieldwork$Site) 
 
 # This format is challenging because it doesn't indicate for each station if they are referring to 
 #A, B or C. Originally I wanted to make a row for each station. So for example if "Station row" is just
-#recorded we will copy the row and make 3 rows for Station A, B and C with the identical data. However, 
-# this is not better as it would be an assumption that they are referring to all 3 stations 
-#when that might not necessarily be true. Instead we will maintain the structure of this data set 
-#so each date is its own row. and make a new column that indicates the body of water, 
-#that way we done need the specific station. 
+#recorded we will copy the row and make 3 rows for Station A, B and C with the identical data. 
+#Instead, we will maintain the structure of this data set so each date is its own row. 
+#and make a new column that indicates the body of water, that way we don't need the specific station. 
 
 #We know that for the first two dates in 2015, there was only one Station, station A
 #for Roe and Greenburn (this is dates 2015-06-08 and 2015-06-15) so that one we can update
@@ -354,8 +357,9 @@ messy_fieldwork %>%
 unique(messy_fieldwork$Observers)
 #One way we could make this more tidy is to separate each observer out into their own columns 
 #where we use TRUE or FALSE to indicate if they were present for sampling however 
-#that will not be useful for data stream so this will be left as is, as we can see from the 
-#Unique options bellow initals are all reported in the same formatt so they do not need 
+#that will not be useful for Datastream so this will be left as is. 
+
+#Unique initials bellow are all reported in the same format so they do not need 
 #to be cleaned any further 
 
 unique(messy_fieldwork$Notes) #for now I am not sure if there is any good way tidy the comments and i will leave 
@@ -371,7 +375,7 @@ messy_fieldwork <- messy_fieldwork %>%
 
 messy_fieldwork <- messy_fieldwork %>%
   dplyr::relocate(Fieldlog_ID, .before = 1) #move to first row of table 
-#there are no blatantly obvious outliers so I wont touch the data
+#there are no blatantly obvious outliers so I won't touch the data
 
 ## Final Fieldwork Assertions 
 
@@ -407,10 +411,10 @@ messy_YSI <- messy_YSI %>% dplyr::rename(Site = Station)
 messy_YSI %>%
   dplyr::filter(Site %in% c("Greenburn Station", "Roe Station"))  %>%
   print(n = Inf) # See all rows where no station letter 
-# We can see that this all these stations are from 2015, we at this time there was only
+# We can see that all these stations are from 2015, we at this time there was only
 #Two stations Roe Station A and Greenburn Station A. We can correct these
 
-# We can correct these by using the lookup table we created for the Sechii data
+# We can correct these by using the lookup table we created for the Secchi data
 messy_YSI <-messy_YSI %>%
   dplyr::left_join(station_lookup, by = "Site") %>%
   dplyr::mutate(Site = dplyr::coalesce(Site_corrected, Site)) %>%
@@ -422,7 +426,7 @@ unique(messy_YSI$Site)
 # We should have numerical columns for "Depth  (m) , Temperature (°C) , DO (mg/L)  
 # and SpCond (µS/cm) but we see here they are not for depth, temp and DO
 
-# Lets first look at what values are not numeric within these columns 
+# Let's first look at what values are not numeric within these columns 
 messy_YSI %>%
   dplyr::filter(is.na(suppressWarnings(as.numeric(`Depth (m)`)))) %>% 
   dplyr::select(`Depth (m)`) # select values that are not numeric
@@ -463,7 +467,7 @@ messy_YSI %>%
   assertr::assert(assertr::within_bounds(0, Inf), 
                   c(`Depth (m)`,`Temperature (°C)`,`DO (mg/L)`,`SpCond (µS/cm)`)) 
 
-# We can now should look at all unique comments associated with YSI measurements
+# We should look at all unique comments associated with YSI measurements
 unique(messy_YSI$Comments) 
 
 #Because these comments are very detailed, I not make many changes to standardize the 
@@ -484,7 +488,7 @@ messy_YSI <- messy_YSI %>%
 messy_YSI <- messy_YSI %>%
   dplyr::mutate(Comments_clean = stringr::str_remove_all(Comments_clean, "!"))
 
-# finally while "Heard chorus frogs <3 -> also heard them at Roe yesterday <3. " is cute it might be unnecessary in the cleaned scripts
+# finally while "Heard chorus frogs <3 -> also heard them at Roe yesterday <3. " is cute, it might be unnecessary in the cleaned scripts
 messy_YSI <- messy_YSI %>%
   dplyr::mutate(
     Comments_clean = stringr::str_remove(
@@ -498,7 +502,7 @@ messy_YSI <- messy_YSI %>%
 ## YSI Outliers## 
 
 # We will look for outliers for any obvious issues 
-#However datastream doesn't require any formal outlier filtering as that is up to the users discretion 
+#However Datastream doesn't require any formal outlier filtering 
 
 #we can see distribution of all depth values 
 messy_YSI %>%
@@ -512,8 +516,7 @@ messy_YSI %>%
 
 
 ### Adding Observation ID 
-# Do give the the clean table a primary Key we will make it different from the primary keys 
-#for the other data tables. So they are not similar we will make YSI part of the observation ID
+# Do give the clean table a primary Key. We will make YSI part of the observation ID
 #naming. Things will be named YSI1, YSI2, YSI(#number of rows), etc 
 messy_YSI <- messy_YSI %>%
   dplyr::mutate(
@@ -521,16 +524,16 @@ messy_YSI <- messy_YSI %>%
 
 messy_YSI <- messy_YSI %>%
   dplyr::relocate(Observation_ID, .before = 1) #move to first row of table 
-#there are no blatantly obvious outliers so I wont touch the data
+#there are no blatantly obvious outliers so I won;t touch the data
 
 ## Final YSI Assertions 
 
-#We can preform a final checks before exporting the data 
+#We can preform final checks before exporting the data 
 #check row count, required fields, and site names
 assertr::verify(messy_YSI, nrow(messy_YSI) == n_YSI_original) #same number of rows as original
 
 assertr::assert(messy_YSI, assertr::not_na,
-                Site, `Date (YYYY-MM-DD)`, Observation_ID) # All include date and site, and Obervation_ID
+                Site, `Date (YYYY-MM-DD)`, Observation_ID) # All include date and site, and Observation_ID
 
 messy_YSI %>%
   assertr::verify(Site %in% c( "Greenburn Station A", "Greenburn Station B", "Greenburn Station C",
@@ -571,7 +574,7 @@ date_comparison %>%
 #comments where some sampling took place on some days and could not be done on others.
 #without any further information we will leave these dates as is and not try to 
 #assume errors were made in recording dates but it should be noted that some dates
-#are not in every data set. This is important to thinking about how to structure the ERD.
+#are not in every dataset. This is important for thinking about how to structure the ERD.
 
 
 #Export all files 

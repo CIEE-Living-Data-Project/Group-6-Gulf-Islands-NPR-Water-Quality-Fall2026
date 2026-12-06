@@ -1,7 +1,11 @@
 ########################################################
-## Combining YSI, Grab and Sechhi into one dataset ##
+## Combining YSI, Grab and Secchi into one dataset ##
 ## Author: Grace Gardner ##
 ########################################################
+
+#This script imports cleaned_YSI.csv, cleaned_secchi.csv, and tidy_grab_samples.csv, 
+#and combines the three datasets into one table by site, date, observation ID and comments. 
+#This script generates cleaned_all_data.csv 
 
 library(dplyr) # for %>% FUNCTION 
 #Use this to restore the renv lockfile:
@@ -19,7 +23,7 @@ str(secchi)
 str(grab)
 # We can take a look at structure to make sure everything looks correct 
 
-#I am going change the column names for grab so they match up with the other data set 
+#I am going to change the column names for grab so they match up with the other datasets 
 #sample date should just be same as Date
 grab <- grab %>%
   dplyr::rename(
@@ -27,8 +31,8 @@ grab <- grab %>%
     `Date (YYYY-MM-DD)` = `Date Sampled (YYYY-MM-DD)` ) 
 
 
-#Lets save the number of rows, when we merge the two tables we should get the combination of 
-#both 
+#Let's see the number of rows. When we merge the 3 tables, the number of rows
+#in the final table should equal the sum of the number of rows in each set
 n_YSI <- nrow(YSI)
 n_secchi <- nrow(secchi) 
 n_grab <- nrow(grab)
@@ -38,8 +42,8 @@ all_data <- dplyr::bind_rows(YSI, secchi, grab)
 all_data %>%
   assertr::verify(nrow(.) == n_YSI + n_secchi + n_grab)
 
-head(all_data) # We can see that Site, Obervation ID, Date (YYYY-MM-DD) , 
-#Comments and original_comments merged as these columns are the same for both tables
+head(all_data) # We can see that Site, Observation ID, Date (YYYY-MM-DD) , 
+#Comments and original_comments merged as these columns are the same for the datasets
 
 write.csv(all_data, here::here("outputs", "cleaned_all_data.csv"), row.names = FALSE) 
 

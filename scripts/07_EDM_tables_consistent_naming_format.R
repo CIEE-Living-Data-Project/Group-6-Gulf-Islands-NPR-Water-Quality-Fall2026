@@ -4,6 +4,19 @@
 ## Author: Grace Gardner ##
 ########################################################
 
+#Because the end result for DataStream is a single table, an entity relationship diagram 
+#was created of the data after cleaning but before combining into a single dataset. 
+#In previous scripts column naming conventions were not standardized. The final DataStream 
+#format has its own naming style; however, for the ERD we thought it would be better 
+#to recreate final cleaned versions of the tables with consistent column names that 
+#makes the individual datasets (and tables) easier for reuse in R. Standardized naming 
+#conventions could not be added to the original cleaned .csv files already generated, 
+#as it would require altering subsequent R scripts. This script creates tables that comprise 
+#the ERD : final_YSI.csv, final_secchi.csv, final_grab.csv, final_fieldlog.csv, 
+#final_fieldlog_site.csv, final_locations.csv, and final_lakes.csv
+
+
+
 library(dplyr) # for %>% FUNCTION 
 #Use this to restore the renv lockfile:
 #renv::restore() 
@@ -26,7 +39,7 @@ str(locations)
 
 ## Create Consistent Naming Convention ##
 
-#Rename columns so they are R, and keep them consistent across tables 
+#Rename columns and keep them consistent across tables 
 names(YSI) <- c("Observation_ID", "Site", "Date_ymd", "Depth_m", "Temperature_C", 
                 "DO_mg_L", "SpCond_uS_cm", "Original_comments", "Comments")
 names(secchi) <- c("Observation_ID","Date_ymd", "Site", "Time", "Secchi_depth_disappeared_m", 
@@ -40,7 +53,7 @@ names(fieldlog) <- c("Fieldlog_ID", "Date_ymd", "Lake_ID", "Site_original", "Obs
 names(locations) <- c("Monitoring_location_ID", "Monitoring_location_site_name", "Latitude", "Longitude", 
                            "Horizontal_coordinate_reference_system", "Water_body_type")
 
-#Let's take a quick look to the first few rows to make sure we renamed things in the 
+#Let's take a quick look at the first few rows to make sure we renamed things in the 
 #correct order
 head(YSI) 
 head(secchi)
@@ -51,7 +64,7 @@ head(locations)
 ## Change Monitoring Location ID for Site ##
 
 #We want to have a foreign key that can link our 3 data tables, to locations. 
-# We can use Monitoring Location ID. This will need to be added to each YSI, Sechi, 
+# We can use Monitoring Location ID instead of site name. This will need to be added to each YSI, Secchi, 
 #and Grab table
 YSI <- YSI %>%
   dplyr::mutate(Monitoring_location_ID = locations$Monitoring_location_ID[
@@ -84,7 +97,7 @@ grab <-grab %>%
 grab %>%
   assertr::verify(!is.na(Monitoring_location_ID))
 
-#now that we have Monitoring Location ID we can dont need Site anymore, Site will be indicated 
+#now that we have Monitoring Location ID, we don't need Site anymore, Site will be indicated 
 # in the locations table as Monitoring_location_site_name
 YSI <- YSI %>%
   dplyr::select(-Site)
@@ -117,7 +130,7 @@ grab %>%
 #We will make a table that indicates the lake name so Roe or Greenburn and the ID. 
 #for our entity relationship diagram this will be used to link the field log which 
 #for the most part indicates either Roe or Greenburn in its observations rather then the 
-#exact station
+#exact station (ex: A,B,and C)
 unique(fieldlog$Lake_ID)
 
 lakes <- as.data.frame(tibble::tribble(
@@ -146,14 +159,14 @@ locations %>%
 ## Fieldwork_Site Junction Table ## 
 
 #as mentioned earlier fieldwork is complicated because it initially only listed
-#Roe Station or Greenburn Station as Sites rather then A, B , or C 
-#Lets look at the unique station names in fieldwork$site_original
+#Roe Station or Greenburn Station as Sites rather than A, B , or C 
+#Let's look at the unique station names in fieldwork$site_original
 
 unique(fieldlog$Site_original)
 
-#what we want to do is make a new table that links fieldlog observations to site
-#while keeping each row of the original fieldlog a unique Fieldlog_ID even though 
-#it might be refering to multiple Stations. This new table will be called fieldlog_site
+#what we want to do is make a new table that links field log observations to site
+#while keeping each row of the original field log a unique Field log_ID even though 
+#it might be referring to multiple Stations. This new table will be called field log_site
 #and include Fieldlog_ID and Monitoring_location_ID
 
 fieldlog_site <- fieldlog %>%
