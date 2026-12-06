@@ -53,7 +53,7 @@ Scripts 08_prepare-datastream-crosswalks.R and 09_format-datastream.R were provi
 ## Limitations, biases, and uncertainty
 The limitations of the final dataset are mainly related to missing information. We validated all information using the provided lab reports, but unfortunately the 2015 Roe Lake lab report was missing, which prevented us from validating this data. Additionally, there were differing dates between the provided Excel data and the lab reports. In these cases, best judgement was used to determine which date was kept; thus, the accuracy of these dates is not guaranteed. The last limitation is missing data from the original data provided to us. Some of this missing data was expressly stated as being due to equipment limitations or human error. However, the rest of the missing data was without explanation. There are no ethical considerations for this data.
 
-##Licensing and reuse conditions
+## Licensing and reuse conditions
 *fill information*
 
 
@@ -112,7 +112,7 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 ├── metadata/
 │   ├── protocol-summaries/
 │   │   └── Gulf Islands metadata.xlsx
-│   ├── DataStream_Dataset_Level_Metadata.md
+│   └── DataStream_Dataset_Level_Metadata.md
 │
 ├── outputs/
 │   ├── cleaned_all_data.csv
@@ -123,23 +123,51 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 │   ├── tidy_grab_samples.csv
 │   │
 │   ├── datastream-config/
+│   │   ├── datastream-settings.csv
 │   │   ├── datastream-allowed-values.csv
 │   │   ├── datastream-characteristic-requirements.csv
 │   │   ├── datastream-schema-latest.json
+│   │   ├── laboratory-method-crosswalk.csv
 │   │   ├── variable-crosswalk.csv
 │   │   └── wide-variable-map.csv
 │   │
 │   ├── datastream-output/
+│   │   ├── observation-review.csv
+│   │   ├── datastream-upload-DRAFT.csv
+│   │   ├── draft-with-source-keys.csv
+│   │   ├── field-completeness.csv
+│   │   ├── formatting-change-log.csv
 │   │   └── variable-mapping-summary.csv
 │   │
-│   └── final_standarized_datasets_for_ERD/
-│       ├── final_fieldlog.csv
-│       ├── final_fieldlog_site.csv
-│       ├── final_grab.csv
-│       ├── final_lakes.csv
-│       ├── final_locations.csv
-│       ├── final_secchi.csv
-│       └── final_YSI.csv
+│   ├── final_standarized_datasets_for_ERD/
+│   │   ├── final_fieldlog.csv
+│   │   ├── final_fieldlog_site.csv
+│   │   ├── final_grab.csv
+│   │   ├── final_lakes.csv
+│   │   ├── final_locations.csv
+│   │   ├── final_secchi.csv
+│   │   └── final_YSI.csv
+│   │
+│   └── tests/
+│       ├── gulf-islands-synthetic.csv
+│       │
+│       ├── datastream-config/
+│       │   ├── datastream-settings.csv
+│       │   ├── datastream-allowed-values.csv
+│       │   ├── datastream-characteristic-requirements.csv
+│       │   ├── datastream-schema-latest.json
+│       │   ├── observation-overrides.csv
+│       │   ├── site-crosswalks.csv
+│       │   ├── source-column-map.csv
+│       │   ├── variable-crosswalk.csv
+│       │   └── wide-variable-map.csv
+│       │
+│       └── datastream-output/
+│           ├── datastream-upload-DRAFT.csv
+│           ├── draft-with-source-keys.csv
+│           ├── field-completeness.csv
+│           ├── observation-review.csv
+│           └── variable-mapping-summary.csv
 │
 ├── scripts/
 │   ├── 01_renv_setup.R
@@ -168,22 +196,18 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 
 ## Directory and File Descriptions
 
-- `data/` — Original source data.
+- `data/` — Original source data provided by Parks Canada
   - `spatial-data/`
     - `Greenburn and Roe Lake Maps.qgz` — QGIS file with sampling locations, parking and launching locations, and official trails on North and South Pender Islands.
     - `Locations.csv` — CSV file with monitoring location coordinates in WGS84 / UTM Zone 10N (decimal degrees)
-    - `Locations.xlsx` — *fill information*
     - `station-coordinates-screenshot.png` — Screenshot of all 6 station coordinates in WGS 84 / UTM Zone 10N (easting and northing).
   - `water-quality/`
     - `GINPR Water Quality Data 2015-2025_CURRENT.xlsx` — Excel file provided by Parks Canada that includes a Data Dictionary, metadata, YSI profiles, Secchi depths, grab sample data, and a field log of the sampling teams.
-    - `Grab Sample Data for Validation - Sheet1.csv` — *fill information*
-    - `grab_tidy_dates.csv` — *fill information*
-    
-- `DataStream_Dataset_Level_Metadata.md` — R Markdown file with all DataStream dataset-level metadata
+    - `Grab Sample Data for Validation - Sheet1.csv` — File exported from Google sheets where Grab sample data was compiled from lab reports in order to add laboratory metadata fields and cross validate dates and values from 'GINPR Water Quality Data 2015-2025_CURRENT.xlsx'
 
-- `GINPR_Entity_Relationship_Diagram.pdf` — *fill information*
+- `GINPR_Entity_Relationship_Diagram.pdf` — Entity relationship diagram of data after cleaning but before being compiled for Datastream
 
-- `docs/` — Supporting documentation  including laboratory reports and monitoring protocols
+- `docs/` — Supporting documentation including laboratory reports and monitoring protocols provided by Parks Canada
   - `lab-reports/`
     - `2025_ALS_Lab Analysis Deliverable (VA25D2281_0_XLR).xlsx` — Lab report for Greenburn Station grab samples December 2025
     - `Final Greenburn Lake V24B002_1 Detailed 2024 03 13 1138.pdf` — Lab report for Greenburn Station grab samples January – February 2024
@@ -208,23 +232,22 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
     - `V22L046_1 Summary 2023 01 04 1338 GREENBURN.pdf` — Lab report for Greenburn Station grab samples December 2022
   - `monitoring-protocols/`
     - `archived-protocols/`
-      - `GINPR Water Quality Monitoring 2015 Protocol Development V4.docx` — *fill information*
-      - `GINPR Water Quality Monitoring 2016.docx` — *fill information*
-      - `GINPR Water Quality Monitoring 2017 (NP).docx` — *fill information*
-      - `GINPR Water Quality Monitoring Protocol 2022.docx` — *fill information*
-      - `GINPR Water Quality Monitoring Protocol 2023_IR_Archive.docx` — *fill information*
-      - `GINPR Water Quality Monitoring Protocol 2024_ZH Edits.docx` — *fill information*
+      - `GINPR Water Quality Monitoring 2015 Protocol Development V4.docx` — Monitoring protocols and methods for 2015, including survey and analysis methods
+      - `GINPR Water Quality Monitoring 2016.docx` — Monitoring protocols and methods for 2016, including survey and analysis methods
+      - `GINPR Water Quality Monitoring 2017 (NP).docx` — Monitoring protocols and methods for 2017, including survey and analysis methods
+      - `GINPR Water Quality Monitoring Protocol 2022.docx` — Monitoring protocols and methods for 2022, including survey and analysis methods
+      - `GINPR Water Quality Monitoring Protocol 2023_IR_Archive.docx` — Monitoring protocols and methods for 2023, including survey and analysis methods
+      - `GINPR Water Quality Monitoring Protocol 2024_ZH Edits.docx` — Monitoring protocols and methods for 2024, including survey and analysis methods
     - `current-protocol/`
-      - `GINPR Water Quality Monitoring Protocol 2025_v1_ZH.docx` — *fill information*
+      - `GINPR Water Quality Monitoring Protocol 2025_v1_ZH.docx` — Monitoring protocols and methods for 2025, including survey and analysis methods
 
 - `metadata/` — Documents describing project data and protocols.
-  - `gulf-islands-project-metadata.Rmd` — *fill information*
+  - `DataStream_Dataset_Level_Metadata.md` — R Markdown file with all DataStream dataset-level metadata
   - `protocol-summaries/`
     - `Gulf Islands metadata.xlsx` — *fill information*
-  - `DataStream_Dataset_Level_Metadata.md` — *fill information*
 
 - `scripts/` — R scripts for data cleaning, validation, analysis, and other project workflows.
-  - `01_renv_setup.R` — *fill information*
+  - `01_renv_setup.R` — Sets up renv for R project
   - `02_grab_cross_reference.R` — Imports and compares the grab sample data in the raw dataset, and the grab sample data compiled from the lab reports, in order to identify any value discrepancies.
   - `03_Tidy_Grab_Samples.R` — Imports the raw grab sample dataset and the lab report dataset, Identifies and corrects raw data and report conflicts.Creates a temporary shared key 'date_site'.Left joins the original dataset to the report dataset by 'date_site'. Separates Top/Bottom sample information from the site variable to make consistent with other datasets. Checks for string errors and outliers in the data. Writes a tidy_grab_samples.csv.
   - `04_Tidy_Sechii_YSI_Fieldlog.R` — This script imports the YSI, Secchi depth, and fieldwork log sheets from GINPR Water Quality Data 2015-2025_CURRENT.xlsx to clean and standardize the datasets, including dates, site names, comments, and observation identifiers. It exports three cleaned files: cleaned_YSI.csv, cleaned_secchi.csv, and cleaned_fieldwork.csv.
@@ -233,33 +256,60 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
   First, the script imports the full cleaned dataset. Then a function is generated which takes in i_dataset, being the dataset you want to generate the metadata for, and i_name, which is used to generate a name in your Global Environment to store your data. This function is then run on the full cleaned dataset, generating Dataset Name, MonitoringLocationID, and MonitoringLocationName. Next, the dataset is pivoted into long format, the format DataStream expects. A validation check using the assertr package and verify function are used to ensure that the pivot worked correctly. 
   Then CharacteristicName is generated. Because of how the pivot works, it will create several NA values, the data is separated back into separate datasets being YSI, Grab samples, and Secchi, the NA values are filtered out, and these datasets are rejoined. Another check ensures that this join worked properly. ResultUnit and ResultValueType are generated based on CharacteristicName using a lookup table, which is then joined with the full dataset. ResultDetectionCondition is then generated for values that were unable to be measured or values that were not reported. If ResultDetectionCondition is generated, ResultUnit is removed. 
   Phosphorus and Nitrogen Results are compared to their respective detection limits set by the laboratory that analyzed the samples. If any are below detection, ResultDetectionQuantitationLimitMeasure, ResultDetectionQuantitationLimitUnit, and ResultDetectionQuantitationLimitType are all generated. 
-  - `07_EDM_tables_consistent_naming_format.R` — This script imports cleaned_YSI.csv, cleaned_secchi.csv, tidy_grab_samples.csv, cleaned_fieldwork.csv, and Locations.csv to standardize column names and link sampling observations to monitoring locations for the final entity relationship diagram. It creates and exports the tables that comprise the ERD as CSV files: final_YSI.csv, final_secchi.csv, final_grab.csv, final_fieldlog.csv, final_fieldlog_site.csv, final_locations.csv, and final_lakes.csv.
-  - `08_prepare-datastream-crosswalks.R` — *fill information*
-  - `09_format-datastream.R` — *fill information*
+  - `07_EDM_tables_consistent_naming_format.R` — This script imports cleaned_YSI.csv, cleaned_secchi.csv, tidy_grab_samples.csv, cleaned_fieldwork.csv, and Locations.csv to standardize column names and link sampling observations to monitoring locations for the final entity relationship diagram. It creates and exports the tables that comprise the ERD as CSV files: final_YSI.csv, final_secchi.csv, final_grab.csv, final_fieldlog.csv, final_fieldlog_site.csv, final_locations.csv, and final_lakes.csv. These should be considered the FINAL cleaned individual datasets rather then those output by 04_Tidy_Sechii_YSI_Fieldlog.R or 03_Tidy_Grab_Samples.R.
+  - `08_prepare-datastream-crosswalks.R` — This script uses the output join_full_dataset.csv and matches existing columns to the allowed and required DataStream columns and ensures data is in the correct format, as well as including any fields still missing
+  - `09_format-datastream.R` — This final script outputs data in the final DataStream format.
+
 
 - `outputs/` — Files generated by project scripts.
-  - `cleaned_all_data.csv` — *fill information*
-  - `cleaned_fieldwork.csv` — *fill information*
-  - `cleaned_secchi.csv` — *fill information*
-  - `cleaned_YSI.csv` — *fill information*
-  - `join_full_dataset.csv` — *fill information*
+  - `cleaned_all_data.csv` — Tidied data including secchi, YSI, and grab data merged into one table, output by 05_Combining_3_datasets.R 
+  - `cleaned_fieldwork.csv` — Output from `04_Tidy_Sechii_YSI_Fieldlog.R. Cleaned version of field log
+  - `cleaned_secchi.csv` — Output from `04_Tidy_Sechii_YSI_Fieldlog.R. Cleaned version of secchi data
+  - `cleaned_YSI.csv` — Output from `04_Tidy_Sechii_YSI_Fieldlog.R. Cleaned version of field log
+  - `join_full_dataset.csv` — All data with observation-level metadata produced by 06_observation_level_metadata.R to add feilds required for Datastream format. 
   - `tidy_grab_samples.csv` — Contains the cleaned grab sample data produced by 03_Tidy_Grab_Samples.R. 
   - `datastream-config/`
+    - `datastream-settings.csv` — *fill information*
     - `datastream-allowed-values.csv` — *fill information*
     - `datastream-characteristic-requirements.csv` — *fill information*
     - `datastream-schema-latest.json` — *fill information*
+    - `laboratory-method-crosswalk.csv` — *fill information*
     - `variable-crosswalk.csv` — *fill information*
     - `wide-variable-map.csv` — *fill information*
   - `datastream-output/`
+    - `observation-review.csv` — *fill information*
+    - `datastream-upload-DRAFT.csv` — *fill information*
+    - `draft-with-source-keys.csv` — *fill information*
+    - `field-completeness.csv` — *fill information*
+    - `formatting-change-log.csv` — *fill information* 
+    - `observation-review.csv` — *fill information*
     - `variable-mapping-summary.csv` — *fill information*
-  - `final_standarized_datasets_for_ERD/`
-    - `final_fieldlog.csv` — *fill information*
-    - `final_fieldlog_site.csv` — *fill information*
-    - `final_grab.csv` — *fill information*
-    - `final_lakes.csv` — *fill information*
-    - `final_locations.csv` — *fill information*
-    - `final_secchi.csv` — *fill information*
-    - `final_YSI.csv` — *fill information*
+  - `final_standarized_datasets_for_ERD/` Output csv files that make up the Entity relationship diagram with standardized naming conventions across datasets. These should be considered the FINAL cleaned individual datasets
+    - `final_fieldlog.csv` — Final cleaned field log output from 07_EDM_tables_consistent_naming_format.R for the entity relationship diagram
+    - `final_fieldlog_site.csv` — Final cleaned field log site table output from 07_EDM_tables_consistent_naming_format.R for the entity relationship diagram
+    - `final_grab.csv` — Final cleaned grab data output from 07_EDM_tables_consistent_naming_format.R for the entity relationship diagram
+    - `final_lakes.csv` — Final cleaned lakes table output from 07_EDM_tables_consistent_naming_format.R for the entity relationship diagram
+    - `final_locations.csv` — Final locations table output from 07_EDM_tables_consistent_naming_format.R for the entity relationship diagram
+    - `final_secchi.csv` — Final cleaned secchi data output from 07_EDM_tables_consistent_naming_format.R for the entity relationship diagram
+    - `final_YSI.csv` — Final cleaned YSI data output from 07_EDM_tables_consistent_naming_format.R for the entity relationship diagram
+   - `tests/`
+    - `gulf-islands-synthetic.csv` — *fill information*
+    -  `datastream-config/`
+      - `datastream-settings.csv` — *fill information*
+      - `datastream-allowed-values.csv` — *fill information*
+      - `datastream-characteristic-requirements.csv` — *fill information*
+      - `datastream-schema-latest.json` — *fill information*
+      - `observation-overrides.csv` — *fill information*
+      - `site-crosswalks.csv` — *fill information*
+      - `source-column-map.csv` — *fill information*
+      - `variable-crosswalk.csv` — *fill information*
+      - `wide-variable-map.csv` — *fill information*
+    - `datastream-output/`
+      - `datastream-upload-DRAFT.csv` — *fill information*
+      - `draft-with-source-keys.csv` — *fill information*
+      - `field-completeness.csv` — *fill information*
+      - `observation-review.csv` — *fill information*
+      - `variable-mapping-summary.csv` — *fill information* 
 
 - `renv/` — Files used to manage and reproduce the R package environment
   - `activate.R` — File for renv 
