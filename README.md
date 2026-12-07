@@ -4,7 +4,7 @@
 This is a shared repository for Group 6 of the Living Data Project’s Fall 2026 Reproducible Data Management course. A team of graduate students from across Canada will clean and archive water quality data from Gulf Islands National Park Reserve. This repository contains code, documentation, and other materials associated with this data rescue project.
 
 ## Dataset title
-Title: Gulf Islands National Park Water Quality Dataset
+Gulf Islands National Park Water Quality Dataset
 
 ## Abstract
 This dataset contains water quality observations from Roe and Greenburn lakes, the two largest freshwater bodies in Gulf Islands National Park Reserve (GINPR), British Columbia, Canada. The lakes provide important freshwater habitat, including for the Northern red-legged frog (Rana aurora), a species of Special Concern under Canada's Species at Risk Act. Both lakes have historically been used for drinking water and recreation, although Roe Lake is no longer used as a drinking water source. Both lakes have previously been characterized as eutrophic. Parks Canada has monitored both lakes since 2005 to assess changes in nutrient concentrations, trophic conditions, and overall water quality.
@@ -37,8 +37,6 @@ Physical and chemical water quality parameters were measured at each station in 
 ## Data processing steps 
 
 Water-quality data was provided by Parks Canada and obtained from the GINPR Water Quality Data 2015–2025_CURRENT.xlsx. This workbook contained several sheets including a data dictionary, Secchi depth data, nitrogen and phosphorus grab sample data, YSI data, and a fieldwork log.
-
-*Teagan info here*
 
 In R (See 04_Tidy_Sechii_YSI_Fieldlog.R), the Secchi depth data, YSI data, and fieldwork log were cleaned. This included ensuring station names were consistent, dates were standardized, and times were formatted properly using the lubridate package. As well, using consistent notation of NA where data was missing, and ensuring numerical values were entered correctly. Outliers were visualised using ggplot to visualise any obvious data entry issues, but no outliers were removed. Duplicate data columns were removed so there were only disappeared, reappeared, and average depth. Wind conditions reported for Secchi data were standardised to 3 classes: No wind, light, or moderate based on comments or based on the Beaufort wind scale when reported in kts. Comments in datasets were cleaned for unnecessary and redundant information, but original comments were retained. Unique identifiers were assigned to datasets and field log rows to serve as table primary keys. The field log was cleaned by adding Lake_ID. Lake_ID was added, as the site recorded in the field log did not always specify station A, B, or C, meaning it made more sense to use the waterbody as that was always specified (example: Greenburn or Roe). The assertr package was used to validate cleaned datasets and field logs by ensuring fields only had expected values and the same number of rows. The cleaned datasets were exported as CSV files for subsequent use. 
 
