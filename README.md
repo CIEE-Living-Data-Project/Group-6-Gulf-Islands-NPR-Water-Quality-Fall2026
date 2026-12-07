@@ -9,7 +9,7 @@ Title: Gulf Islands National Park Water Quality Dataset
 ## Abstract
 This dataset contains water quality observations from Roe and Greenburn lakes, the two largest freshwater bodies in Gulf Islands National Park Reserve (GINPR), British Columbia, Canada. The lakes provide important freshwater habitat, including for the Northern red-legged frog (Rana aurora), a species of Special Concern under Canada's Species at Risk Act. Both lakes have historically been used for drinking water and recreation, although Roe Lake is no longer used as a drinking water source. Both lakes have previously been characterized as eutrophic. Parks Canada has monitored both lakes since 2005 to assess changes in nutrient concentrations, trophic conditions, and overall water quality.
 
-The dataset includes observations from 2015-2025, including vertical profiles of water temperature, dissolved oxygen, and specific conductivity; Secchi depth (water transparency); and laboratory measurements of total nitrogen and total phosphorus.
+The dataset includes observations from 2015-2025 (though no sampling occurred in 2020 or 2023), including vertical profiles of water temperature, dissolved oxygen, and specific conductivity; Secchi depth (water transparency); and laboratory measurements of total nitrogen and total phosphorus.
 
 ## Creator(s), affiliations, and contact information
 Creators: 
@@ -17,7 +17,7 @@ Creators:
 - GitHub repository creation, data cleaning, cross-validation, harmonizing, and metadata creation by Group 6 of Fall 2026 Living Data Project graduate course -- Grace Gardner, Haley Clifford, Jada Ripley, Jessica Smith, and Teagan MacLachlan (with Bryan Currinder as project lead).
 
 ## Temporal and spatial coverage
-This dataset includes data collected from 2015-2025 from 3 stations at Roe Lake and 3 stations at Greenburn Lake on the Pender Islands in Gulf Islands National Park Reserve, British Colombia, Canada.
+This dataset includes data collected from 2015-2025 from 3 stations at Roe Lake and 3 stations at Greenburn Lake on the Pender Islands in Gulf Islands National Park Reserve, British Colombia, Canada. Data collection occured on a yearly basis between November to December while the lakes were stratified. 
 *fix up
 Roe Station A	48.782821	-123.30393	WGS84	
 Roe Station B	48.782767	-123.30377	WGS84	
@@ -173,7 +173,7 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 │   ├── 01_renv_setup.R
 │   ├── 02_grab_cross_reference.R
 │   ├── 03_Tidy_Grab_Samples.R
-│   ├── 04_Tidy_Sechii_YSI_Fieldlog.R
+│   ├── 04_Tidy_Secchi_YSI_Fieldlog.R
 │   ├── 05_Combining_3_datasets.R
 │   ├── 06_observation_level_metadata.R
 │   ├── 07_EDM_tables_consistent_naming_format.R
@@ -244,17 +244,17 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 - `metadata/` — Documents describing project data and protocols.
   - `DataStream_Dataset_Level_Metadata.md` — R Markdown file with all DataStream dataset-level metadata
   - `protocol-summaries/`
-    - `Gulf Islands metadata.xlsx` — Excel file with summaries of the Water Quality Monitoring Protocol documents from 2015-2017 and 2022-2024 to compared changes over time. The second sheet includes a Data Dictionary with recommended edits from the Data Dictionary created by Parks Canada.
+    - `Gulf Islands metadata.xlsx` — Excel file with summaries of the Water Quality Monitoring Protocol documents from 2015-2017 and 2022-2024 to compared changes over time. The second sheet includes a Data Dictionary with recommended edits to the Data Dictionary created by Parks Canada.
 
 - `scripts/` — R scripts for data cleaning, validation, analysis, and other project workflows.
   - `01_renv_setup.R` — Sets up renv for R project
   - `02_grab_cross_reference.R` — Imports and compares the grab sample data in the raw dataset, and the grab sample data compiled from the lab reports, in order to identify any value discrepancies.
-  - `03_Tidy_Grab_Samples.R` — Imports the raw grab sample dataset and the lab report dataset, Identifies and corrects raw data and report conflicts.Creates a temporary shared key 'date_site'. Left joins the original dataset to the report dataset by 'date_site'. Separates Top/Bottom sample information from the site variable to make consistent with other datasets. Checks for string errors and outliers in the data. Writes a tidy_grab_samples.csv.
-  - `04_Tidy_Sechii_YSI_Fieldlog.R` — This script imports the YSI, Secchi depth, and fieldwork log sheets from GINPR Water Quality Data 2015-2025_CURRENT.xlsx to clean and standardize the datasets, including dates, site names, comments, and observation identifiers. It exports three cleaned files: cleaned_YSI.csv, cleaned_secchi.csv, and cleaned_fieldwork.csv.
+  - `03_Tidy_Grab_Samples.R` — Imports the raw grab sample dataset and the lab report dataset, Identifies and corrects raw data and report conflicts. Creates a temporary shared key 'date_site'.Left joins the original dataset to the report dataset by 'date_site'. Separates Top/Bottom sample information from the site variable to make consistent with other datasets. Checks for string errors and outliers in the data. Writes a tidy_grab_samples.csv.
+  - `04_Tidy_Secchi_YSI_Fieldlog.R` — This script imports the YSI, Secchi depth, and fieldwork log sheets from GINPR Water Quality Data 2015-2025_CURRENT.xlsx to clean and standardize the datasets, including dates, site names, comments, and observation identifiers. It exports three cleaned files: cleaned_YSI.csv, cleaned_secchi.csv, and cleaned_fieldwork.csv.
   - `05_Combining_3_datasets.R` — This script imports cleaned_YSI.csv, cleaned_secchi.csv, and tidy_grab_samples.csv, and combines the three datasets into one table by site, date, observation ID and comments. This script generates cleaned_all_data.csv which is used to add observation level metadata in subsequent scripts.
   - `06_observation_level_metadata.R` — Imports cleaned dataset and generates metadata following Datastream's upload format. DataStream requires that characteristic metadata is entered alongside each result. This script generates the metadata following DataStream's allowed characteristics. 
-  First, the script imports the full cleaned dataset. Then a function is generated which takes in i_dataset, being the dataset you want to generate the metadata for, and i_name, which is used to generate a name in your Global Environment to store your data. This function is then run on the full cleaned dataset, generating Dataset Name, MonitoringLocationID, and MonitoringLocationName. Next, the dataset is pivoted into long format, the format DataStream expects. A validation check using the assertr package and verify function are used to ensure that the pivot worked correctly. 
-  Then CharacteristicName is generated. Because of how the pivot works, it will create several NA values, the data is separated back into separate datasets being YSI, Grab samples, and Secchi, the NA values are filtered out, and these datasets are rejoined. Another check ensures that this join worked properly. ResultUnit and ResultValueType are generated based on CharacteristicName using a lookup table, which is then joined with the full dataset. ResultDetectionCondition is then generated for values that were unable to be measured or values that were not reported. If ResultDetectionCondition is generated, ResultUnit is removed. 
+  First, the script imports the full cleaned dataset. Then a function is generated which takes in i_dataset, being the dataset you want to generate the metadata for, and i_name, which is used to generate a name in your Global Environment to store your data. This function is then run on the full cleaned dataset, generating DatasetName, MonitoringLocationID, and MonitoringLocationName. Next, the dataset is pivoted into long format, the format DataStream expects. A validation check using the assertr package and verify function are used to ensure that the pivot worked correctly. 
+  Then CharacteristicName is generated. Because of how the pivot works, it will create several NA values. Therefore, the data is separated back into separate datasets, being YSI, Grab samples, and Secchi, the NA values are filtered out. Then, these datasets are rejoined. Another check ensures that this join worked properly. ResultUnit and ResultValueType are generated based on CharacteristicName using a lookup table, which is then joined with the full dataset. ResultDetectionCondition is then generated for values that were unable to be measured or values that were not reported. If ResultDetectionCondition is generated, ResultUnit is removed. 
   Phosphorus and Nitrogen Results are compared to their respective detection limits set by the laboratory that analyzed the samples. If any are below detection, ResultDetectionQuantitationLimitMeasure, ResultDetectionQuantitationLimitUnit, and ResultDetectionQuantitationLimitType are all generated. 
   - `07_EDM_tables_consistent_naming_format.R` — This script imports cleaned_YSI.csv, cleaned_secchi.csv, tidy_grab_samples.csv, cleaned_fieldwork.csv, and Locations.csv to standardize column names and link sampling observations to monitoring locations for the final entity relationship diagram. It creates and exports the tables that comprise the ERD as CSV files: final_YSI.csv, final_secchi.csv, final_grab.csv, final_fieldlog.csv, final_fieldlog_site.csv, final_locations.csv, and final_lakes.csv. These should be considered the FINAL cleaned individual datasets rather then those output by 04_Tidy_Sechii_YSI_Fieldlog.R or 03_Tidy_Grab_Samples.R.
   - `08_prepare-datastream-crosswalks.R` — This script uses the output join_full_dataset.csv and matches existing columns to the allowed and required DataStream columns and ensures data is in the correct format, as well as including any fields still missing
@@ -294,7 +294,7 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
     - `final_YSI.csv` — Final cleaned YSI data output from 07_EDM_tables_consistent_naming_format.R for the entity relationship diagram
    - `tests/`
     - `gulf-islands-synthetic.csv` — *fill information*
-    -  `datastream-config/`
+    - `datastream-config/`
       - `datastream-settings.csv` — *fill information*
       - `datastream-allowed-values.csv` — *fill information*
       - `datastream-characteristic-requirements.csv` — *fill information*
