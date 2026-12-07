@@ -17,20 +17,18 @@ Creators:
 - GitHub repository creation, data cleaning, cross-validation, harmonizing, and metadata creation by Group 6 of Fall 2026 Living Data Project graduate course -- Grace Gardner, Haley Clifford, Jada Ripley, Jessica Smith, and Teagan MacLachlan (with Bryan Currinder as project lead).
 
 ## Temporal and spatial coverage
-This dataset includes data collected from 2015-2025 from 3 stations at Roe Lake and 3 stations at Greenburn Lake on the Pender Islands in Gulf Islands National Park Reserve, British Colombia, Canada. Data collection occurred on a yearly basis between November to December when the lakes were unstratified. 
+This dataset includes data collected from 2015-2025 from 3 stations at Roe Lake and 3 stations at Greenburn Lake on the Pender Islands in Gulf Islands National Park Reserve, British Colombia, Canada. Data collection occurred on a yearly basis between November to December when the lakes were unstratified.
 
-*fix up
-Roe Station A	48.782821	-123.30393	WGS84	
-Roe Station B	48.782767	-123.30377	WGS84	
-Roe Station C	48.782579	-123.30348	WGS84
-Greenburn Station A	48.742535	-123.20710	WGS84
-Greenburn Station B	48.742383	-123.20684	WGS84
-Greenburn Station C	48.742411	-123.20645	WGS84
+**Table 1\.** Lake stations where water samples were collected at the Gulf Islands National Park Reserve between 2015–2025. Coordinates listed in WGS84 reference system.
 
-Bounding box: 48.731512, -123.329086, 48.822576, -123.173046
-
-Middle of Greenburn Lake: 48.742358, -123.206537
-Middle of Roe Lake: 48.782644, -123.303128
+| Lake | Station | Date established | Latitude (°) | Longitude (°) |
+| :---- | :---- | :---- | :---- | :---- |
+| Roe Lake | A | 2005 | 48.78282 | \-123.30393 |
+|  | B | November 2015 | 48.78277 | \-123.30377 |
+|  | C | November 2015 | 48.78258 | \-123.30348 |
+| Greenburn Lake | A | 2005 | 48.74254 | \-123.20710 |
+|  | B | November 2015 | 48.74238 | \-123.20684 |
+|  | C | November 2015 | 48.74241 | \-123.20645 |
 
 ## Data collection methods
 
