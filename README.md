@@ -17,7 +17,7 @@ Creators:
 - GitHub repository creation, data cleaning, cross-validation, harmonizing, and metadata creation by Group 6 of Fall 2026 Living Data Project graduate course -- Grace Gardner, Haley Clifford, Jada Ripley, Jessica Smith, and Teagan MacLachlan (with Bryan Currinder as project lead).
 
 ## Temporal and spatial coverage
-This dataset includes data collected from 2015-2025 from 3 stations at Roe Lake and 3 stations at Greenburn Lake on the Pender Islands in Gulf Islands National Park Reserve, British Colombia, Canada. Data collection occurred on a yearly basis between November to December when the lakes were unstratified.
+This dataset includes data collected from 2015-2025 from 3 stations at Roe Lake and 3 stations at Greenburn Lake on the Pender Islands in Gulf Islands National Park Reserve, British Colombia, Canada (Table 1). Data collection occurred on a yearly basis between November to December when the lakes were unstratified.
 
 **Table 1\.** Lake stations where water samples were collected at the Gulf Islands National Park Reserve between 2015–2025. Coordinates listed in WGS84 reference system.
 
