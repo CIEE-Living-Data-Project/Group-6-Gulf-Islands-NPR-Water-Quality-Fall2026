@@ -185,6 +185,7 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 ├── .Rprofile
 ├── GINPR_Entity_Relationship_Diagram.pdf
 ├── Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026.Rproj
+├── Gulf_Islands_Data_Rescue_Final_Report.pdf
 ├── README.md
 └── renv.lock
 
@@ -202,7 +203,9 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
     - `Grab Sample Data for Validation - Sheet1.csv` — File exported from Google sheets where Grab sample data was compiled from lab reports in order to add laboratory metadata fields and cross validate dates and values from 'GINPR Water Quality Data 2015-2025_CURRENT.xlsx'
 
 - `GINPR_Entity_Relationship_Diagram.pdf` — Entity relationship diagram of data after cleaning but before being compiled for Datastream
-
+  
+- `Gulf_Islands_Data_Rescue_Final_Report.pdf`— Final report written for the Living Data Project graduate course detailing the rescue project, Information similar to that found in the ReadMe
+  
 - `docs/` — Supporting documentation including laboratory reports and monitoring protocols provided by Parks Canada
   - `lab-reports/`
     - `2025_ALS_Lab Analysis Deliverable (VA25D2281_0_XLR).xlsx` — Lab report for Greenburn Station grab samples December 2025
