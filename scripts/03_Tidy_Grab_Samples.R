@@ -3,13 +3,11 @@
 ## Quality Data 2015-2025_CURRENT.xlsx and       ##
 ## reconciling dataset and report conflicts.      ##
 ## Script by Teagan MacLachlan                   ##
-## Last update: Nov 19, 2026                       ##
+## Last update: December 7, 2026                       ##
 ####################################################
 
 #reminder to restore the renv lockfile!
 #renv::restore()
-
-here::i_am("scripts/Tidy_Grab_Samples.R")
 
 ## import the data ##
 grab_originals <-readxl::read_excel(
@@ -393,9 +391,6 @@ summary(grab_data)
 graphics::hist(grab_data$`Depth (m)`, nclass = 30)
 graphics::hist(grab_data$`Total N (mg/L)`, nclass = 30)
 graphics::hist(grab_data$`Total P (mg/L)`, nclass = 30) #crazy outlying 0.41 here, but I'm inclined to preserve it. It is recorded as 0.41 in the lab report, too.
-
-
-###### final tasks #########
 
 ##################################################
 #### reordering and renaming columns          ####
