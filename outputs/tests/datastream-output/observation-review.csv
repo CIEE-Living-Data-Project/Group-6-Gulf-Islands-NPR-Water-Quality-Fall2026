@@ -1,3 +1,0 @@
-observation_id,source_row,variable_id,station,ActivityStartDate,CharacteristicName,source_result,source_limit_value,source_limit_type,issues
-test-3,3,total_n,Roe Station A,2024-07-15,"Total Nitrogen, mixed forms",0.15,,,LaboratoryName required for lab sample; Lab sample needs analytical method name or ID plus context
-test-4,4,total_p,Roe Station A,2024-07-15,"Total Phosphorus, mixed forms",0.01,0.01,RL,LaboratoryName required for lab sample; Lab sample needs analytical method name or ID plus context
