@@ -45,14 +45,14 @@ generate_monitoringlocation <- function(i_dataset, i_name) {
     #This one just keeps the lake name
     mutate(MonitoringLocationlake = ifelse(grepl("Greenburn", Site), "Greenburn", 
                                            ifelse(grepl("Roe", Site), "Roe", "error"))) %>%
-
+    
     mutate(station = "station")
   
   #Now combines the strings from above to generate observation level metadata
   #Dataset name, monitoring location ID, and monitoring location name
   i_dataset <- i_dataset %>%
     #Dataset name is the same for all rows
-    mutate(DatasetName = "Gulf Islands National Park Water Quality Dataset",
+    mutate(DatasetName = "Gulf Islands National Park Reserve Water Quality Dataset",
            #Monitoring location ID combines the lake ID and the letter
            MonitoringLocationID = str_c(MonitoringLocationIDlake, site_letter, sep = "")) %>%
     #Removes the initial columns that were used to generate the metadata
@@ -76,7 +76,7 @@ columns2pivot <- c("Temperature (°C)", "DO (mg/L)", "SpCond (µS/cm)", "Average
 
 #Now pivot results columns so characteristic is beside the result 
 long_full_dataset <- pivot_longer(full_dataset, cols = c(`Temperature (°C)`, `DO (mg/L)`, `SpCond (µS/cm)`, `Average Secchi depth (m)`, `Total N (mg/L)`, `Total P (mg/L)`), 
-                             names_to = "Characteristic", values_to = "ResultValue")
+                                  names_to = "Characteristic", values_to = "ResultValue")
 
 #______________________________________________________________________________________________________
 # Check pivot-------------------------------------------------------------------------------------------------------------------------#
@@ -95,7 +95,7 @@ validation_check <- list(
       
       "VALID"
       
-      }, 
+    }, 
     error = function(e) {
       paste("ERROR: ", e$message)}
   ), 
@@ -105,9 +105,9 @@ validation_check <- list(
     {
       long_full_dataset %>%
         verify(setequal(full_dataset$Observation_ID, Observation_ID))
-     
-       "VALID"
-       },
+      
+      "VALID"
+    },
     error = function(e) {
       paste("ERROR: ", e$message)}
   ),
@@ -119,7 +119,7 @@ validation_check <- list(
         verify(setequal(unique(Characteristic), columns2pivot))
       
       "VALID"
-      },
+    },
     error = function(e) {
       paste("ERROR: ", e$message)} 
   ), 
@@ -129,10 +129,10 @@ validation_check <- list(
     {
       long_full_dataset %>%
         verify(
-      sum(is.na(full_dataset[columns2pivot])) == sum(is.na(ResultValue))
+          sum(is.na(full_dataset[columns2pivot])) == sum(is.na(ResultValue))
         )
       TRUE
-      },
+    },
     error = function(e) FALSE
   ),
   
@@ -258,7 +258,7 @@ validation_check2 <- list(
       join_full_dataset %>%
         verify(
           all.equal(sum(as.numeric(ResultValue), na.rm = TRUE),
-            sum(as.numeric(total_sum), na.rm = TRUE))
+                    sum(as.numeric(total_sum), na.rm = TRUE))
         )
       TRUE
     },
@@ -315,8 +315,8 @@ join_full_dataset <- join_full_dataset %>%
                                                                               ifelse(is.na(ResultValue) & `Date (YYYY-MM-DD)` == "2015-06-15", "Not Reported",
                                                                                      #not reported; no comments
                                                                                      ifelse(is.na(ResultValue) & `Date (YYYY-MM-DD)` == "2015-06-08", "Not Reported",
-                                                                                     #All the rest should not have anything for ResultDetectionCondition
-                                                                                     NA)))))))))
+                                                                                            #All the rest should not have anything for ResultDetectionCondition
+                                                                                            NA)))))))))
 # Assign detection conditions to unreported DO measurements from December 2018
 join_full_dataset <- join_full_dataset %>%
   dplyr::mutate(
@@ -370,8 +370,8 @@ join_full_dataset <- join_full_dataset %>%
 # Adding Dataset Information -------------------------------------------------------------------------------------------------------------------------#
 
 join_full_dataset <- join_full_dataset %>%
-    #Dataset name is the same for all rows
-    mutate(DatasetName = "Gulf Islands National Park Water Quality Dataset")
+  #Dataset name is the same for all rows
+  mutate(DatasetName = "Gulf Islands National Park Water Quality Dataset")
 
 #______________________________________________________________________________________________________
 # Adding Location Information -------------------------------------------------------------------------------------------------------------------------#
@@ -410,14 +410,160 @@ join_full_dataset <- join_full_dataset %>%
   dplyr::rename(ResultComment = Comments) %>%
   # Remove leading and trailing whitespace from comments
   dplyr::mutate(ResultComment = stringr::str_squish(ResultComment))
+
+# Standardize ResultComment wording while retaining original_comments
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(
+    ResultComment = ResultComment %>%
+      # Remove employee initials (including known non-parenthetical forms)
+      stringr::str_replace_all(c(
+        "\\s*\\((NDF|NJ|HJ|KM|BL)\\)" = "",
+        "\\* MD (\\d{4}-\\d{2}-\\d{2}):" = "\\1:",
+        "\\bMD: ?" = "",
+        "\\bMD noticed small amount of sediment" = "A small amount of sediment was noted",
+        "\\s+MD$" = ""
+      )) %>%
+      # Standardize holding-time comments without losing the affected analyte or transit information
+      stringr::str_replace_all(c(
+        "^(Nitrogen exceeded holding time|Exceeded holding time)\\.\\s+(?=.*(?:\"Holding Time Exceeded\" for N|\"Sample Hold Time Expired in Transit\" for N|N samples received past holding time))" = "",
+        "\"Sample Hold Time Expired in Transit\" for N and P\\." = "Nitrogen and phosphorus holding times expired in transit.",
+        "\"?Holding Time Exceeded\"? for N and P\\." = "Nitrogen and phosphorus exceeded holding time.",
+        "\"?Holding Time Exceeded\"? for N\\." = "Nitrogen exceeded holding time.",
+        "N samples received past holding time\\.?" = "Nitrogen exceeded holding time."
+      )) %>%
+      # Standardize formatting and remove redundant labels
+      stringr::str_replace_all(c(
+        "ºC" = "°C",
+        "Temperature on arrival: (\\d+(?:\\.\\d+)?) C\\s+" = "\\1°C on arrival. ",
+        "^(bottom|Bottom)\\.?$" = "Bottom.",
+        "\\bComments: " = "",
+        "\\.{2,}" = ".",
+        "\\bphosphorous\\b" = "phosphorus",
+        "\\s+([.,;:])" = "\\1"
+      )) %>%
+      stringr::str_squish()
+  )
+
+#______________________________________________________________________________________________________
+# Final edits to comments -------------------------------------------------------------------------------------------------------------------------#
+
+# Reword informal notes for publication and remove irrelevant details.
+# Keep the field/lab information and uncertainty; original_comments is unchanged.
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(
+    ResultComment = ResultComment %>%
+      dplyr::na_if("NA") %>%
+      stringr::str_replace_all(c(
+        "At station B, Do values were more stable and less than 100% therefore they were recorded\\. Take these values with a grain of salt" = "At Station B, DO saturation readings were more stable and below 100%, so values were recorded. DO measurements should be interpreted with caution.",
+        "Did we get lake-bottom junk in the Total N sample\\? Can't find any notes to this effect but value is weirdly high\\." = "Total nitrogen concentration was unusually high. Possible contamination with lake-bottom material was suspected but not documented.",
+        "Not sure why June 2015 SpCond data was to two decimal points and Nov/Dec data was to three decimal points\\." = "Specific conductance was recorded to two decimal places in June 2015 and three in Nov/Dec 2015. The reason for this difference is unknown.",
+        "We didn't \"feel\" bottom on this profile but looking at conductivity and DO and temperature values I would guess that the sonde hit bottom at around 7m" = "Contact with the lake bottom was not physically detected, but conductivity, DO, and temperature measurements suggest that the sonde may have reached the bottom at approximately 7 m.",
+        "Plastic \\(Nitrogen\\) bottles for RoeB Top and Roe B Bottom were switched during bottle filling on the lake\\. These results represent the \"un-switched\" true values\\." = "Plastic nitrogen sample bottles for Roe B Top and Roe B Bottom were switched during bottle filling on the lake. Results have been reassigned to the correct sampling depths.",
+        "Heard chorus frogs <3 -> also heard them at Roe yesterday <3\\. " = "",
+        "YSI DO reading was not stabilizing @ 7m, restarted it and was better afterwards\\." = "YSI DO readings did not stabilize at 7 m but improved after the instrument was restarted.",
+        "DO is jumping around within 1\\.00mg/L\\. Decided not to record as sonde was showing DO%ages well over 100%\\." = "DO readings fluctuated within 1.00 mg/L. Readings were not recorded because DO saturation was well above 100%.",
+        "Only collected DO\\(%\\) and Temp \\(°C\\) readings as there were calibration/technical issues with the YSI ProSolo\\. Cannot convert to DO \\(mg/L\\) without the SpCond value" = "Only DO saturation (%) and water temperature (°C) were recorded due to calibration/technical issues with the YSI ProSolo. DO (mg/L) could not be calculated without specific conductance.",
+        "A small amount of sediment was noted in G-B-BOTTOM glass sample \\(for phosphorus\\) bottle during packaging back in SOC \\): Did not remove this value from average as all values are within range of other samples\\." = "A small amount of sediment was noted in the Greenburn B Bottom glass phosphorus sample bottle during packaging at SOC. The value was retained in the average because all values were within the range of other samples.",
+        "Due to values collected for data @ 9\\.5 it is speculated that data was collected either the lake bottom or sonde was covered with excessive plant growth at the bottom\\. The data at this depth should not be taken into account\\." = "Measurements at 9.5 m suggest that the sonde may have reached the lake bottom or been covered by excessive plant growth. Data at this depth should not be taken into account.",
+        "Appears to be a bottom stratified layer as there was a significant drop in DO \\(%\\) at 8\\.75m \\(1\\.6 %\\)\\. Must be near the bottom where decomposition is occuring\\. Probe was clean when brought up\\." = "A stratified bottom layer was suspected due to a substantial decrease in DO saturation at 8.75 m (1.6%). This may reflect proximity to the bottom where decomposition was occurring. The probe was clean on retrieval.",
+        "Didn't feel sonde hit bottom\\. DO mg/L value \"1\\.60 and dropping\"" = "Contact with the lake bottom was not physically detected. DO was 1.60 mg/L and decreasing.",
+        "YSI @ 35% battery starting at station A; recommend charging overnight \\(& double checking battery level and unit is off after day 1\\)" = "YSI battery level was 35% at the start of sampling at Station A.",
+        "Roe C Top P bottle broke during packing into cooler for analysis\\. Average is taken without this value\\." = "The Roe C Top phosphorus sample bottle broke during packing into the cooler for analysis. The average excludes this value.",
+        "YSI data was collected the day after water samples collected due to technical issues on Jan 29\\. YSI data only collected at station C due to limited time\\." = "YSI data were collected the day after water samples due to technical issues on Jan 29. YSI data were collected only at Station C due to limited time.",
+        "YSI data only collected at one station as data had to be collected at Roe Lake as well on Jan 30" = "YSI data were collected at only one station because sampling was also required at Roe Lake on Jan 30.",
+        "Lake determined to be still stratified based on temperature values between 6\\.0m and 7\\.5m \\(>1 degree C change over 1m\\)\\. Therefore sampling was not continued and lake was resampled later in 2018\\. Complete chemistry profile taken at Station A and partial profile taken at station C\\." = "The lake was still stratified based on temperatures between 6.0 m and 7.5 m (>1 °C change over 1 m). Sampling was discontinued and the lake was resampled later in 2018. A complete chemistry profile was collected at Station A and a partial profile at Station C.",
+        "\"Hit bottom at 8m\"\\. On the first try at Greenburn Station A there was a 1\\.0 degree Celsius difference between 6\\.0m and 7\\.0m \\(3\\.9 degrees to 4\\.9 degrees\\) Tried measuring at these depths again and got similar values\\. Decided to carry on with sampling and the two other profiles \\(Stations B and C\\) were well within the threshold of not more than 1 degree Celsius temperature change over a 1m distance\\." = "Hit bottom at 8 m. At Greenburn Station A, initial temperatures differed by 1.0 °C between 6.0 m and 7.0 m (3.9 °C to 4.9 °C). Repeat measurements gave similar values. Sampling continued, and profiles at Stations B and C were well within the threshold of no more than 1 °C change over 1 m.",
+        "\"9\\.54m = max depth\"" = "Maximum depth: 9.54 m.",
+        "\"Hit bottom at 7\\.8m\"" = "Hit bottom at 7.8 m.",
+        "Likely touched bottom here, confirmed by 9\\.5 readings" = "Likely contact with the lake bottom, supported by measurements at 9.5 m.",
+        "Wind conditions standardized:" = "Wind conditions:",
+        "froze dud to cold weather" = "froze due to cold weather",
+        "occuring" = "occurring",
+        "RoeB Top" = "Roe B Top"
+      )) %>%
+      # Standardize dates, spacing between measurements and units, and formatting.
+      stringr::str_replace_all(c(
+        "\\b12-05-2024\\b" = "2024-12-05",
+        "February 1, 2024" = "2024-02-01",
+        "December 5, 2019" = "2019-12-05",
+        "December 16, 2021" = "2021-12-16",
+        "December 15, 2021" = "2021-12-15",
+        "December 14, 2022" = "2022-12-14",
+        "December 12, 2018" = "2018-12-12",
+        "December 09, 2016" = "2016-12-09",
+        "December 05, 2017" = "2017-12-05",
+        "December 02, 2022" = "2022-12-02",
+        "December 01, 2016" = "2016-12-01",
+        "November 26, 2016" = "2016-11-26",
+        "November 22, 2018" = "2018-11-22",
+        "(?<=\\d)\\s*(°C|mg/L|mL|m)(?![A-Za-z/])" = " \\1",
+        "(?<=\\d)\\s+%" = "%",
+        "\\bDO\\(%\\)" = "DO (%)",
+        "\\b([0-2]\\d)([0-5]\\d)hrs\\b" = "\\1:\\2",
+        "\\bstation ([ABC])\\b" = "Station \\1",
+        "^Approx bottom$" = "Approximately at the lake bottom.",
+        "^bottom\\?$" = "Possible contact with the lake bottom.",
+        "^Didn't record at 9 m$" = "No measurements recorded at 9 m.",
+        "^Hit bottom$" = "Hit bottom.",
+        "\\s+([.,;:])" = "\\1"
+      )) %>%
+      stringr::str_squish() %>%
+      # Add a period if the comment does not already end with punctuation.
+      stringr::str_replace("([^.!?])$", "\\1."),
+    ResultComment = dplyr::na_if(ResultComment, "")
+  )
+
+#______________________________________________________________________________________________________
+# Assign characteristic-specific comments -------------------------------------------------------------------------------------------------------------------------#
+
+#After pivoting, comments from the same sampling activity are repeated for each characteristic
+#Remove only statements that clearly apply to a different characteristic
+#Keep shared context (e.g., arrival temperature, sampling conditions,
+#instrument issues, and subsampling)
+characteristic_comment_lookup <- tibble::tribble(
+  ~CharacteristicName, ~comment_text,
+  "Total Nitrogen, mixed forms", "Nitrogen exceeded holding time.",
+  "Total Nitrogen, mixed forms", "Total nitrogen concentration was unusually high. Possible contamination with lake-bottom material was suspected but not documented.",
+  "Total Nitrogen, mixed forms", "Plastic nitrogen sample bottles for Roe B Top and Roe B Bottom were switched during bottle filling on the lake. Results have been reassigned to the correct sampling depths.",
+  "Total Phosphorus, mixed forms", "A small amount of sediment was noted in the Greenburn B Bottom glass phosphorus sample bottle during packaging at SOC. The value was retained in the average because all values were within the range of other samples.",
+  "Total Phosphorus, mixed forms", "The Roe C Top phosphorus sample bottle broke during packing into the cooler for analysis. The average excludes this value.",
+  "Dissolved oxygen (DO)", "At Station B, DO saturation readings were more stable and below 100%, so values were recorded. DO measurements should be interpreted with caution.",
+  "Dissolved oxygen (DO)", "DO readings fluctuated within 1.00 mg/L. Readings were not recorded because DO saturation was well above 100%.",
+  "Dissolved oxygen (DO)", "YSI DO readings did not stabilize at 7 m but improved after the instrument was restarted.",
+  "Dissolved oxygen (DO)", "DO was 1.60 mg/L and decreasing.",
+  "Specific conductance", "Specific conductance was recorded to two decimal places in June 2015 and three in Nov/Dec 2015. The reason for this difference is unknown."
+)
+
+# Remove each listed statement only from observations of other characteristics.
+for (i in seq_len(nrow(characteristic_comment_lookup))) {
+  join_full_dataset <- join_full_dataset %>%
+    dplyr::mutate(
+      ResultComment = dplyr::if_else(
+        CharacteristicName != characteristic_comment_lookup$CharacteristicName[i],
+        stringr::str_remove_all(
+          ResultComment,
+          stringr::fixed(characteristic_comment_lookup$comment_text[i])
+        ),
+        ResultComment
+      )
+    )
+}
+
+# Remove extra whitespace and set empty comments to NA.
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(
+    ResultComment = stringr::str_squish(ResultComment),
+    ResultComment = dplyr::na_if(ResultComment, "")
+  )
+
 #______________________________________________________________________________________________________
 # Adding Activity and Equipment Info -------------------------------------------------------------------------------------------------------------------------#
 
 join_full_dataset <- join_full_dataset %>%
   # Activity Type
   dplyr::mutate(ActivityType = ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Field Msr/Obs-Portable Data Logger", 
-                                  ifelse(str_detect(Observation_ID, "SEC") == TRUE, "Field Msr/Obs", 
-                                      ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Sample-Routine", NA)))) %>%
+                                      ifelse(str_detect(Observation_ID, "SEC") == TRUE, "Field Msr/Obs", 
+                                             ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Sample-Routine", NA)))) %>%
   # All the values for Activity Type should have parsed, so making sure there are no NAs
   assertr::assert(not_na, ActivityType) %>%
   # Activity Media Type
@@ -468,11 +614,11 @@ join_full_dataset <- join_full_dataset %>%
   ) %>%
   # Assign depth units where activity depth is available
   dplyr::mutate(ActivityDepthHeightUnit = ifelse(!is.na(ActivityDepthHeightMeasure), "m", NA)) %>%
-
-# Filling out Equipment Information 
-    dplyr::mutate(SampleCollectionEquipmentName = ifelse(str_detect(Observation_ID, "SEC") == TRUE, "Secchi Disk",
-                                                    ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Probe/Sensor",
-                                                       ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Van Dorn Bottle", NA))))
+  
+  # Filling out Equipment Information 
+  dplyr::mutate(SampleCollectionEquipmentName = ifelse(str_detect(Observation_ID, "SEC") == TRUE, "Secchi Disk",
+                                                       ifelse(str_detect(Observation_ID, "YSI") == TRUE, "Probe/Sensor",
+                                                              ifelse(str_detect(Observation_ID, "GRA") == TRUE, "Van Dorn Bottle", NA))))
 
 #______________________________________________________________________________________________________
 # Preparing lab-related fields for lab metadata (from cleaned and joined data) -----------------------------------------
@@ -490,12 +636,12 @@ join_full_dataset <- join_full_dataset %>%
   dplyr::mutate(ResultAnalyticalMethodID = case_when(CharacteristicName == "Total Nitrogen, mixed forms" & stringr::str_detect(ActivityStartDate, "2015") ~ "V0270D",
                                                      CharacteristicName == "Total Phosphorus, mixed forms" & stringr::str_detect(ActivityStartDate, "2015") ~ "V0271W",                                                                 
                                                      .default = ResultAnalyticalMethodID)) #default to what was previously in ResultAnalyticalMethodID column
-                
+
 # For the samples that were not analyzed (i.e. no phosphorus sample for Roe C Top from 2018-12-12), we will add the ResultAnalyticalMethodID for the appropriate analyte
 # If ResultValue is NA, for the CharacteristicName "Total Phosphorus, mixed forms" with a`Date (YYYY-MM-DD)` of "2018-12-10", then we will replace the NA from ResultAnalyticalMethodID with "V0271W"
 join_full_dataset <- join_full_dataset %>%
   dplyr::mutate(ResultAnalyticalMethodID = case_when(is.na(ResultValue) & CharacteristicName == "Total Phosphorus, mixed forms" & stringr::str_detect(ActivityStartDate, "2018-12-10") ~ "V0271W",
-                .default = ResultAnalyticalMethodID))
+                                                     .default = ResultAnalyticalMethodID))
 
 
 ## Result Analytical Method Context --------------------------------------------
@@ -516,6 +662,38 @@ join_full_dataset <- join_full_dataset %>%
                                                        .default = "NA"))
 
 
+## YSI analytical method information -------------------------------------------
+# Add the YSI instrument model based on sampling date for field measurements
+# Instrument date ranges are based on the original dataset-level metadata
+join_full_dataset <- join_full_dataset %>%
+  dplyr::mutate(
+    ResultAnalyticalMethodContext = dplyr::if_else(
+      stringr::str_detect(Observation_ID, "^YSI"),
+      "YSI", ResultAnalyticalMethodContext
+    ),
+    ResultAnalyticalMethodName = dplyr::case_when(
+      ResultAnalyticalMethodContext == "YSI" &
+        ActivityStartDate >= "2015-01-01" & ActivityStartDate <= "2018-12-31" ~ "YSI 600QS",
+      ResultAnalyticalMethodContext == "YSI" &
+        ActivityStartDate >= "2019-01-01" & ActivityStartDate <= "2019-12-31" ~ "YSI Pro Plus",
+      ResultAnalyticalMethodContext == "YSI" &
+        ActivityStartDate >= "2021-01-01" & ActivityStartDate <= "2024-01-31" ~ "YSI Pro Plus with Quatro cable",
+      ResultAnalyticalMethodContext == "YSI" &
+        ActivityStartDate >= "2024-12-01" & ActivityStartDate <= "2025-12-31" ~ "YSI ProSolo",
+      .default = ResultAnalyticalMethodName
+    )
+  )
+
+# Verify that all YSI records have a context and instrument model assigned
+join_full_dataset <- join_full_dataset %>%
+  assertr::verify(
+    !stringr::str_detect(Observation_ID, "^YSI") |
+      (ResultAnalyticalMethodContext == "YSI" &
+         ResultAnalyticalMethodName %in% c("YSI 600QS", "YSI Pro Plus",
+                                           "YSI Pro Plus with Quatro cable", "YSI ProSolo"))
+  )
+
+
 ## Analysis Start Date ---------------------------------------------------------
 join_full_dataset <- join_full_dataset %>%
   dplyr::mutate(AnalysisStartDate = `Date Received (YYYY-MM-DD)`)
@@ -523,7 +701,7 @@ join_full_dataset <- join_full_dataset %>%
 # In the 2025 lab report from ALS, the date received (aka date prepped) is the not the date the analysis started. Therefore, let's change the AnalysisStartDate to reflect the real analysis start date. 
 join_full_dataset <- join_full_dataset %>%
   dplyr::mutate(AnalysisStartDate = dplyr::case_when(AnalysisStartDate == "2025-12-03" ~ "2025-12-04",
-                .default = AnalysisStartDate))
+                                                     .default = AnalysisStartDate))
 
 ## Laboratory Name -------------------------------------------------------------
 join_full_dataset <- join_full_dataset %>%
@@ -534,8 +712,8 @@ join_full_dataset <- join_full_dataset %>%
 # If characteristic name is "Total Nitrogen, mixed forms" or "Total Phosphorus, mixed forms", take the N_lab_ID or P_lab_ID, and populate the LaboratorySampleID column
 join_full_dataset <- join_full_dataset %>%
   dplyr::mutate(LaboratorySampleID = case_when(CharacteristicName == "Total Nitrogen, mixed forms" ~ `N Lab ID`,
-                                                         CharacteristicName == "Total Phosphorus, mixed forms" ~ `P Lab ID`,
-                                                         .default = "NA")) #default to NA if not a lab measurement))
+                                               CharacteristicName == "Total Phosphorus, mixed forms" ~ `P Lab ID`,
+                                               .default = "NA")) #default to NA if not a lab measurement))
 
 #______________________________________________________________________________________________________
 
@@ -554,8 +732,8 @@ col_total <- ncol(join_full_dataset)
 
 # MethodSpeciation, ResultStatusID, SampleFraction are not included for now since it is added in the crosswalks script
 #join_full_dataset %>%
-  #dplyr::select(DatasetName, Observation_ID, MonitoringLocationID, MonitoringLocationName, MonitoringLocationLatitude, MonitoringLocationLongitude, MonitoringLocationHorizontalCoordinateReferenceSystem, MonitoringLocationHorizontalAccuracyMeasure, MonitoringLocationHorizontalAccuracyUnit, MonitoringLocationType, ActivityType, ActivityMediaName, ActivityStartDate, ActivityStartTime, ActivityStartTimeZone, ActivityEndDate, ActivityEndTime, ActivityEndTimeZone, ActivityDepthHeightMeasure, ActivityDepthHeightUnit, SampleCollectionEquipmentName, CharacteristicName, MethodSpeciation, ResultsSampleFraction, ResultValue, ResultUnit, ResultValueType, ResultDetectionCondition, ResultDetectionQuantitationLimitMeasure, ResultDetectionQuantitationLimitUnit, ResultDetectionQuantitationLimitType, ResultStatusID, ResultComment, ResultAnalyticalMethodID, ResultAnalyticalMethodContext, ResultAnalyticalMethodName, AnalysisStartDate, AnalysisStartTime, AnalysisStartTimeZone, LaboratoryName, LaboratorySampleID, `N method detection limit (mg/L)`, `P method detection limit (mg/L)`, `Report File Name`, `Entered by`) %>%
-  #assertr::verify(ncol(.) == col_total)
+#dplyr::select(DatasetName, Observation_ID, MonitoringLocationID, MonitoringLocationName, MonitoringLocationLatitude, MonitoringLocationLongitude, MonitoringLocationHorizontalCoordinateReferenceSystem, MonitoringLocationHorizontalAccuracyMeasure, MonitoringLocationHorizontalAccuracyUnit, MonitoringLocationType, ActivityType, ActivityMediaName, ActivityStartDate, ActivityStartTime, ActivityStartTimeZone, ActivityEndDate, ActivityEndTime, ActivityEndTimeZone, ActivityDepthHeightMeasure, ActivityDepthHeightUnit, SampleCollectionEquipmentName, CharacteristicName, MethodSpeciation, ResultsSampleFraction, ResultValue, ResultUnit, ResultValueType, ResultDetectionCondition, ResultDetectionQuantitationLimitMeasure, ResultDetectionQuantitationLimitUnit, ResultDetectionQuantitationLimitType, ResultStatusID, ResultComment, ResultAnalyticalMethodID, ResultAnalyticalMethodContext, ResultAnalyticalMethodName, AnalysisStartDate, AnalysisStartTime, AnalysisStartTimeZone, LaboratoryName, LaboratorySampleID, `N method detection limit (mg/L)`, `P method detection limit (mg/L)`, `Report File Name`, `Entered by`) %>%
+#assertr::verify(ncol(.) == col_total)
 
 #______________________________________________________________________________________________________
 # Saving the output

@@ -30,10 +30,10 @@ ResultDetectionQuantitationLimitMeasure,247,3072,FALSE
 ResultDetectionQuantitationLimitUnit,247,3072,FALSE
 ResultDetectionQuantitationLimitType,247,3072,FALSE
 ResultStatusID,0,3319,FALSE
-ResultComment,655,2664,FALSE
+ResultComment,615,2704,FALSE
 ResultAnalyticalMethodID,248,3071,FALSE
-ResultAnalyticalMethodContext,248,3071,FALSE
-ResultAnalyticalMethodName,248,3071,FALSE
+ResultAnalyticalMethodContext,3257,62,FALSE
+ResultAnalyticalMethodName,3257,62,FALSE
 AnalysisStartDate,244,3075,FALSE
 AnalysisStartTime,0,3319,FALSE
 AnalysisStartTimeZone,0,3319,FALSE
