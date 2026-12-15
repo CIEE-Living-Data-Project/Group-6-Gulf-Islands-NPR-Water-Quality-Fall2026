@@ -609,8 +609,11 @@ join_full_dataset <- join_full_dataset %>%
   # Rename the activity depth field
   dplyr::rename(ActivityDepthHeightMeasure = `Depth (m)`) %>%
   # Express depths below the water surface as negative values
+  # Retain surface measurements as zero
   dplyr::mutate(
-    ActivityDepthHeightMeasure = -abs(as.numeric(ActivityDepthHeightMeasure))
+    ActivityDepthHeightMeasure = abs(as.numeric(ActivityDepthHeightMeasure)),
+    ActivityDepthHeightMeasure = dplyr::if_else(
+      ActivityDepthHeightMeasure == 0, 0, -ActivityDepthHeightMeasure)
   ) %>%
   # Assign depth units where activity depth is available
   dplyr::mutate(ActivityDepthHeightUnit = ifelse(!is.na(ActivityDepthHeightMeasure), "m", NA)) %>%
@@ -681,18 +684,27 @@ join_full_dataset <- join_full_dataset %>%
       ResultAnalyticalMethodContext == "YSI" &
         ActivityStartDate >= "2024-12-01" & ActivityStartDate <= "2025-12-31" ~ "YSI ProSolo",
       .default = ResultAnalyticalMethodName
+    ),
+    # Assign analytical method IDs based on the YSI instrument model
+    ResultAnalyticalMethodID = dplyr::case_when(
+      ResultAnalyticalMethodName == "YSI 600QS" ~ "600QS",
+      ResultAnalyticalMethodName == "YSI Pro Plus" ~ "Pro Plus",
+      ResultAnalyticalMethodName == "YSI Pro Plus with Quatro cable" ~ "Pro Plus with Quatro cable",
+      ResultAnalyticalMethodName == "YSI ProSolo" ~ "ProSolo",
+      .default = ResultAnalyticalMethodID
     )
   )
 
-# Verify that all YSI records have a context and instrument model assigned
+# Verify that all YSI records have a context, instrument model, and method ID assigned
 join_full_dataset <- join_full_dataset %>%
   assertr::verify(
     !stringr::str_detect(Observation_ID, "^YSI") |
       (ResultAnalyticalMethodContext == "YSI" &
          ResultAnalyticalMethodName %in% c("YSI 600QS", "YSI Pro Plus",
-                                           "YSI Pro Plus with Quatro cable", "YSI ProSolo"))
+                                           "YSI Pro Plus with Quatro cable", "YSI ProSolo") &
+         ResultAnalyticalMethodID %in% c("600QS", "Pro Plus",
+                                         "Pro Plus with Quatro cable", "ProSolo"))
   )
-
 
 ## Analysis Start Date ---------------------------------------------------------
 join_full_dataset <- join_full_dataset %>%

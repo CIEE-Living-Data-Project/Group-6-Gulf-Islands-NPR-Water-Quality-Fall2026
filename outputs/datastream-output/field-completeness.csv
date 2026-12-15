@@ -31,7 +31,7 @@ ResultDetectionQuantitationLimitUnit,247,3072,FALSE
 ResultDetectionQuantitationLimitType,247,3072,FALSE
 ResultStatusID,0,3319,FALSE
 ResultComment,615,2704,FALSE
-ResultAnalyticalMethodID,248,3071,FALSE
+ResultAnalyticalMethodID,3257,62,FALSE
 ResultAnalyticalMethodContext,3257,62,FALSE
 ResultAnalyticalMethodName,3257,62,FALSE
 AnalysisStartDate,244,3075,FALSE
