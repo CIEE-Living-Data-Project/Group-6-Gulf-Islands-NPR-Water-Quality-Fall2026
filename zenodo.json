@@ -1,0 +1,59 @@
+
+{
+  "title": "Gulf Islands National Park Reserve water quality monitoring (2015–2025): Data rescue and standardization",
+  "version": "1.0.1",
+  "upload_type": "dataset",
+  "description": "<p>This dataset contains water quality observations from Roe and Greenburn lakes, the two largest freshwater bodies in Gulf Islands National Park Reserve (GINPR), British Columbia, Canada. The lakes provide important freshwater habitat, including for the northern red-legged frog (<em>Rana aurora</em>), a species of Special Concern under Canada's Species at Risk Act. Both lakes have historically been used for drinking water and recreation, although Roe Lake is no longer used as a drinking water source. Both lakes have previously been characterized as eutrophic. Parks Canada has monitored both lakes since 2005 to assess changes in nutrient concentrations, trophic conditions, and overall water quality.</p>\n<p>The dataset includes observations from 2015–2025 (though no sampling occurred in 2020 or 2023), including vertical profiles of water temperature, dissolved oxygen, and specific conductance; Secchi depth (water transparency); and laboratory measurements of total nitrogen and total phosphorus.</p>\n<p>The original monitoring data were collected, entered, and maintained by Parks Canada. As part of the Living Data Project’s Fall 2026 Reproducible Data Management course, a team of graduate students from across Canada cleaned, cross-validated, standardized, and documented the data under the supervision of Bryan Currinder.</p>\n<p>This repository includes original source data approved for public release, cleaned individual datasets, a consolidated observation-level dataset formatted for DataStream (schema version 3.0.0), reproducible R processing scripts, metadata, supporting documentation approved for public release, and quality assurance and quality control outputs.</p>\n<p>The Parks Canada water quality data are made available under the <a href=\"https://open.canada.ca/en/open-government-licence-canada\">Open Government Licence – Canada (version 2.0)</a>. Appropriate attribution must be given to Parks Canada.</p>\n<p>Original project code and computational workflows are licensed under the MIT License, and original project documentation under Creative Commons Attribution 4.0 International (CC BY 4.0). These licences apply to their respective components of the repository. Third-party materials retain their applicable rights and terms. See LICENSE.md and the accompanying licence notices for details.</p>",
+  "creators": [
+    {
+      "name": "Parks Canada"
+    },
+    {
+      "name": "Clifford, Haley",
+      "orcid": "0009-0006-4041-3661"
+    },
+    {
+      "name": "Gardner, Grace",
+      "orcid": "0009-0005-3397-9280"
+    },
+    {
+      "name": "MacLachlan, Teagan",
+      "orcid": "0009-0004-6668-9258"
+    },
+    {
+      "name": "Ripley, Jada",
+      "orcid": "0009-0006-9606-3066"
+    },
+    {
+      "name": "Smith, Jessica",
+      "orcid": "0009-0008-1253-7530"
+    },
+    {
+      "name": "Currinder, Bryan",
+      "orcid": "0000-0001-5695-4872",
+      "affiliation": "University of British Columbia"
+    }
+  ],
+  "access_right": "open",
+  "license": "ogl-canada-2.0",
+  "language": "eng",
+  "keywords": [
+    "Water quality",
+    "Freshwater lakes",
+    "Gulf Islands National Park Reserve",
+    "Pender Islands",
+    "British Columbia",
+    "Roe Lake",
+    "Greenburn Lake",
+    "Long-term monitoring",
+    "Water temperature",
+    "Dissolved oxygen",
+    "Specific conductance",
+    "Secchi depth",
+    "Total nitrogen",
+    "Total phosphorus",
+    "Data rescue",
+    "DataStream",
+    "Living Data Project"
+  ]
+}

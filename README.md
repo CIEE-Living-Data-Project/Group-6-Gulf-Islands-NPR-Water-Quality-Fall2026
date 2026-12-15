@@ -1,10 +1,14 @@
 # Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25176703.svg)](https://doi.org/10.5281/zenodo.25176703)
+
 This is a shared repository for Group 6 of the Living Data Project’s Fall 2026 Reproducible Data Management course. A team of graduate students from across Canada worked to clean and archive water quality data from Gulf Islands National Park Reserve. This repository contains code, documentation, and other materials associated with this data rescue project.
 
 ## Dataset title
 
-Gulf Islands National Park Reserve Water Quality Dataset
+Gulf Islands National Park Reserve water quality monitoring (2015–2025): Data rescue and standardization
+
+**Repository release:** 1.0.1
 
 ## Abstract
 
@@ -65,7 +69,35 @@ The limitations of the final dataset are mainly related to missing information. 
 
 ## Licensing and reuse conditions
 
-The water quality dataset is made available under the [Open Government Licence – Canada (version 2.0)](https://open.canada.ca/en/open-government-licence-canada). The data may be used, modified, and redistributed for commercial and non-commercial purposes, provided appropriate attribution is given to Parks Canada.
+Different licences apply to different components of this repository:
+
+| Component | Licence | Details |
+|------------------------|------------------------|------------------------|
+| Parks Canada water quality data (including original data approved for release, cleaned data and DataStream-standardized observations) | [Open Government Licence – Canada (version 2.0)](https://open.canada.ca/en/open-government-licence-canada) | [LICENSE-DATA.md](LICENSE-DATA.md) |
+| Original project code and computational workflows | [MIT License](https://opensource.org/license/mit) | [LICENSE-CODE.txt](LICENSE-CODE.txt) |
+| Original project documentation | [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) | [LICENSE-DOCUMENTATION.md](LICENSE-DOCUMENTATION.md) |
+
+See [LICENSE.md](LICENSE.md) for the scope of each licence. These licences do not apply interchangeably to all repository contents. Third-party materials, including laboratory reports, externally authored monitoring protocols, externally supplied spatial materials and software dependencies, retain their applicable rights and terms and are not relicensed by this project. Appropriate attribution must be given to Parks Canada when reusing the water quality data.
+
+
+## Data access and citation
+
+The products of this data rescue project are archived through two complementary resources:
+
+- **DataStream:** The published water quality monitoring dataset.
+  - DOI: To be added.
+
+- **Zenodo:** A versioned archive of the project repository, including cleaned datasets, reproducible R scripts, metadata, QA/QC outputs, and supporting documentation.
+  - DOI: [10.5281/zenodo.25176703](https://doi.org/10.5281/zenodo.25176703)
+
+Users of the water quality monitoring data should cite the published DataStream dataset and acknowledge Parks Canada as the original data provider.
+
+Users of the data rescue and standardization workflow, code, or supporting documentation should cite the corresponding version of the Zenodo archive.
+
+Where both the monitoring data and the associated processing workflow are used, both resources should be cited.
+
+Structured citation information for this repository is provided in [CITATION.cff](CITATION.cff).
+
 
 ## Running the workflow
 
@@ -179,6 +211,9 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 │   ├── settings.json
 │   └── staging/
 │
+├── .zenodo.json
+├── CITATION.cff
+├── LICENSE.md
 ├── .gitignore
 ├── .Rprofile
 ├── GINPR_Entity_Relationship_Diagram.pdf
@@ -295,6 +330,12 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
   - `activate.R` — Script used to activate the project’s `renv` environment.
   - `settings.json` — Project-specific `renv` settings.
   - `staging/` — Temporary staging directory used by `renv`.
+
+- `.zenodo.json` — Metadata for the Zenodo archive.
+
+- `CITATION.cff` — Structured citation metadata for the repository.
+
+- `LICENSE.md` — Overview of the component-specific licences and their scope.
 
 - `README.md` — This file.
 

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: >-
+  If you use this repository, please cite the corresponding
+  Zenodo release. If you use the water quality monitoring data,
+  please also cite the published DataStream dataset and
+  acknowledge Parks Canada. See README.md for citation and
+  licensing information.
+title: "Gulf Islands National Park Reserve water quality monitoring (2015–2025): Data rescue and standardization"
+type: dataset
+version: "1.0.1"
+authors:
+  - name: "Parks Canada"
+  - family-names: Clifford
+    given-names: Haley
+    orcid: "https://orcid.org/0009-0006-4041-3661"
+  - family-names: Gardner
+    given-names: Grace
+    orcid: "https://orcid.org/0009-0005-3397-9280"
+  - family-names: MacLachlan
+    given-names: Teagan
+    orcid: "https://orcid.org/0009-0004-6668-9258"
+  - family-names: Ripley
+    given-names: Jada
+    orcid: "https://orcid.org/0009-0006-9606-3066"
+  - family-names: Smith
+    given-names: Jessica
+    orcid: "https://orcid.org/0009-0008-1253-7530"
+  - family-names: Currinder
+    given-names: Bryan
+    orcid: "https://orcid.org/0000-0001-5695-4872"
+    affiliation: "University of British Columbia"
