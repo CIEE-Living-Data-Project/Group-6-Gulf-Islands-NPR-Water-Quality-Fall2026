@@ -250,7 +250,6 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
 ├── LICENSE.md
 ├── .gitignore
 ├── .Rprofile
-├── GINPR-report.pdf
 ├── GINPR_Entity_Relationship_Diagram.pdf
 ├── Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026.Rproj
 ├── Gulf_Islands_Data_Rescue_Final_Report.pdf
@@ -270,8 +269,6 @@ Group-6-Gulf-Islands-NPR-Water-Quality-Fall2026/
     - `GINPR Water Quality Data 2015-2025_CURRENT.xlsx` — Excel file provided by Parks Canada that includes a Data Dictionary, metadata, YSI profiles, Secchi depths, grab sample data, and a field log of the sampling teams.
     - `Grab Sample Data for Validation - Sheet1.csv` — File exported from Google Sheets where grab sample data were compiled from lab reports in order to add laboratory metadata fields and cross-validate dates and values from `GINPR Water Quality Data 2015-2025_CURRENT.xlsx`.
     - `grab_tidy_dates.csv` — Intermediate grab sample table with tidied dates.
-
-- [`GINPR-report.pdf`](GINPR-report.pdf) — Additional PDF at the repository root. The version linked above is in [`reports/`](reports/), alongside its Quarto source.
 
 - `GINPR_Entity_Relationship_Diagram.pdf` — Entity relationship diagram of data after cleaning but before being compiled for DataStream.
 
