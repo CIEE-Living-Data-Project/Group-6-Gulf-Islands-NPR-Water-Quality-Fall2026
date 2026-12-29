@@ -1,0 +1,8 @@
+"Check","Unit","Count","Total","Share"
+"Expected records matched","Records",3319,3319,"100.00%"
+"Numeric values revised","Numeric workbook values",3,3034,"0.10%"
+"Typing errors fixed","Upload records",1,3319,"0.03%"
+"Grab dates revised","Grab samples",39,124,"31.45%"
+"Detection limits removed","Workbook limits",1,248,"0.40%"
+"Results with no value","Upload records",284,3319,"8.56%"
+"Lab holding time warnings","Nutrient records",76,248,"30.65%"

@@ -1,0 +1,798 @@
+---
+title: "Water quality in Gulf Islands National Park Reserve"
+subtitle: "Greenburn and Roe Lakes, 2015–2025"
+author: "The Living Data Project and Parks Canada"
+date: "2026-12-28"
+date-format: "MMMM YYYY"
+format:
+  pdf:
+    papersize: letter
+    pdf-engine: xelatex
+    geometry: [top=0.65in, bottom=0.65in, left=0.80in, right=0.80in]
+    include-in-header:
+      text: |
+        % Older graphicx versions don't recognize the alt option
+        \usepackage{graphicx}
+        \makeatletter
+        \@ifundefined{KV@Gin@alt}{\define@key{Gin}{alt}{}}{}
+        \makeatother
+        \setlength{\intextsep}{6pt}
+        \setlength{\textfloatsep}{6pt}
+        \setlength{\abovecaptionskip}{4pt}
+    fontsize: 10pt
+    colorlinks: true
+    urlcolor: teal
+    fig-pos: H
+  html:
+    embed-resources: true
+execute:
+  echo: false
+  message: false
+  error: false
+  cache: false
+---
+
+```{r}
+#| label: inputs
+#| include: false
+
+# Gulf Islands settings for this report and the worked example
+# The source layout, round definitions and YSI fields are specific to these lakes
+example_station <- "RA"
+example_date <- "2025-12-01"
+
+
+save_audit <- TRUE
+
+root <- if (dir.exists("data/water-quality")) "." else ".."
+workbook <- file.path(root, "data/water-quality/GINPR Water Quality Data 2015-2025_CURRENT.xlsx")
+output <- file.path(root, "outputs/datastream-output")
+if (!file.exists(workbook)) stop("Place this report in reports/ inside the Gulf Islands project")
+
+read_output <- function(name) {
+  path <- file.path(output, name)
+  if (!file.exists(path)) stop("Run script 09 to create ", path)
+  utils::read.csv(path, check.names = FALSE, colClasses = "character",
+                  na.strings = NULL, fileEncoding = "UTF-8")
+}
+
+d <- read_output("datastream-upload-DRAFT.csv")
+keyed <- read_output("draft-with-source-keys.csv")
+review <- read_output("observation-review.csv")
+if (!identical(d, keyed[names(d)])) {
+  stop("The keyed draft and upload differ. Regenerate both from the same run of script 09")
+}
+
+# Keep malformed values visible until the comparison
+read_sheet <- function(sheet, date_col, n) {
+  types <- rep("text", n)
+  types[date_col] <- "date"
+  x <- readxl::read_excel(workbook, sheet = sheet, col_types = types)
+  x[[date_col]] <- as.Date(x[[date_col]], tz = "UTC")
+  if (anyNA(x[[date_col]])) stop("Check dates in ", sheet)
+  x
+}
+
+ysi <- read_sheet("YSI Data", 2, 7)
+sec <- read_sheet("Secchi depth", 1, 10)
+grab <- read_sheet("Grab samples (Lab Analysis)", 1, 10)
+
+labels <- c("Temperature", "Dissolved oxygen", "Specific conductance",
+            "Secchi depth", "Total nitrogen", "Total phosphorus")
+names(labels) <- c("Temperature, water", "Dissolved oxygen (DO)", "Specific conductance",
+                   "Depth, Secchi disk depth", "Total Nitrogen, mixed forms",
+                   "Total Phosphorus, mixed forms")
+
+d$item <- unname(labels[d$CharacteristicName])
+d$lake <- ifelse(startsWith(d$MonitoringLocationID, "G"), "Greenburn", "Roe")
+d$year <- as.integer(substr(d$ActivityStartDate, 1, 4))
+d$valid <- nzchar(d$ResultValue)
+stopifnot(!anyNA(d$item), all(d$valid == (d$ResultDetectionCondition == "")))
+```
+
+```{r}
+#| label: compare-workbook
+#| include: false
+
+station_id <- function(site) {
+  site <- trimws(gsub(" Station| Top| Bottom", "", site))
+  site <- sub("^Greenburn", "GB", sub("^Roe", "R", site))
+  # Early visits only identify the lake
+  ifelse(site %in% c("GB", "R"), paste0(site, "A"), gsub(" ", "", site))
+}
+
+# Compare dates within sampling rounds so corrected dates can still match
+sampling_round <- function(date) {
+  month <- substr(as.character(date), 1, 7)
+  month[month == "2022-11"] <- "2022-12"
+  month[month == "2024-02"] <- "2024-01"
+  month
+}
+
+source_rows <- function(sheet, site, date, depth, item, raw, limit = NA_character_) {
+  data.frame(sheet, excel_row = seq_along(site) + 1L,
+             station = station_id(site), round_id = sampling_round(date),
+             depth_m = as.numeric(sub("[*]$", "", depth)),
+             item, original_date = as.character(date), raw, original_limit = limit)
+}
+
+# Guard against changes to the original workbook layout
+stopifnot(
+  identical(names(ysi)[3:6], c("Depth (m)", "Temperature (°C)", "DO (mg/L)", "SpCond (µS/cm)")),
+  identical(names(sec)[c(4, 7)], c("Secchi depth (m)", "Average Secchi depth (m)")),
+  identical(names(grab)[c(4, 6)], c("Total N (mg/L)", "Total P (mg/L)"))
+)
+secchi_value <- sec[[7]]
+single <- is.na(secchi_value)
+secchi_value[single] <- sec[[4]][single]
+
+original <- rbind(
+  do.call(rbind, lapply(1:3, function(i) {
+    source_rows("YSI Data", ysi[[1]], ysi[[2]], ysi[[3]], unname(labels[i]), ysi[[i+3]])
+  })),
+  source_rows("Secchi depth", sec[[2]], sec[[1]], NA_character_, "Secchi depth", secchi_value),
+  source_rows("Grab samples", grab[[2]], grab[[1]], grab[[3]], "Total nitrogen", grab[[4]], grab[[5]]),
+  source_rows("Grab samples", grab[[2]], grab[[1]], grab[[3]], "Total phosphorus", grab[[6]], grab[[7]])
+)
+
+upload <- data.frame(
+  station = d$MonitoringLocationID, round_id = sampling_round(d$ActivityStartDate),
+  depth_m = abs(as.numeric(d$ActivityDepthHeightMeasure)), item = d$item,
+  upload_date = d$ActivityStartDate, upload_value = as.numeric(d$ResultValue),
+  upload_limit = as.numeric(d$ResultDetectionQuantitationLimitMeasure),
+  condition = d$ResultDetectionCondition, observation_id = keyed$Observation_ID,
+  upload_row = seq_len(nrow(d))
+)
+
+key <- c("station", "round_id", "depth_m", "item")
+if (anyDuplicated(original[key]) || anyDuplicated(upload[key])) {
+  stop("Multiple records share a comparison key. Check repeats before matching")
+}
+audit <- merge(original, upload, by = key, all = TRUE)
+if (anyNA(audit$excel_row) || anyNA(audit$upload_row)) {
+  stop("Unmatched records. Inspect audit for missing workbook or upload rows")
+}
+
+different <- function(a, b) {
+  xor(is.na(a), is.na(b)) | (!is.na(a) & !is.na(b) & abs(a - b) > 1e-10)
+}
+raw_number <- suppressWarnings(as.numeric(audit$raw))
+missing_code <- is.na(audit$raw) | tolower(trimws(audit$raw)) %in% c("", "na", "n/a", "not recorded")
+audit$worksheet <- ifelse(audit$sheet == "Grab samples", "Grab samples (Lab Analysis)", audit$sheet)
+audit$date_changed <- audit$original_date != audit$upload_date
+audit$value_changed <- different(raw_number, audit$upload_value) | (is.na(raw_number) & !missing_code)
+audit$limit_changed <- different(as.numeric(audit$original_limit), audit$upload_limit)
+changes <- subset(audit, date_changed | value_changed | limit_changed)
+if (save_audit) {
+  folder <- file.path(root, "outputs", "report")
+  dir.create(folder, recursive = TRUE, showWarnings = FALSE)
+  utils::write.csv(audit, file.path(folder, "comparison.csv"), row.names = FALSE, na = "")
+  utils::write.csv(changes, file.path(folder, "changes.csv"), row.names = FALSE, na = "")
+}
+```
+
+```{r}
+#| label: summaries
+#| include: false
+
+fmt <- function(n) format(n, big.mark = ",", scientific = FALSE, trim = TRUE)
+coverage <- do.call(rbind, lapply(unname(labels), function(item) {
+  z <- d[d$item == item, ]
+  data.frame(Characteristic = item, Records = nrow(z), Numeric = sum(z$valid),
+             "Not reported" = sum(z$ResultDetectionCondition == "Not Reported"),
+             "Unable to measure" = sum(z$ResultDetectionCondition == "Unable to Measure"),
+             check.names = FALSE)
+}))
+stopifnot(all(coverage$Records == rowSums(coverage[3:5])))
+changed_grabs <- subset(audit, sheet == "Grab samples" & date_changed)
+value_edits <- subset(audit, value_changed)
+old_value <- suppressWarnings(as.numeric(value_edits$raw))
+limit_edits <- subset(audit, limit_changed)
+count_issue <- function(prefix) sum(startsWith(review$issue, prefix))
+
+```
+
+```{r}
+#| label: review-data
+#| include: false
+
+# Use separate rounds for repeat visits, but group visits spanning month boundaries
+d$month <- substr(d$ActivityStartDate, 1, 7)
+rounds <- c("Jun 15", "Fall 15", "Fall 16", "Fall 17", "Nov 18", "Dec 18",
+            "Fall 19", "2020", "Fall 21", "Fall 22", "2023", "Winter 24", "Dec 24", "Fall 25")
+d$round <- paste("Fall", substr(d$month, 3, 4))
+d$round[d$month == "2015-06"] <- "Jun 15"
+d$round[d$month == "2018-11"] <- "Nov 18"
+d$round[d$month == "2018-12"] <- "Dec 18"
+d$round[d$month %in% c("2024-01", "2024-02")] <- "Winter 24"
+d$round[d$month == "2024-12"] <- "Dec 24"
+stopifnot(all(d$round %in% rounds))
+d$station <- sub(" Station ", " ", d$MonitoringLocationName)
+d$sample <- keyed$Observation_ID
+d$level <- keyed[["source__Sample Level"]]
+d$report <- nzchar(keyed[["source__Report File Name"]])
+d$method <- ifelse(d$item == "Total nitrogen", keyed[["source__N Method ID"]],
+                   keyed[["source__P Method ID"]])
+d$hold <- grepl("exceeded holding time|holding times? expired", d$ResultComment, ignore.case = TRUE)
+d$limit <- as.numeric(d$ResultDetectionQuantitationLimitMeasure)
+d$value <- as.numeric(d$ResultValue)
+nut <- d[d$item %in% labels[5:6], ]
+stopifnot(all(nut$level %in% c("Top","Bottom")), all(!is.na(d$value[d$valid])),
+          all(!nut$hold | nut$report))
+n_dates <- length(unique(changed_grabs$excel_row))
+missing_dec <- sum(!d$valid & d$round == "Dec 24" & d$item %in% labels[2:3])
+pct <- function(x, n) sprintf("%.1f%%", 100*x/n)
+coverage$Available <- pct(coverage$Numeric, coverage$Records)
+names(coverage)[4:5] <- c("Unreported", "Unable")
+coverage <- rbind(coverage, data.frame(Characteristic = "All records", Records = nrow(d),
+  Numeric = sum(d$valid), Unreported = sum(coverage$Unreported), Unable = sum(coverage$Unable),
+  Available = pct(sum(d$valid), nrow(d))))
+ink <- "#183747"
+teal <- "#086B70"
+rust <- "#B74720"
+pale <- "#E7EDF0"
+gold <- "#F4BC68"
+
+# Keep the supporting files separate from script 09
+if (save_audit) {
+  utils::write.csv(nut[c("sample","station","ActivityStartDate","level","item","ResultValue",
+                         "report","method","ResultAnalyticalMethodID","hold","ResultComment")],
+                   file.path(folder, "nutrient-review.csv"), row.names = FALSE)
+}
+```
+
+```{r}
+#| label: drawing-tools
+#| include: false
+
+canvas <- function() {
+  par(mar=rep(0,4), family="sans", xaxs="i", yaxs="i")
+  plot.new()
+  plot.window(c(0,100),c(0,100))
+}
+label <- function(x,y,txt,size=1,col=ink,bold=FALSE) {
+  text(x,y,txt,cex=size,col=col,font=if(bold) 2 else 1)
+}
+```
+
+**Persistent link to DataStream record:** <https://doi.org/10.25976/dt2w-ye40>
+
+**Persistent link to Zenodo record (source files, project documentation, and R scripts):** <https://doi.org/10.5281/zenodo.25176703>   
+
+**Project team:** Parks Canada collected and maintained the dataset. The Living Data Project (LDP), an initiative of the Canadian Institute of Ecology and Evolution, processed the dataset for publication on DataStream. LDP members Grace Gardner, Haley Clifford, Jada Ripley, Jessica Smith and Teagan MacLachlan cleaned, validated, and prepared the records for publication. Dr. Bryan Currinder provided supervision, and DataStream staff members provided additional support.
+
+## About this report
+
+This report accompanies a collaborative data rescue project undertaken by Parks Canada, the Living Data Project (LDP), and DataStream to improve the accessibility, usability, and long-term preservation of water quality data collected in Gulf Islands National Park Reserve (GINPR), British Columbia, Canada.
+
+This report documents the data rescue and standardization of water quality records collected at Roe Lake and Greenburn Lake in Gulf Islands National Park Reserve between 2015 and 2025. It summarizes the original dataset, the quality assurance and quality control procedures undertaken, the extent of changes made to the original records, and any remaining uncertainties. The report concludes with recommendations for ongoing data management informed by the experience of preparing these data for publication.
+
+## Introduction: Water quality monitoring in Gulf Islands National Park Reserve
+
+Since 2005, Parks Canada has monitored water quality in Roe Lake and Greenburn Lake, the two largest freshwater bodies in GINPR, British Columbia, Canada. The monitoring program aims to assess changes in nutrient concentrations, trophic conditions, and overall water quality over time.
+
+Both lakes have been previously classified as eutrophic, meaning they support relatively high levels of plant and algal growth, fueled by nitrogen and phosphorus. As algae increase in abundance, water clarity decreases, and as more algae decompose, dissolved oxygen levels can decline. Measuring nutrients, water clarity, and dissolved oxygen (DO) helps assess how conditions for aquatic life are changing.
+
+Parks Canada provided LDP members with data records from each lake spanning **2015–2025**, but with gaps in data collection in 2020 and 2023. GINPR staff generally sampled each lake in late fall at three stations near the centre of each lake (@tbl-stations). Sampling also occurred in summer 2015 but only at station A, with stations B and C added to the monitoring program in fall 2015.
+
+{{< pagebreak >}}
+
+```{r}
+#| label: tbl-stations
+#| tbl-cap: "Monitoring stations in the DataStream upload. Coordinates are in decimal degrees (WGS84)."
+stations <- unique(d[c("MonitoringLocationID","MonitoringLocationName",
+                        "MonitoringLocationLatitude","MonitoringLocationLongitude")])
+stations <- stations[order(stations$MonitoringLocationID),]
+stopifnot(nrow(stations)==6)
+knitr::kable(data.frame(
+  Location=stations$MonitoringLocationName, ID=stations$MonitoringLocationID,
+  Established=ifelse(endsWith(stations$MonitoringLocationID,"A"),"2005","Fall 2015"),
+  Latitude=sprintf("%.5f",as.numeric(stations$MonitoringLocationLatitude)),
+  Longitude=sprintf("%.5f",as.numeric(stations$MonitoringLocationLongitude))
+),row.names=FALSE)
+```
+
+## When and where were measurements available?
+
+In the fall of each year, GINPR staff aimed to sample each of the three stations in each lake. If the lake was stratified (change of >1 deg C per m depth), grab samples for nutrient analysis were not collected (e.g., November 2018) and staff returned to sample when lakes were mixed (@fig-rounds).
+
+Coverage also varied within a sampling visit. For example, during winter 2024, staff recorded depth profiles at one station per lake but collected water clarity and nutrient data at all three stations. @fig-rounds provides an overview of the types of data collected across stations for the duration of the dataset.
+
+```{r}
+#| label: fig-rounds
+#| fig-width: 8
+#| fig-height: 3.85
+#| fig-cap: "Number of stations (out of three per lake) with at least one measurement per sampling trip. A dash means no records were recorded during that time period. Zero indicates that staff recorded the absence of a measurement. Winter 24 includes January and February 2024."
+par(mfrow=c(2,1), mar=c(2,9.3,1.5,.2), family="sans", col.axis=ink)
+for (lake in c("Greenburn","Roe")) {
+  plot.new()
+  plot.window(c(.5,length(rounds)+.5), c(.5,6.5), xaxs="i", yaxs="i")
+  title(main=lake, adj=0, line=.25, cex.main=1, col.main=ink)
+  axis(2,6:1,labels,las=1,tick=FALSE,cex.axis=.82,line=-.55)
+  axis(1,seq_along(rounds),sub(" ","\n",rounds),tick=FALSE,cex.axis=.77,line=-.6)
+  for (j in seq_along(rounds)) for(i in 1:6) {
+    z <- d[d$lake==lake & d$round==rounds[j] & d$item==labels[i], ]
+    n <- length(unique(z$MonitoringLocationID[z$valid]))
+    y <- 7-i
+    fill <- if (!nrow(z)) pale else c(gold,"#C4E5DC","#65B8B1",teal)[n+1]
+    rect(j-.48,y-.46,j+.48,y+.46,col=fill,border=NA)
+    text(j,y,if(nrow(z)) n else "-",cex=.84,col=if(n==3) "white" else ink)
+  }
+}
+```
+
+
+### Where are the gaps?
+
+Dataset records were largely complete across data collection categories, and most missing data were explained in linked field log or lab result comments. For example, a single calibration issue with a YSI sonde explained **`r missing_dec` of `r sum(!d$valid)` missing results** across the dataset. In December 2024, staff recorded temperature at all `r missing_dec/2` depths across the two lakes, but could not measure DO or specific conductance (@tbl-coverage). In 2016, all twelve nitrogen results, but only four phosphorus results, carried a warning about delays before analysis. We kept each warning with the affected result in DataStream’s `ResultComment` field.
+
+```{r}
+#| label: tbl-coverage
+#| tbl-cap: "Summary of gaps in the final dataset. Available is the share of records with a reported result. Unreported means no result was recorded. Unable means the measurement could not be made. Flags count lab warnings about delays before analysis."
+warnings_by_test <- vapply(labels[5:6], function(x) sum(nut$hold & nut$item == x), numeric(1))
+shown <- coverage
+shown$Flags <- c(rep("—",4), as.character(warnings_by_test), as.character(sum(warnings_by_test)))
+knitr::kable(shown, row.names=FALSE, format.args=list(big.mark=","))
+```
+
+## Preparing the records for DataStream
+
+GINPR staff recorded 1) depth profiles (temperature, conductivity, and DO), 2) water clarity measurements (Secchi disk readings), 3) nutrient laboratory results (total nitrogen and total phosphorus), and 4) a data dictionary on separate worksheets in the Excel workbook provided to LDP members. Additional files provided by GINPR included sampling protocol documents for most years (2015, 2016, 2017, 2022, 2023, 2024, 2025) and laboratory reports for nutrient results (for all nutrient samples except those from Roe Lake in June 2015).
+
+To find out how a sample was collected, which method the lab used, or whether a laboratory flagged a result, LDP members consulted field logs, protocols, and lab report records. In the resulting outputs, LDP members linked these source data and metadata so that someone unfamiliar with the monitoring program can trace a result back to an individual sampling visit and understand how it was measured.
+
+### From 1,189 workbook rows to 3,319 DataStream records
+
+In the provided Excel workbook, GINPR staff recorded several measurement values on the same row. In the DataStream data schema, each observation receives its own row so that relevant metadata (e.g., field methods, lab methods, detection limits, comments, etc.) is recorded alongside it in the same row. @fig-flow shows how mapping the provided data to the DataStream data schema accounted for an increase in the number of rows in the final upload.
+
+```{r}
+#| label: fig-flow
+#| fig-width: 7.3
+#| fig-height: 4.45
+#| fig-cap: "How we converted the three measurement worksheets to DataStream format. In A, three columns in Excel become three rows for Roe Station A (RA). In B, we count one row for each characteristic at each depth in the profiles. Each grab contributes two rows, one for total nitrogen and one for total phosphorus. Water clarity contributes one Secchi depth per observation, using the recorded mean or the single available reading. Counts include records where a measurement was missing. The example shows selected fields with shortened labels."
+#| fig-alt: "One surface reading for each of three characteristics at Roe A becomes three rows. The workbook contributes 3,009 profile records, 62 Secchi records and 248 nutrient records to the upload."
+
+# Follow one original Excel row through the upload
+ex <- subset(audit, sheet=="YSI Data" & station==example_station &
+               original_date==example_date & depth_m==0)
+stopifnot(nrow(ex)==3, length(unique(ex$excel_row))==1,
+          setequal(ex$item, labels[1:3]), !any(ex$value_changed | ex$date_changed))
+ex <- ex[match(labels[1:3],ex$item), ]
+out <- d[ex$upload_row, ]
+stopifnot(all(out$ResultUnit==c("deg C","mg/L","uS/cm")))
+source_values <- as.character(as.numeric(ex$raw))
+units <- c("°C","mg/L","µS/cm")
+rows <- c(nrow(ysi),nrow(sec),nrow(grab))
+per_row <- c(3L,1L,2L)
+matched <- as.integer(table(factor(audit$sheet, levels=c("YSI Data","Secchi depth","Grab samples"))))
+stopifnot(all(matched==rows*per_row),sum(matched)==nrow(d),
+          all(d$valid[value_edits$upload_row]))
+n_same <- sum(d$valid)-nrow(value_edits)
+
+canvas()
+left <- function(x,y,txt,size=.88,col=ink,bold=FALSE) {
+  text(x,y,txt,adj=c(0,.5),cex=size,col=col,font=if(bold) 2 else 1)
+}
+band <- function(y,fill) rect(.2,y-3.35,99.8,y+3.35,col=fill,border=NA)
+light <- "#E1F2EF"
+left(1,97,paste0("A    One row in the Excel workbook   /   YSI Data, row ",ex$excel_row[1]),1,ink,TRUE)
+band(89.5,ink)
+band(82.5,light)
+x <- c(6,20,33,47,66,88)
+label(x,89.5,c("Station","Date","Depth","Temperature","Dissolved oxygen","Specific conductance"),.81,"white",TRUE)
+label(x,82.5,c("Roe A",ex$original_date[1],"0 m",paste(source_values,units)),.9)
+arrows(3,78,3,71,length=.085,col=teal,lwd=1.8)
+left(6,74.7,"Three DataStream rows share the same station, date and depth.",.9,teal,TRUE)
+band(66.5,teal)
+x <- c(6,20,33,55,79,93)
+label(x,66.5,c("Station","Date","Depth","Characteristic","Result","Unit"),.88,"white",TRUE)
+for(i in 1:3) {
+  y <- 66.5-7*i
+  band(y,if(i==2) "#F0F5F7" else light)
+  label(x,y,c(out$MonitoringLocationID[i],out$ActivityStartDate[i],
+              paste(out$ActivityDepthHeightMeasure[i],"m"),out$item[i],
+              out$ResultValue[i],units[i]),.88)
+}
+left(1,36,"B    How the three worksheets contribute to the DataStream upload",1,ink,TRUE)
+band(29,ink)
+left(2,29,"Measurements",.87,"white",TRUE)
+label(c(41,66,90),29,c("Excel rows","Results per Excel row","DataStream rows"),.85,"white",TRUE)
+for(i in 1:3) {
+  y <- 29-6.3*i
+  rect(.2,y-3,99.8,y+3,col=if(i==2) "#F0F5F7" else light,border=NA)
+  left(2,y,c("Depth profiles","Water clarity (Secchi)","Nutrients (grab samples)")[i],.89)
+  label(c(41,54,66,78,90),y,c(fmt(rows[i]),"×",per_row[i],"=",fmt(matched[i])),.93)
+}
+rect(.2,.25,99.8,6.8,col=teal,border=NA)
+left(2,3.5,"Total",.95,"white",TRUE)
+label(c(41,90),3.5,fmt(c(sum(rows),sum(matched))),1,"white",TRUE)
+```
+
+Each of the `r fmt(nrow(audit))` records can be traced back to a worksheet and row in the original workbook. Across all three worksheets, `r fmt(n_same)` values carried over unchanged, `r nrow(value_edits)` entries needed correction, and `r sum(!d$valid)` records documented missing measurements.
+
+{{< pagebreak >}}
+
+## How did Living Data Project members check the data?
+
+LDP members first checked the field and laboratory records for inconsistencies that might indicate an error in data entry or collection. Additionally, LDP members checked that the same observations could be accounted for after combining the worksheets and preparing the DataStream file. These checks addressed different questions. An exact match between two files can still carry forward an error in the original workbook.
+
+```{r}
+#| label: validation-checks
+#| include: false
+# Repeat the paired-reading and range checks against the project files
+disappeared <- as.numeric(sec[[5]])
+reappeared <- as.numeric(sec[[6]])
+recorded <- as.numeric(sec[[7]])
+paired <- !is.na(disappeared) & !is.na(reappeared)
+recalculated <- (disappeared + reappeared) / 2
+cloud <- as.numeric(sec[[8]])
+field_values <- c(as.numeric(ysi[[3]]),d$value[d$item %in% labels[1:3]],
+                  as.numeric(sec[[4]]),disappeared,reappeared,recorded)
+stopifnot(all(paired == !is.na(recorded)),
+          all(abs(recalculated[paired]-recorded[paired]) < 1e-8),
+          all(field_values >= 0,na.rm=TRUE),
+          all(cloud >= 0 & cloud <= 100,na.rm=TRUE),
+          !anyDuplicated(keyed[c("Observation_ID","CharacteristicName")]))
+high_p <- subset(nut, item=="Total phosphorus" & MonitoringLocationID=="GBA" &
+                   ActivityStartDate=="2015-06-08" & level=="Bottom")
+stopifnot(nrow(high_p)==1, high_p$report, high_p$value==0.41)
+```
+
+### Which checks left the measurements unchanged?
+
+**Field measurements:** LDP members checked for implausible depths, temperatures, DO concentrations, and specific conductance readings, and for cloud cover outside 0–100%. None of the recorded values fell outside of selected screening ranges. Additionally, for all **`r sum(paired)`** Secchi observations with both disk readings, the average of the disappearance and reappearance depths matched the recorded mean in the workbook.
+
+**Unusual values:** LDP members plotted the distributions of the probe readings, Secchi depths, grab sample depths, and nutrient concentrations to scan for possible entry errors. For example, one bottom sample from Greenburn Lake Station A on 8 June 2015 stood out as particularly high as its total phosphorus concentration was **`r sprintf("%.3f", high_p$value)` mg/L**. The laboratory report confirmed the entry, so we retained it. No outlier measurements were excluded from the final upload.
+
+**DataStream records:** LDP members checked the number of rows and observation IDs after combining and reshaping the worksheets. Each observation ID and characteristic occurred together only once. The formatting script also checked station coordinates, dates, time zones, units, and detection limits. The review file flagged three issues with laboratory metadata, discussed in the next section on metadata recovery.
+
+### How much changed?
+
+@tbl-audit compares the original workbook with the upload file archived as `datastream-upload-DRAFT.csv` in the Zenodo record. Across the three fields we compared directly (date, result, and detection limit), **`r nrow(changes)` of `r fmt(nrow(audit))` records** differed in at least one field. Because each grab sample had two nutrient results (total nitrogen and total phosphorus), correcting dates for `r n_dates` grab samples accounted for `r nrow(changed_grabs)` of these records.
+
+```{r}
+#| label: tbl-audit
+#| tbl-cap: "Changes between the provided workbook and the final upload to DataStream. A grab sample contributes two nutrient records. The checks use different units and overlap, so the counts cannot be added."
+format_log <- read_output("formatting-change-log.csv")
+n_review <- length(unique(review$source_row))
+n_formatted <- length(unique(format_log$source_row))
+is_number <- !is.na(raw_number)
+n_numeric <- sum(is_number & audit$value_changed)
+n_typo <- sum(!is_number & audit$value_changed)
+n_tested <- nrow(audit)
+checks <- data.frame(
+  Check=c("Expected records matched","Numeric values revised","Typing errors fixed",
+          "Grab dates revised","Detection limits removed","Results with no value",
+          "Lab holding time warnings"),
+  Unit=c("Records","Numeric workbook values","Upload records","Grab samples",
+         "Workbook limits","Upload records","Nutrient records"),
+  Count=c(n_tested,n_numeric,n_typo,n_dates,
+          sum(!is.na(audit$original_limit) & is.na(audit$upload_limit)),
+          sum(!d$valid),sum(nut$hold)),
+  Total=c(nrow(original),sum(is_number),nrow(d),nrow(grab),
+          sum(!is.na(audit$original_limit)),nrow(d),nrow(nut)))
+checks$Share <- sprintf("%.2f%%",100*checks$Count/checks$Total)
+stopifnot(n_numeric==3,n_typo==1,nrow(d)==n_tested,
+          all(is.finite(as.numeric(format_log$source_row))),
+          !anyNA(review$source_row), all(nzchar(review$source_row)))
+knitr::kable(checks,row.names=FALSE,format.args=list(big.mark=","))
+if (save_audit) utils::write.csv(checks,file.path(folder,"summary.csv"),row.names=FALSE)
+```
+
+
+{{< pagebreak >}}
+
+## Which dates and measurements changed?
+
+### Sampling dates
+
+LDP members checked for any inconsistencies in workbook sampling dates and dates recorded in lab reports. Where sources disagreed, workbook and lab report dates were checked  against field logs, depth profiles, Secchi depth measurements, and lab receipt dates. For example, in 2022, the workbook had the two lakes’ dates reversed (. staff sampled Roe Lake on 28 November and Greenburn Lake on 12 December). This edit  alone accounted for 12 of the **`r n_dates` date corrections among `r nrow(grab)` grabs**. @fig-dates describes all date corrections and their magnitude.
+
+```{r}
+#| label: fig-dates
+#| fig-width: 7.4
+#| fig-height: 3.35
+#| fig-cap: "Corrections to sampling dates. Each arrow shows how far the date moved. The last column counts grab samples once each, even when both nutrient records changed."
+  a <- unique(changed_grabs[c("excel_row","station","original_date","upload_date")])
+  stopifnot(nrow(a)>0)
+  a$lake <- ifelse(startsWith(a$station,"G"),"Greenburn","Roe")
+  a$sample <- 1L
+  b <- stats::aggregate(sample ~ original_date + upload_date + lake, a, sum)
+  b <- b[order(b$original_date,b$lake),]
+  stopifnot(sum(b$sample)==n_dates)
+  b$shift <- as.numeric(as.Date(b$upload_date)-as.Date(b$original_date))
+  par(mar=c(.2,.2,.2,.2),family="sans",xaxs="i",yaxs="i")
+  plot.new()
+  n <- nrow(b)
+  plot.window(c(0,100),c(.36,n+1.55))
+  text(c(7,23,40,54,71,87,97),n+1,c("Lake","Workbook","Earlier","Days","Later","Revised","Grabs"),font=2,col=ink,cex=.9)
+  y <- n:1
+  rect(.5,y-.47,99.5,y+.47,border=NA,col=rep_len(c("#EDF4F5","white"),n))
+  segments(54,.5,54,n+.5,col="#9AAEB0")
+  text(7,y,b$lake,col=ink)
+  text(23,y,b$original_date,col=ink)
+  text(87,y,b$upload_date,col=ink)
+  text(97,y,b$sample,col=ink,font=2)
+  end <- 54+15*b$shift/max(abs(b$shift))
+  col <- ifelse(b$shift<0,teal,rust)
+  arrows(54,y,end,y,length=.07,lwd=2,col=col)
+  text(end+2.7*sign(b$shift),y,sprintf("%+d",as.integer(b$shift)),col=col,font=2,cex=.92)
+
+```
+
+### Which concentrations changed?
+
+Manual review of the lab reports led to revision of three total nitrogen concentration values (@tbl-values). At Roe Lake Station B, the upper and bottom results were switched in the original workbook, leading to corrections for two nitrogen values. A third correction changed the Greenburn Lake Station A result by 0.01 mg/L.
+
+```{r}
+#| label: tbl-values
+#| tbl-cap: "Total nitrogen concentrations in the workbook and lab reports (mg/L). Depth is in metres below the lake surface."
+numeric_edits <- value_edits[!is.na(old_value), ]
+stopifnot(nrow(numeric_edits)==3, all(numeric_edits$item=="Total nitrogen"))
+edits <- data.frame(Station=d$station[numeric_edits$upload_row], Date=numeric_edits$upload_date,
+  Depth=numeric_edits$depth_m, Workbook=sprintf("%.2f",as.numeric(numeric_edits$raw)),
+  Revised=sprintf("%.2f",numeric_edits$upload_value))
+knitr::kable(edits[order(edits$Date,edits$Depth),],row.names=FALSE)
+```
+
+A fourth edit fixed a typing error, in which the DO entry at Roe Lake Station A on 28 November 2022 read `3..40`. Removing the errant decimal point allowed revised it to 3.40 mg/L.
+
+No total phosphorus concentration changed. At Roe Lake Station C on 10 December 2018, the upper sample bottle broke during packing (as revealed by associated comments), so we removed the associated detection limit because the lab had no sample to analyse.
+
+In the associated Zenodo record, the file `outputs/report/changes.csv` lists the worksheet and row for each correction.
+
+{{< pagebreak >}}
+
+## What metadata was recovered, and what remains uncertain?
+
+Although relatively few nutrient concentrations required correction, considerably more work was needed to recover and organize the metadata associated with these measurements. Much of this information was recorded in the original monitoring workbook or laboratory reports but was not explicitly linked to individual observations in a consistent format.
+
+LDP members extracted information from existing worksheet entries, cross-referenced samples with their corresponding laboratory reports, and incorporated additional metadata into the processed dataset. This included information about sampling depth, laboratory sample identifiers, analytical methods, and detection limits. @tbl-metadata summarizes the availability of these metadata before and after data processing and identifies the sources used to populate each field.
+
+```{r}
+#| label: tbl-metadata
+#| tbl-cap: "Availability of observation-level metadata for nutrient measurements before and after data processing. Counts represent the number of nutrient records (out of 248) with information recorded in a dedicated field. Each of the 124 grab samples contributed one total nitrogen and one total phosphorus record. A dash indicates that the original worksheet did not contain a dedicated field for that information."
+filled <- function(x) !is.na(x) & !tolower(trimws(x)) %in% c("","na","n/a")
+stopifnot(nrow(nut)==2*nrow(grab))
+# Check the source layout before treating absent columns as zero
+stopifnot(identical(names(grab)[c(5,7,8)],c("N method detection limit (mg/L)",
+            "P method detection limit (mg/L)","Lab")),
+          !any(grepl("level|sample id|method id|file name|lab id",names(grab),ignore.case=TRUE)))
+before <- c(2*sum(filled(grab$Lab)),sum(filled(c(grab[[5]],grab[[7]]))),0,0,0,0)
+after <- c(sum(filled(nut$LaboratoryName)),sum(!is.na(nut$limit)),sum(filled(nut$level)),
+           sum(nut$report),sum(filled(nut$LaboratorySampleID)),sum(filled(nut$ResultAnalyticalMethodID)))
+inferred <- sum(!filled(nut$method) & filled(nut$ResultAnalyticalMethodID))
+names_meta <- c("Lab name","Detection limit","Sample level","Report filename","Lab sample ID","Method ID")
+knitr::kable(data.frame(
+  Detail=names_meta,
+  "Grab worksheet"=c(as.character(before[1:2]),rep("—",4)),
+  "Processed files"=after,
+  "Source"=c("Workbook","Workbook and reports","Site names and depth",
+             "Report inventory","Lab reports","Reports and inference"),
+  check.names=FALSE),row.names=FALSE)
+```
+
+LDP members successfully linked 244 of the 248 nutrient records (98.4%) to their corresponding laboratory reports and recovered laboratory sample identifiers for 243 records (98.0%). Laboratory reports could not be located for the four nutrient measurements collected at Roe Lake in June 2015, limiting the ability to independently verify the reported concentrations and recover associated analytical metadata.
+
+### Remaining uncertainties and limitations
+
+Although LDP members recovered much of the metadata associated with individual nutrient measurements, some details could not be independently verified. In these instances, supporting documentation and consistency in field and laboratory procedures across sampling years informed how metadata were populated in the DataStream dataset. The following uncertainties should be considered when interpreting these records.
+
+**Laboratory receipt and analysis dates:** Where laboratory analysis dates were unavailable, LDP members used the date samples were received by the laboratory to populate the analysis date field. Across `r count_issue("Analysis date equals")` nutrient records, the reported receipt and analysis dates were identical. Although some samples may have been analysed on the day they were received, the available documentation did not consistently distinguish these instances from those where receipt dates were substituted. This limits the ability to accurately determine the time elapsed between sample collection and laboratory analysis.
+
+**Laboratory analytical methods:** Analytical method identifiers were populated for all 248 nutrient records. However, for `r inferred` records (13.3%), LDP members inferred the analytical method from methods documented for comparable samples analysed by the same laboratory. Although the available documentation suggests consistency in analytical procedures over these periods, the method used for each of these measurements could not be independently validated.
+
+**Sample collection equipment:** GINPR monitoring protocols describe the collection of water samples both by hand and with a Van Dorn water sampler. However, the collection method was not consistently documented for individual samples. A Van Dorn sampler was assigned to all grab samples in the DataStream dataset, although some of these samples may have been collected by hand.
+
+The following section provides recommendations for incorporating this information into GINPR's existing data management practices.
+
+## Recommendations for managing water quality data
+
+Throughout the project, LDP members could often locate a nutrient concentration in the monitoring workbook long before they could establish how the laboratory had measured it. Confirming the analytical method, detection limit, or qualifications attached to a result required matching individual samples to laboratory reports, a process that involved considerable time and effort. Much of this work could be avoided by incorporating these details into the monitoring dataset as reports arrive.
+
+The following recommendations build on GINPR’s existing data management practices and aim to ensure that water quality observations and their associated metadata remain accessible, interpretable, and readily available for future publication and analysis.
+
+### Keep the data and their definitions together
+
+GINPR’s existing Excel workbook provides a useful starting point for managing water quality data. Separate worksheets accommodate the different ways staff record depth profiles, Secchi observations, and grab samples. A data dictionary within the same workbook can describe each variable, its units of measurement, permitted values, and any codes used to indicate missing or qualified observations. Keeping the data dictionary and monitoring records together can reduce the likelihood that this information becomes separated from the data as files are shared, updated, or transferred between staff members.
+
+### Link records across worksheets
+
+An Excel workbook can be organized using the same principles as a relational database. Each worksheet can store information about one component of the monitoring program, and a shared identifier can connect related records across worksheets. For example, a station’s coordinates need to appear only once in a Stations worksheet. Its station ID can then link those coordinates to every sampling visit at that location, reducing redundant data entry and the potential for inconsistencies among records.
+
+A unique visit ID can connect the field log to the depth profiles, Secchi readings, and grab samples from one visit to a particular station. A field sample ID can distinguish individual grab samples collected during that visit. Keeping the laboratory sample ID alongside the field sample ID can preserve the link between field and laboratory records, even if a collection date or station name is subsequently corrected.
+
+Appendices A and B illustrate these relationships using a visit to Roe Lake.
+
+### Extract laboratory metadata when reports arrive (or soon after)
+
+Extracting laboratory metadata shortly after receiving analytical results can substantially reduce the effort required to recover this information in subsequent years. Retaining the original laboratory reports and recording their file names alongside the corresponding samples can also provide a means of verifying individual results if questions arise in the future.
+
+For each laboratory analysis, information about the laboratory name, analysis date, analytical method, units, sample fraction, detection or reporting limit, qualifiers, and comments can be recorded alongside the measured concentration. Maintaining separate fields for sample collection, laboratory receipt, and analysis dates can facilitate assessments of sample holding times. Where information is unavailable, documenting these gaps can help distinguish metadata provided directly by the laboratory from information inferred during subsequent data processing.
+
+Recording laboratory qualifiers and comments at the individual result level can also ensure that potential data quality concerns remain associated with the appropriate measurements. For example, in 2016, the laboratory flagged holding time exceedances for all twelve total nitrogen results but only four total phosphorus results. Assigning these flags at the sample level would have incorrectly attributed holding time exceedances to eight additional total phosphorus results.
+
+### Build automated checks into data entry and import
+
+Incorporating controlled vocabularies into spreadsheets or databases can help maintain consistency in station names, analyte names, units of measurement, and other frequently recorded information. For example, drop-down lists in Excel can provide a controlled vocabulary of analyte names, reducing the likelihood that entries like “total phosphorus”, “Total P”, and “TP” are treated as distinct variables when combining or summarizing data across years.
+
+Data validation rules can also help identify potential errors during data entry or import. For variables with clearly defined limits, such as cloud cover (0–100%) or pH, these rules can prevent the entry of impossible values. For other variables, ranges informed by historical observations or expected conditions can be used to flag unusual measurements for additional review.
+
+### Preparing for the next DataStream update
+
+GINPR can continue to manage depth profiles, water clarity observations, and laboratory results on separate worksheets. The [DataStream Full Upload Template for field and laboratory data](https://datastream.org/en-ca/documentation/data-upload-resources) can help identify which details to retain on each worksheet. Recording the corresponding DataStream field in the workbook’s data dictionary makes it easier to bring those details together the next time the dataset is published.
+
+```{r}
+#| label: comparison-example
+#| include: false
+pair <- subset(nut, MonitoringLocationID==example_station & ActivityStartDate==example_date &
+                 item=="Total phosphorus")
+pair <- pair[order(abs(as.numeric(pair$ActivityDepthHeightMeasure))), ]
+stopifnot(nrow(pair)==2, all(pair$level==c("Top","Bottom")), all(pair$valid))
+```
+
+Consider the total phosphorus concentration of **`r pair$ResultValue[1]` mg/L** reported for the upper sample collected at Roe Lake Station A on 1 December 2025. The laboratory report identifies the sample and describes how it was analysed. The monitoring workbook establishes where, when, and at what depth staff collected it. @tbl-export shows how information from these sources can be combined into a single DataStream record.
+
+```{r}
+#| label: tbl-export
+#| tbl-cap: "Selected fields from the DataStream upload for the upper water sample collected at Roe Lake Station A on 1 December 2025. The first column shows where each detail could be stored in a monitoring workbook. The remaining columns show the corresponding DataStream field and the value submitted."
+fields <- c("MonitoringLocationID","ActivityStartDate","ActivityDepthHeightMeasure","ActivityDepthHeightUnit",
+            "LaboratorySampleID","CharacteristicName","ResultSampleFraction",
+            "MethodSpeciation","ResultValue","ResultUnit","LaboratoryName",
+            "ResultAnalyticalMethodID","ResultAnalyticalMethodContext",
+            "AnalysisStartDate")
+record <- pair[1, fields, drop=FALSE]
+values <- vapply(record, as.character, character(1), USE.NAMES=FALSE)
+knitr::kable(data.frame(Worksheet=c("Stations","Field log",rep("Grabs",3),rep("Lab results",length(fields)-5)),
+                        "DataStream field"=fields,"Exported value"=values,
+                        check.names=FALSE),row.names=FALSE)
+```
+
+Two fields in @tbl-export are particularly useful when comparing nutrient concentrations across sites. The sample fraction (`ResultSampleFraction`) indicates that the laboratory analysed unfiltered water. The entry “as P” (`MethodSpeciation`) indicates that the concentration is expressed as the mass of phosphorus per liter. These details distinguish total phosphorus in an unfiltered sample from dissolved phosphorus in a filtered sample, even when both laboratories report concentrations in mg/L. This contextual information is often *essential* for making meaningful comparisons among water quality datasets, yet it is often lost when laboratory results are transferred into monitoring databases or consolidated across monitoring programs.
+
+The data dictionary can also document how values change during export. As a small but illustrative example, GINPR recorded the sample depth as 0.5 m below the surface. The project’s R script represents this depth as −0.5 m in the DataStream upload. Documenting the sign convention allows staff to reproduce the conversion while preserving the original entry.
+
+Before each update, staff can check that every exported result links to the intended visit or sample and that combining worksheets has neither omitted nor duplicated results. DataStream’s [analytical method guidance](https://datastream.org/en-ca/documentation/reporting-analytical-methods) can also help identify missing or inconsistent information.
+
+In sum, these recommendations draw on the experience of LDP members in this and other data rescue projects, as well as Persaud et al. (2021), [*Data Management Plan Template: Water Quality Research*, v1.1](https://doi.org/10.5281/zenodo.4697621). The following appendices illustrate many of these recommendations through examples.
+
+{{< pagebreak >}}
+
+## Appendix A. Organizing the monitoring workbook
+
+During a single visit to Roe Lake Station A on 1 December 2025, GINPR staff recorded a depth profile, measured water clarity, and collected water samples at two depths. The visit provides an example of how a workbook can keep these observations linked while giving each type of measurement its own worksheet.
+
+In @fig-visit, the field log holds the station code and date for visit **V01**. Each worksheet uses that same visit ID. If staff later correct the date in the field log, the correction applies to every observation linked to V01. The individual sample IDs **S01** and **S02** preserve the distinction between the upper and bottom samples when laboratory results arrive (Appendix B).
+
+```{r}
+#| label: visit-data
+#| include: false
+
+# Use a real visit and illustrative field IDs
+idx <- which(d$MonitoringLocationID == example_station & d$ActivityStartDate == example_date)
+visit <- d[idx, ]
+disk <- idx[visit$item == "Secchi depth"]
+surface <- visit[visit$item == "Temperature" & as.numeric(visit$ActivityDepthHeightMeasure)==0, ]
+bottles <- visit[visit$item == "Total nitrogen", ]
+bottles <- bottles[match(c("Top","Bottom"), bottles$level), ]
+results <- visit[visit$item %in% labels[5:6] & visit$level=="Top", ]
+results <- results[match(labels[5:6],results$item), ]
+stopifnot(length(disk)==1, nrow(surface)==1, !anyNA(bottles$sample),
+          !anyNA(results$sample), all(results$sample==bottles$sample[1]),
+          all(results$LaboratorySampleID==bottles$LaboratorySampleID[1]))
+depth <- abs(as.numeric(bottles$ActivityDepthHeightMeasure))
+readings <- as.numeric(c(keyed[["source__Secchi Depth Disappeared (m)"]][disk],
+                         keyed[["source__Secchi Depth Reappeared (m)"]][disk]))
+stopifnot(isTRUE(all.equal(mean(readings), d$value[disk])))
+received <- keyed[["source__Date Received (YYYY-MM-DD)"]][idx[visit$sample==results$sample[1]]]
+stopifnot(length(unique(received))==1, length(unique(results$AnalysisStartDate))==1)
+
+```
+
+```{r}
+#| label: fig-visit
+#| fig-width: 7.3
+#| fig-height: 3.2
+#| fig-cap: "The visit ID (V01) links the field log to three worksheets. Each depth in the profile, the Secchi observation and both grab samples share this ID. S01 and S02 distinguish the two grab samples. The measurements come from the monitoring records. The visit and field sample IDs are illustrative."
+canvas()
+rect(19,76,81,99,col=ink,border=NA)
+label(50,92,"Field log   /   Visit V01",1.13,"white",TRUE)
+label(50,82,"Roe Lake Station A     ·     1 December 2025",1,"white")
+segments(50,76,50,69,col=teal,lwd=1.5)
+segments(16,69,84,69,col=teal,lwd=1.5)
+for (i in 1:3) {
+  x <- c(16,50,84)[i]
+  arrows(x,69,x,62,length=.075,col=teal,lwd=1.5)
+  rect(x-15.8,2,x+15.8,60,col="#EBF4F2",border=NA)
+  rect(x-15.8,47,x+15.8,60,col=teal,border=NA)
+  label(x,53.5,c("Profiles","Secchi","Grabs")[i],1,"white",TRUE)
+  label(x,39,"Visit V01",.97,teal,TRUE)
+}
+label(16,27,"At the surface",.93)
+label(16,17,sprintf("Temperature   %.1f °C",surface$value),.9)
+label(16,8,"One row per depth",.81)
+label(50,27,sprintf("Disappeared   %.2f m",readings[1]),.9)
+label(50,17,sprintf("Reappeared   %.2f m",readings[2]),.9)
+label(50,8,sprintf("Mean   %.2f m",mean(readings)),.9,ink,TRUE)
+label(84,27,sprintf("S01    Upper    %.1f m",depth[1]),.92)
+label(84,17,sprintf("S02    Bottom   %.1f m",depth[2]),.92)
+label(84,8,"One ID per sample",.81)
+```
+
+### Documenting the worksheets in a data dictionary
+
+A data dictionary in the same file can help a new staff member interpret the workbook. For example, the Profiles and Grabs worksheets both contain a depth field. In the Profiles worksheet, depth identifies where the instrument recorded a reading. In the Grabs worksheet, it identifies where staff collected water for laboratory analysis (@tbl-dictionary). The dictionary can also specify permitted values, units, and the meaning of any codes. For example, a comment recorded alongside a blank value can distinguish an instrument failure from a measurement that was never attempted. If the original record gives no explanation, a value of something like “reason unknown” communicates that uncertainty.
+
+```{r}
+#| label: tbl-dictionary
+#| tbl-cap: "Selected entries from a proposed data dictionary for the Roe Lake visit. Depths in the workbook are measured in metres below the water surface."
+dictionary <- data.frame(
+  Worksheet = c("Field log","Field log","Profiles","Profiles","Secchi","Grabs","Grabs","Grabs","Grabs"),
+  Field = c("Visit ID","Station ID","Depth","Temperature","Disappearance","Field sample ID","Level","Depth","Lab sample ID"),
+  Definition = c("One stop at a station","Permanent station code","Probe depth (m)",
+                 "Water temperature (°C)","Disk disappears (m)","One grab at one depth",
+                 "Upper or bottom","Sample depth (m)","ID on the lab report"),
+  Example = c("V01",example_station,"0.0",sprintf("%.1f",surface$value),sprintf("%.2f",readings[1]),
+              "S01","Upper",depth[1],results$LaboratorySampleID[1])
+)
+knitr::kable(dictionary, row.names=FALSE)
+```
+
+### Additional worksheets to consider
+
+A **Stations** worksheet can hold the coordinates and coordinate reference system for each station ID. A **README** can describe all of the applicable protocols, file locations, and a project contact. A **Change log** can document each correction or any other changes to the dataset.
+
+{{< pagebreak >}}
+
+## Appendix B. Linking laboratory results to individual samples
+
+The two water samples from Roe Lake Station A share a collection date and station, but those details alone cannot establish which laboratory result came from which depth. Recording the laboratory sample ID alongside the field sample ID in the Grabs worksheet allows users to trace each result back to the water sample it describes.
+
+In @fig-link, the upper sample **S01** corresponds to laboratory sample **`r results$LaboratorySampleID[1]`**. That identifier appears twice in the Lab results worksheet because the laboratory measured both total nitrogen and total phosphorus. Each analysis has its own method and concentration. If a laboratory assigns several identifiers to one field sample, a separate worksheet can record each pair of field and laboratory IDs.
+
+```{r}
+#| label: fig-link
+#| fig-width: 7.3
+#| fig-height: 4.05
+#| fig-cap: "The shaded rows link the upper sample (S01) to its total nitrogen and total phosphorus results. The timeline shows when staff collected this sample, when ALS Environmental received it and when analysis began. V01, S01 and S02 are example IDs. The laboratory IDs, dates, methods and concentrations come from the project records."
+canvas()
+sheet <- function(y, title, centres, columns, rows, highlight) {
+  text(1,y,title,adj=0,cex=1.03,col=ink,font=2)
+  rect(.5,y-16,99.5,y-5,col=ink,border=NA)
+  label(centres,y-10.5,columns,.9,"white",TRUE)
+  for (j in seq_len(nrow(rows))) {
+    top <- y-16-(j-1)*7.3
+    rect(.5,top-7,99.5,top,col=if(j %in% highlight) "#D9EEE9" else "#EFF2F3",border=NA)
+    label(centres,top-3.6,rows[j,],.92)
+  }
+}
+sheet(98,"Grabs",c(8,23,39,56,81),
+      c("Visit ID","Field ID","Level","Depth (m)","ALS sample ID"),
+      cbind(rep("V01",2),c("S01","S02"),c("Upper","Bottom"),
+            sprintf("%.1f",depth),bottles$LaboratorySampleID),1)
+lab_rows <- visit[visit$item %in% labels[5:6],]
+lab_rows <- lab_rows[order(match(lab_rows$sample,bottles$sample),match(lab_rows$item,labels)),]
+stopifnot(nrow(lab_rows)==4,all(lab_rows$sample==rep(bottles$sample,each=2)))
+sheet(61,"Lab results",c(8,28,54,75,91),
+      c("Field ID","ALS sample ID","Characteristic","Method ID","mg/L"),
+      cbind(rep(c("S01","S02"),each=2),lab_rows$LaboratorySampleID,lab_rows$item,
+            lab_rows$ResultAnalyticalMethodID,lab_rows$ResultValue),1:2)
+
+dates <- as.Date(c(results$ActivityStartDate[1],received[1],results$AnalysisStartDate[1]))
+date_labels <- paste(as.integer(format(dates,"%d")),month.name[as.integer(format(dates,"%m"))])
+centres <- c(16,50,84)
+label(centres,10,c("Collected","Received by ALS","Analysis began"),.85,teal,TRUE)
+label(centres,4,date_labels,.9)
+arrows(c(27,63),7,c(37,72),7,length=.07,col=teal,lwd=1.5)
+```
+
+### Preserving results below a reporting limit
+
+The hypothetical example in @tbl-limit-example illustrates how a park could record a total phosphorus result reported as **\<0.002 mg/L**. The laboratory has established that the concentration is below 0.002 mg/L, but the exact concentration is unknown. Keeping the original text alongside the qualifier, limit, and unit helps distinguish this result from a missing measurement or a measured value of zero.
+
+```{r}
+#| label: tbl-limit-example
+#| tbl-cap: "Example of a total phosphorus result below the laboratory reporting limit. The blank in the Value column indicates that the laboratory did not report an exact concentration. The qualifier and limit preserve what the laboratory reported."
+knitr::kable(data.frame(Reported="<0.002",Value="",Qualifier="<",Limit="0.002",
+                         Unit="mg/L",Type="Reporting limit"),row.names=FALSE)
+```
